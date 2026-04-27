@@ -1,0 +1,9 @@
+[ 14%] [34m[1mAutomatic MOC and UIC for target robot_ui[0m
+[ 14%] Built target robot_ui_autogen
+[ 28%] [32mBuilding CXX object CMakeFiles/robot_ui.dir/src/main.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/robot_ui.dir/robot_ui_autogen/mocs_compilation.cpp.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/robot_ui.dir/src/tm_ros_driver_windows.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/robot_ui.dir/src/ros_page.cpp.o[0m
+gmake[2]: *** [CMakeFiles/robot_ui.dir/build.make:108: CMakeFiles/robot_ui.dir/src/ros_page.cpp.o] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:138: CMakeFiles/robot_ui.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

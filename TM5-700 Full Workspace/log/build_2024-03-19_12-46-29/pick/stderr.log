@@ -1,0 +1,40 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:42:61:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ in namespace ‘[01m[Kstd_msgs::msg[m[K’ does not name a type
+   42 |         auto depth_callback = [&depth](const std_msgs::msg::[01;31m[KFloat32[m[K::SharedPtr msg) -> void {
+      |                                                             [01;31m[K^~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:44:10:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+   44 |         }[01;31m[K;[m[K
+      |          [01;31m[K^[m[K
+      |          [32m[K)[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:42:39:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   42 |         auto depth_callback = [&depth][01;36m[K([m[Kconst std_msgs::msg::Float32::SharedPtr msg) -> void {
+      |                                       [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:44:10:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K;[m[K’ token
+   44 |         }[01;31m[K;[m[K
+      |          [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:46:74:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   46 | depth_subscriber = node->create_subscription<std_msgs::msg::[01;31m[KFloat32[m[K>("average_depth", 10, depth_callback);
+      |                                                             [01;31m[K^~~~~~~[m[K
+
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:46:82:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::create_subscription<<expression error> >(const char [14], int, main(int, char**)::<lambda(int)>&)[m[K’
+   46 | bscriber = [01;31m[Knode->create_subscription<std_msgs::msg::Float32>("average_depth", 10, depth_callback)[m[K;
+      |            [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+  219 |   [01;36m[Kcreate_subscription[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:46:82:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   46 | bscriber = [01;31m[Knode->create_subscription<std_msgs::msg::Float32>("average_depth", 10, depth_callback)[m[K;
+      |            [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+gmake[2]: *** [CMakeFiles/server.dir/build.make:76: CMakeFiles/server.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/server.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

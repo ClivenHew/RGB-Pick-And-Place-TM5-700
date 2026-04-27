@@ -1,0 +1,6 @@
+[ 14%] [34m[1mAutomatic MOC and UIC for target robot_ui[0m
+[ 14%] Built target robot_ui_autogen
+[35m[1mConsolidate compiler generated dependencies of target robot_ui[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/robot_ui.dir/src/ros_page.cpp.o[0m
+[ 42%] [32m[1mLinking CXX executable robot_ui[0m
+[100%] Built target robot_ui

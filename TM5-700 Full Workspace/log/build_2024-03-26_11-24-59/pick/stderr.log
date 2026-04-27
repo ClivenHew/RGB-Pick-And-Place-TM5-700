@@ -1,0 +1,22 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:388:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kdepth_val[m[K’ is not captured
+  388 |                     [01;31m[Kdepth_val[m[K = (*depth / 1000.0);
+      |                     [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:380:136:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  380 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, distance_to_ground[01;36m[K][m[K {
+      |                                                                                                                                        [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:369:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat depth_val[m[K’ declared here
+  369 |     float [01;36m[Kdepth_val[m[K = 0;
+      |           [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:389:43:[m[K [01;31m[Kerror: [m[K‘[01m[Kdepth_val[m[K’ is not captured
+  389 |                     distance_to_ground = ([01;31m[Kdepth_val[m[K * multiplier) - 0.01;
+      |                                           [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:380:136:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  380 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, distance_to_ground[01;36m[K][m[K {
+      |                                                                                                                                        [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:369:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat depth_val[m[K’ declared here
+  369 |     float [01;36m[Kdepth_val[m[K = 0;
+      |           [01;36m[K^~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

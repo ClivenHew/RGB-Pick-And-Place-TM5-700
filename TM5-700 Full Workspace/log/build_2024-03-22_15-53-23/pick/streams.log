@@ -1,0 +1,41 @@
+[0.450s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.532s] -- Found ament_cmake: 1.3.7 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.332s] -- Found rclcpp: 16.0.8 (/opt/ros/humble/share/rclcpp/cmake)
+[1.407s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.412s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.432s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.459s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.503s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.682s] -- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.686s] -- Found rmw_fastrtps_cpp: 6.2.6 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.028s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.595s] -- Found sensor_msgs: 4.2.3 (/opt/ros/humble/share/sensor_msgs/cmake)
+[2.975s] -- Found tm_msgs: 1.1.2 (/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/cmake)
+[3.108s] -- Found ament_lint_auto: 0.12.10 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.299s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.301s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.302s] -- Configured cppcheck include dirs: /home/lwenye/tmws/src/tmr_ros2-humble/pick/include
+[3.302s] -- Configured cppcheck exclude dirs and/or files: 
+[3.304s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.305s] -- Configured cpplint exclude dirs and/or files: 
+[3.305s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.307s] -- Added test 'lint_cmake' to check CMake code style
+[3.307s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.310s] -- Added test 'uncrustify' to check C / C++ code style
+[3.310s] -- Configured uncrustify additional arguments: 
+[3.311s] -- Added test 'xmllint' to check XML markup files
+[3.313s] -- Configuring done
+[3.346s] -- Generating done
+[3.351s] -- Build files have been written to: /home/lwenye/tmws/build/pick
+[3.402s] [35m[1mConsolidate compiler generated dependencies of target server[0m
+[3.403s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[3.439s] [ 50%] Built target server
+[3.440s] [ 75%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[3.889s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:8:10:[m[K [01;31m[Kfatal error: [m[Kgeometry_msgs/msg/PoseStamped.hpp: No such file or directory
+[3.889s]     8 | #include [01;31m[K"geometry_msgs/msg/PoseStamped.hpp"[m[K
+[3.889s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.889s] compilation terminated.
+[3.903s] gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+[3.904s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+[3.904s] gmake: *** [Makefile:146: all] Error 2
+[3.907s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

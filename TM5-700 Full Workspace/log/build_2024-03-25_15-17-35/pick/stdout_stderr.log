@@ -1,0 +1,17 @@
+[35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[ 50%] Built target server
+[ 75%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:159:6:[m[K [01;31m[Kerror: [m[K‘[01m[Kx[m[K’ was not declared in this scope
+  159 |     *[01;31m[Kx[m[K = 0.100;
+      |      [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:160:6:[m[K [01;31m[Kerror: [m[K‘[01m[Ky[m[K’ was not declared in this scope; did you mean ‘[01m[Kyn[m[K’?
+  160 |     *[01;31m[Ky[m[K = -0.600;
+      |      [01;31m[K^[m[K
+      |      [32m[Kyn[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:161:6:[m[K [01;31m[Kerror: [m[K‘[01m[Kz[m[K’ was not declared in this scope
+  161 |     *[01;31m[Kz[m[K -= 0.76;
+      |      [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

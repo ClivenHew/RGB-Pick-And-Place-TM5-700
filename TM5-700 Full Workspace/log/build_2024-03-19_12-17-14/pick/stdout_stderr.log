@@ -1,0 +1,16 @@
+[35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[ 33%] Built target server
+[ 66%] Built target logCheck
+[ 83%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, int32_t, double*, double*, double*)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:98:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdepth_val[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   98 | bool DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, [01;35m[Kstd::int32_t depth_val[m[K, double* joint2, double* joint3, double* joint4) {
+      |                                                                                [01;35m[K~~~~~~~~~~~~~^~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:323:66:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K)[m[K’ token
+  323 |                         std::cout << "Depth: " << depth << " mm."[01;31m[K)[m[K << std::endl;
+      |                                                                  [01;31m[K^[m[K
+      |                                                                  [32m[K;[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

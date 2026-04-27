@@ -1,0 +1,8 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:39:23:[m[K [01;35m[Kwarning: [m[Kcomparison with string literal results in unspecified behavior [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Waddress-Waddress]8;;[m[K]
+   39 |         if ([01;35m[Kmsg->data == "Tote Box"[m[K) {
+      |             [01;35m[K~~~~~~~~~~^~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:39:23:[m[K [01;31m[Kerror: [m[KISO C++ forbids comparison between pointer and integer [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+gmake[2]: *** [CMakeFiles/server.dir/build.make:76: CMakeFiles/server.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/server.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,10 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:401:44:[m[K [01;31m[Kerror: [m[Kinvalid operands of types ‘[01m[Kfloat* const[m[K’ and ‘[01m[Kdouble[m[K’ to binary ‘[01m[Koperator/[m[K’
+  401 |                     float distance = [32m[Kdepth[m[K [01;31m[K/[m[K [34m[K1000.0[m[K;
+      |                                      [32m[K~~~~~[m[K [01;31m[K^[m[K [34m[K~~~~~~[m[K
+      |                                      [32m[K|[m[K       [34m[K|[m[K
+      |                                      [32m[K|[m[K       [34m[Kdouble[m[K
+      |                                      [32m[Kfloat* const[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

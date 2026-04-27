@@ -1,0 +1,41 @@
+[0.433s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.622s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.694s] [ 16%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[0.742s] [ 50%] Built target logCheck
+[0.794s] [ 83%] Built target server
+[5.733s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, int32_t, double*, double*, double*)[m[K’:
+[5.733s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:98:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdepth_val[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.733s]    98 | bool DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, [01;35m[Kstd::int32_t depth_val[m[K, double* joint2, double* joint3, double* joint4) {
+[5.733s]       |                                                                                [01;35m[K~~~~~~~~~~~~~^~~~~~~~~[m[K
+[6.207s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[6.207s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:296:18:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Klast_command_int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.207s]   296 |     std::int32_t [01;35m[Klast_command_int[m[K = -1;
+[6.207s]       |                  [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[6.207s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:297:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcheck[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.208s]   297 |     bool [01;35m[Kcheck[m[K = false;
+[6.208s]       |          [01;35m[K^~~~~[m[K
+[24.534s] [100%] [32m[1mLinking CXX executable pick_place[0m
+[25.894s] [100%] Built target pick_place
+[25.914s] Invoked command in '/home/lwenye/tmws/build/pick' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[25.973s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/pick
+[25.988s] -- Install configuration: ""
+[25.989s] -- Up-to-date: /home/lwenye/tmws/install/pick/lib/pick/server
+[25.989s] -- Installing: /home/lwenye/tmws/install/pick/lib/pick/pick_place
+[26.001s] -- Set runtime path of "/home/lwenye/tmws/install/pick/lib/pick/pick_place" to ""
+[26.001s] -- Up-to-date: /home/lwenye/tmws/install/pick/lib/pick/logCheck
+[26.002s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/package_run_dependencies/pick
+[26.002s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/parent_prefix_path/pick
+[26.002s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.sh
+[26.002s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.dsv
+[26.002s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/path.sh
+[26.002s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/path.dsv
+[26.002s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.bash
+[26.003s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.sh
+[26.003s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.zsh
+[26.003s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.dsv
+[26.003s] -- Installing: /home/lwenye/tmws/install/pick/share/pick/package.dsv
+[26.003s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/packages/pick
+[26.003s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig.cmake
+[26.004s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig-version.cmake
+[26.004s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/package.xml
+[26.006s] Invoked command in '/home/lwenye/tmws/build/pick' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/pick

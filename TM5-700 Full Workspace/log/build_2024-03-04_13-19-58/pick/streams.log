@@ -1,0 +1,32 @@
+[0.248s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.339s] [35m[1mConsolidate compiler generated dependencies of target suction[0m
+[0.362s] [ 25%] Built target pick_place
+[0.362s] [ 50%] Built target server
+[0.365s] [ 75%] Built target logCheck
+[0.383s] [ 87%] [32mBuilding CXX object CMakeFiles/suction.dir/src/suction.cpp.o[0m
+[9.821s] [100%] [32m[1mLinking CXX executable suction[0m
+[10.279s] [100%] Built target suction
+[10.292s] Invoked command in '/home/lwenye/tmws/build/pick' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[10.330s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/pick
+[10.337s] -- Install configuration: ""
+[10.338s] -- Up-to-date: /home/lwenye/tmws/install/pick/lib/pick/server
+[10.338s] -- Up-to-date: /home/lwenye/tmws/install/pick/lib/pick/pick_place
+[10.338s] -- Installing: /home/lwenye/tmws/install/pick/lib/pick/suction
+[10.344s] -- Set runtime path of "/home/lwenye/tmws/install/pick/lib/pick/suction" to ""
+[10.344s] -- Up-to-date: /home/lwenye/tmws/install/pick/lib/pick/logCheck
+[10.344s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/package_run_dependencies/pick
+[10.345s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/parent_prefix_path/pick
+[10.345s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.sh
+[10.345s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.dsv
+[10.345s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/path.sh
+[10.345s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/path.dsv
+[10.345s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.bash
+[10.345s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.sh
+[10.345s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.zsh
+[10.345s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.dsv
+[10.345s] -- Installing: /home/lwenye/tmws/install/pick/share/pick/package.dsv
+[10.345s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/packages/pick
+[10.345s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig.cmake
+[10.345s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig-version.cmake
+[10.345s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/package.xml
+[10.347s] Invoked command in '/home/lwenye/tmws/build/pick' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/pick

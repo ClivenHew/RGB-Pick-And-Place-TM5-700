@@ -1,0 +1,62 @@
+[0.602s] Invoking command in '/home/lwenye/tmws/build/pick': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.826s] [ 16%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[0.850s] [ 50%] Built target pick_place
+[0.882s] [ 83%] Built target logCheck
+[5.555s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:9:1:[m[K [01;31m[Kerror: [m[K‘[01m[KStruct[m[K’ does not name a type; did you mean ‘[01m[Kstruct[m[K’?
+[5.555s]     9 | [01;31m[KStruct[m[K Flag {
+[5.555s]       | [01;31m[K^~~~~~[m[K
+[5.556s]       | [32m[Kstruct[m[K
+[5.590s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[5.591s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:24:5:[m[K [01;31m[Kerror: [m[K‘[01m[KFlag[m[K’ was not declared in this scope
+[5.591s]    24 |     [01;31m[KFlag[m[K flag;
+[5.591s]       |     [01;31m[K^~~~[m[K
+[5.738s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:40:48:[m[K [01;31m[Kerror: [m[K‘[01m[Kflag[m[K’ was not declared in this scope
+[5.738s]    40 |     auto rgb_callback = [&red, &green, &blue, &[01;31m[Kflag[m[K](const std_msgs::msg::Float32MultiArray::SharedPtr msg) -> void {
+[5.738s]       |                                                [01;31m[K^~~~[m[K
+[5.738s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:40:75:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32MultiArray[m[K’ in namespace ‘[01m[Kstd_msgs::msg[m[K’ does not name a type
+[5.738s]    40 | allback = [&red, &green, &blue, &flag](const std_msgs::msg::[01;31m[KFloat32MultiArray[m[K::SharedPtr msg) -> void {
+[5.739s]       |                                                             [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[5.739s] 
+[5.739s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:53:6:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+[5.739s]    53 |     }[01;31m[K;[m[K
+[5.740s]       |      [01;31m[K^[m[K
+[5.740s]       |      [32m[K)[m[K
+[5.740s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:40:53:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[5.740s]    40 |     auto rgb_callback = [&red, &green, &blue, &flag][01;36m[K([m[Kconst std_msgs::msg::Float32MultiArray::SharedPtr msg) -> void {
+[5.740s]       |                                                     [01;36m[K^[m[K
+[5.740s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In lambda function:
+[5.741s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:53:6:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K;[m[K’ token
+[5.741s]    53 |     }[01;31m[K;[m[K
+[5.741s]       |      [01;31m[K^[m[K
+[5.741s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[5.741s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:56:10:[m[K [01;31m[Kerror: [m[Kconflicting declaration ‘[01m[Kauto depth_subscriber[m[K’
+[5.741s]    56 |     auto [01;31m[Kdepth_subscriber[m[K = node->create_subscription<std_msgs::msg::Float32MultiArray>("average_depth", 10, rgb_callback);
+[5.741s]       |          [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[5.742s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:37:10:[m[K [01;36m[Knote: [m[Kprevious declaration as ‘[01m[Kstd::shared_ptr<rclcpp::Subscription<std_msgs::msg::Float32_<std::allocator<void> >, std::allocator<void>, std_msgs::msg::Float32_<std::allocator<void> >, std_msgs::msg::Float32_<std::allocator<void> >, rclcpp::message_memory_strategy::MessageMemoryStrategy<std_msgs::msg::Float32_<std::allocator<void> >, std::allocator<void> > > > depth_subscriber[m[K’
+[5.742s]    37 |     auto [01;36m[Kdepth_subscriber[m[K = node->create_subscription<std_msgs::msg::Float32>("average_depth", 10, depth_callback);
+[5.742s]       |          [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[5.742s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:56:70:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32MultiArray[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+[5.743s]    56 | depth_subscriber = node->create_subscription<std_msgs::msg::[01;31m[KFloat32MultiArray[m[K>("average_depth", 10, rgb_callback);
+[5.743s]       |                                                             [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[5.743s] 
+[5.743s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:56:88:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::create_subscription<<expression error> >(const char [14], int, main(int, char**)::<lambda(int)>&)[m[K’
+[5.743s]    56 |  [01;31m[Knode->create_subscription<std_msgs::msg::Float32MultiArray>("average_depth", 10, rgb_callback)[m[K;
+[5.744s]       |  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.744s] 
+[5.744s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1321[m[K,
+[5.744s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[5.744s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[5.745s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.745s]                  from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:1[m[K:
+[5.745s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:92:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+[5.745s]    92 | [01;36m[KNode[m[K::create_subscription(
+[5.745s]       | [01;36m[K^~~~[m[K
+[5.746s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:92:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[5.746s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:56:88:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[5.746s]    56 |  [01;31m[Knode->create_subscription<std_msgs::msg::Float32MultiArray>("average_depth", 10, rgb_callback)[m[K;
+[5.746s]       |  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.747s] 
+[10.137s] gmake[2]: *** [CMakeFiles/server.dir/build.make:76: CMakeFiles/server.dir/src/server.cpp.o] Error 1
+[10.138s] gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/server.dir/all] Error 2
+[10.138s] gmake: *** [Makefile:146: all] Error 2
+[10.141s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

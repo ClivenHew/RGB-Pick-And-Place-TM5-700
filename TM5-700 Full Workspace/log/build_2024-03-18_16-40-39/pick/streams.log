@@ -1,0 +1,46 @@
+[0.307s] Invoking command in '/home/lwenye/tmws/build/pick': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.451s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.547s] [ 16%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[0.548s] [ 50%] Built target logCheck
+[0.614s] [ 83%] Built target server
+[5.477s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, int32_t, double*, double*, double*)[m[K’:
+[5.477s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:70:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdepth_val[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.477s]    70 | bool DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, [01;35m[Kstd::int32_t depth_val[m[K, double* joint2, double* joint3, double* joint4) {
+[5.477s]       |                                                                                [01;35m[K~~~~~~~~~~~~~^~~~~~~~~[m[K
+[5.701s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[5.702s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:283:67:[m[K [01;35m[Kwarning: [m[Ksuggest parentheses around ‘[01m[K&&[m[K’ within ‘[01m[K||[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wparentheses-Wparentheses]8;;[m[K]
+[5.702s]   283 |                 if (msg->data == "movePoint1" || [01;35m[Kmsg->data == "1" && depth > 220[m[K) {
+[5.702s]       |                                                  [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[5.806s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[5.806s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:267:18:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Klast_command_int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.806s]   267 |     std::int32_t [01;35m[Klast_command_int[m[K = -1;
+[5.806s]       |                  [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[5.806s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:268:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcheck[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.806s]   268 |     bool [01;35m[Kcheck[m[K = false;
+[5.806s]       |          [01;35m[K^~~~~[m[K
+[19.550s] [100%] [32m[1mLinking CXX executable pick_place[0m
+[20.604s] [100%] Built target pick_place
+[20.623s] Invoked command in '/home/lwenye/tmws/build/pick' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[20.682s] Invoking command in '/home/lwenye/tmws/build/pick': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/pick
+[20.695s] -- Install configuration: ""
+[20.695s] -- Installing: /home/lwenye/tmws/install/pick/lib/pick/server
+[20.698s] -- Set runtime path of "/home/lwenye/tmws/install/pick/lib/pick/server" to ""
+[20.699s] -- Installing: /home/lwenye/tmws/install/pick/lib/pick/pick_place
+[20.707s] -- Set runtime path of "/home/lwenye/tmws/install/pick/lib/pick/pick_place" to ""
+[20.708s] -- Up-to-date: /home/lwenye/tmws/install/pick/lib/pick/logCheck
+[20.708s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/package_run_dependencies/pick
+[20.709s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/parent_prefix_path/pick
+[20.709s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.sh
+[20.709s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.dsv
+[20.709s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/path.sh
+[20.709s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/path.dsv
+[20.710s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.bash
+[20.710s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.sh
+[20.710s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.zsh
+[20.710s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.dsv
+[20.710s] -- Installing: /home/lwenye/tmws/install/pick/share/pick/package.dsv
+[20.710s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/packages/pick
+[20.711s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig.cmake
+[20.711s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig-version.cmake
+[20.711s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/package.xml
+[20.713s] Invoked command in '/home/lwenye/tmws/build/pick' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/pick

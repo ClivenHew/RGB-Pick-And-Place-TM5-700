@@ -1,0 +1,81 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:330:140:[m[K [01;31m[Kerror: [m[K‘[01m[Kreverse_movemnt[m[K’ was not declared in this scope; did you mean ‘[01m[Kreverse_movement[m[K’?
+  330 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &[01;31m[Kreverse_movemnt[m[K] {
+      |                                                                                                                                            [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |                                                                                                                                            [32m[Kreverse_movement[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:337:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kreverse_movement[m[K’ is not captured
+  337 |                     if ([01;31m[Kreverse_movement[m[K == false) {
+      |                         [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:330:155:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  330 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movemnt[01;36m[K][m[K {
+      |                                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:327:209:[m[K [01;36m[Knote: [m[K‘[01m[Kbool& reverse_movement[m[K’ declared here
+  327 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                                                                 [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:343:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kreverse_movement[m[K’ is not captured
+  343 |                             [01;31m[Kreverse_movement[m[K = true;
+      |                             [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:330:155:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  330 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movemnt[01;36m[K][m[K {
+      |                                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:327:209:[m[K [01;36m[Knote: [m[K‘[01m[Kbool& reverse_movement[m[K’ declared here
+  327 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                                                                 [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:346:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kreverse_movement[m[K’ is not captured
+  346 |                     else if ([01;31m[Kreverse_movement[m[K == true) {
+      |                              [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:330:155:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  330 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movemnt[01;36m[K][m[K {
+      |                                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:327:209:[m[K [01;36m[Knote: [m[K‘[01m[Kbool& reverse_movement[m[K’ declared here
+  327 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                                                                 [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:352:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kreverse_movement[m[K’ is not captured
+  352 |                             [01;31m[Kreverse_movement[m[K = false;
+      |                             [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:330:155:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  330 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movemnt[01;36m[K][m[K {
+      |                                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:327:209:[m[K [01;36m[Knote: [m[K‘[01m[Kbool& reverse_movement[m[K’ declared here
+  327 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                                                                 [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kreverse_movement[m[K’ is not captured
+  381 |                     if ([01;31m[Kreverse_movement[m[K == false) {
+      |                         [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:330:155:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  330 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movemnt[01;36m[K][m[K {
+      |                                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:327:209:[m[K [01;36m[Knote: [m[K‘[01m[Kbool& reverse_movement[m[K’ declared here
+  327 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                                                                 [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:387:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kreverse_movement[m[K’ is not captured
+  387 |                             [01;31m[Kreverse_movement[m[K = true;
+      |                             [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:330:155:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  330 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movemnt[01;36m[K][m[K {
+      |                                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:327:209:[m[K [01;36m[Knote: [m[K‘[01m[Kbool& reverse_movement[m[K’ declared here
+  327 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                                                                 [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:390:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kreverse_movement[m[K’ is not captured
+  390 |                     else if ([01;31m[Kreverse_movement[m[K == true) {
+      |                              [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:330:155:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  330 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movemnt[01;36m[K][m[K {
+      |                                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:327:209:[m[K [01;36m[Knote: [m[K‘[01m[Kbool& reverse_movement[m[K’ declared here
+  327 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                                                                 [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:396:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kreverse_movement[m[K’ is not captured
+  396 |                             [01;31m[Kreverse_movement[m[K = false;
+      |                             [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:330:155:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  330 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movemnt[01;36m[K][m[K {
+      |                                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:327:209:[m[K [01;36m[Knote: [m[K‘[01m[Kbool& reverse_movement[m[K’ declared here
+  327 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                                                                 [01;36m[K^[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

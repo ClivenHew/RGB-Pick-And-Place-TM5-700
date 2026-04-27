@@ -1,0 +1,44 @@
+[0.304s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.376s] [35m[1mConsolidate compiler generated dependencies of target server[0m
+[0.383s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.421s] [ 33%] Built target server
+[0.427s] [ 66%] Built target logCheck
+[0.428s] [ 83%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[3.075s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kvoid resetPosition(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, std::shared_ptr<rclcpp::Node>)[m[K’:
+[3.075s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:17:112:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[3.075s]    17 | void resetPosition(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, [01;35m[Kstd::shared_ptr<rclcpp::Node> node[m[K) {
+[3.075s]       |                                                                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[3.078s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kvoid Point1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, std::shared_ptr<rclcpp::Node>)[m[K’:
+[3.078s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:68:105:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[3.078s]    68 | void Point1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, [01;35m[Kstd::shared_ptr<rclcpp::Node> node[m[K) {
+[3.078s]       |                                                                           [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[3.081s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kvoid Point2(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, std::shared_ptr<rclcpp::Node>)[m[K’:
+[3.081s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:119:105:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[3.082s]   119 | void Point2(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, [01;35m[Kstd::shared_ptr<rclcpp::Node> node[m[K) {
+[3.082s]       |                                                                           [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[10.842s] [100%] [32m[1mLinking CXX executable pick_place[0m
+[11.306s] [100%] Built target pick_place
+[11.319s] Invoked command in '/home/lwenye/tmws/build/pick' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[11.351s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/pick
+[11.359s] -- Install configuration: ""
+[11.359s] -- Installing: /home/lwenye/tmws/install/pick/lib/pick/server
+[11.360s] -- Set runtime path of "/home/lwenye/tmws/install/pick/lib/pick/server" to ""
+[11.360s] -- Installing: /home/lwenye/tmws/install/pick/lib/pick/pick_place
+[11.366s] -- Set runtime path of "/home/lwenye/tmws/install/pick/lib/pick/pick_place" to ""
+[11.366s] -- Up-to-date: /home/lwenye/tmws/install/pick/lib/pick/logCheck
+[11.366s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/package_run_dependencies/pick
+[11.367s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/parent_prefix_path/pick
+[11.367s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.sh
+[11.367s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.dsv
+[11.367s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/path.sh
+[11.367s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/path.dsv
+[11.367s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.bash
+[11.367s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.sh
+[11.367s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.zsh
+[11.367s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.dsv
+[11.367s] -- Installing: /home/lwenye/tmws/install/pick/share/pick/package.dsv
+[11.367s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/packages/pick
+[11.367s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig.cmake
+[11.368s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig-version.cmake
+[11.368s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/package.xml
+[11.369s] Invoked command in '/home/lwenye/tmws/build/pick' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/pick

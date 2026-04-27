@@ -1,0 +1,48 @@
+[0.262s] Invoking command in '/home/lwenye/tmws/build/demo': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/demo -- -j8 -l8
+[0.388s] [  7%] Built target demo_send_script
+[0.397s] [ 14%] Built target demo_ask_sta
+[0.398s] [ 21%] Built target demo_set_positions
+[0.399s] [ 28%] Built target demo_connect_tm
+[0.415s] [ 35%] Built target demo_set_event
+[0.418s] [ 42%] Built target demo_write_item
+[0.421s] [ 50%] Built target demo_set_io
+[0.429s] [ 57%] Built target demo_ask_item
+[0.485s] [ 64%] Built target demo_get_sct_response
+[0.499s] [ 71%] Built target demo_get_feedback
+[0.512s] [ 78%] Built target demo_get_sta_response
+[0.515s] [ 85%] Built target demo_get_svr_response
+[0.519s] [ 92%] Built target demo_get_torque_feedback
+[0.528s] [100%] Built target demo_leave_listen_node
+[0.546s] Invoked command in '/home/lwenye/tmws/build/demo' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/demo -- -j8 -l8
+[0.727s] Invoking command in '/home/lwenye/tmws/build/demo': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/demo
+[0.741s] -- Install configuration: ""
+[0.741s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_send_script
+[0.742s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_ask_sta
+[0.743s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_connect_tm
+[0.743s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_set_event
+[0.744s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_set_io
+[0.745s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_set_positions
+[0.746s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_write_item
+[0.747s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_ask_item
+[0.748s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_get_feedback
+[0.749s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_get_torque_feedback
+[0.750s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_get_sct_response
+[0.752s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_get_sta_response
+[0.755s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_get_svr_response
+[0.756s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_leave_listen_node
+[0.756s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/ament_index/resource_index/package_run_dependencies/demo
+[0.757s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/ament_index/resource_index/parent_prefix_path/demo
+[0.757s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/environment/ament_prefix_path.sh
+[0.757s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/environment/ament_prefix_path.dsv
+[0.758s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/environment/path.sh
+[0.758s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/environment/path.dsv
+[0.759s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/local_setup.bash
+[0.759s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/local_setup.sh
+[0.759s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/local_setup.zsh
+[0.760s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/local_setup.dsv
+[0.760s] -- Installing: /home/lwenye/tmws/install/demo/share/demo/package.dsv
+[0.761s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/ament_index/resource_index/packages/demo
+[0.761s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/cmake/demoConfig.cmake
+[0.761s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/cmake/demoConfig-version.cmake
+[0.761s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/package.xml
+[0.968s] Invoked command in '/home/lwenye/tmws/build/demo' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/demo

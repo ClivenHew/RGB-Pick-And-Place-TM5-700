@@ -1,0 +1,315 @@
+[0.507s] Invoking command in '/home/lwenye/tmws/build/trajectory_msgs': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/lwenye/tmws/install/std_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/lwenye/tmws/src/common_interfaces/trajectory_msgs -DCMAKE_INSTALL_PREFIX=/home/lwenye/tmws/install/trajectory_msgs
+[0.661s] -- The C compiler identification is GNU 11.4.0
+[0.818s] -- The CXX compiler identification is GNU 11.4.0
+[0.844s] -- Detecting C compiler ABI info
+[1.052s] -- Detecting C compiler ABI info - done
+[1.076s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.077s] -- Detecting C compile features
+[1.078s] -- Detecting C compile features - done
+[1.084s] -- Detecting CXX compiler ABI info
+[1.319s] -- Detecting CXX compiler ABI info - done
+[1.341s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.342s] -- Detecting CXX compile features
+[1.342s] -- Detecting CXX compile features - done
+[1.350s] -- Found ament_cmake: 1.3.7 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.956s] -- Found Python3: /usr/bin/python3.10 (found version "3.10.12") found components: Interpreter 
+[2.320s] -- Found builtin_interfaces: 1.2.1 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[2.464s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.488s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.524s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.581s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.663s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.715s] -- Found geometry_msgs: 5.3.0 (/home/lwenye/tmws/install/geometry_msgs/share/geometry_msgs/cmake)
+[3.012s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[4.143s] -- Found ament_cmake_cppcheck: 0.12.10 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)
+[4.156s] -- Found ament_cmake_cpplint: 0.12.10 (/opt/ros/humble/share/ament_cmake_cpplint/cmake)
+[4.168s] -- Found ament_cmake_uncrustify: 0.12.10 (/opt/ros/humble/share/ament_cmake_uncrustify/cmake)
+[4.184s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[5.741s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.317s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.414s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[6.424s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[6.541s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[6.541s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[6.541s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[6.542s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[6.689s] -- Found PythonExtra: .so  
+[6.955s] -- Found ament_cmake_flake8: 0.12.10 (/opt/ros/humble/share/ament_cmake_flake8/cmake)
+[6.966s] -- Found ament_cmake_pep257: 0.12.10 (/opt/ros/humble/share/ament_cmake_pep257/cmake)
+[7.008s] -- Configuring done
+[7.125s] -- Generating done
+[7.133s] -- Build files have been written to: /home/lwenye/tmws/build/trajectory_msgs
+[7.161s] Invoked command in '/home/lwenye/tmws/build/trajectory_msgs' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/lwenye/tmws/install/std_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/lwenye/tmws/src/common_interfaces/trajectory_msgs -DCMAKE_INSTALL_PREFIX=/home/lwenye/tmws/install/trajectory_msgs
+[7.162s] Invoking command in '/home/lwenye/tmws/build/trajectory_msgs': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/lwenye/tmws/install/std_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/trajectory_msgs -- -j8 -l8
+[7.537s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[7.618s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[7.664s] [  3%] Built target ament_cmake_python_copy_trajectory_msgs
+[9.482s] running egg_info
+[9.486s] creating trajectory_msgs.egg-info
+[9.487s] writing trajectory_msgs.egg-info/PKG-INFO
+[9.487s] writing dependency_links to trajectory_msgs.egg-info/dependency_links.txt
+[9.488s] writing top-level names to trajectory_msgs.egg-info/top_level.txt
+[9.489s] writing manifest file 'trajectory_msgs.egg-info/SOURCES.txt'
+[9.495s] reading manifest file 'trajectory_msgs.egg-info/SOURCES.txt'
+[9.497s] writing manifest file 'trajectory_msgs.egg-info/SOURCES.txt'
+[9.679s] [  3%] Built target ament_cmake_python_build_trajectory_msgs_egg
+[13.804s] [  3%] Built target trajectory_msgs__cpp
+[16.965s] [  5%] [32mBuilding C object CMakeFiles/trajectory_msgs__rosidl_generator_c.dir/rosidl_generator_c/trajectory_msgs/msg/detail/joint_trajectory__functions.c.o[0m
+[17.372s] [  7%] [32mBuilding C object CMakeFiles/trajectory_msgs__rosidl_generator_c.dir/rosidl_generator_c/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__functions.c.o[0m
+[17.675s] [  9%] [32mBuilding C object CMakeFiles/trajectory_msgs__rosidl_generator_c.dir/rosidl_generator_c/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__functions.c.o[0m
+[18.335s] [ 10%] [32mBuilding C object CMakeFiles/trajectory_msgs__rosidl_generator_c.dir/rosidl_generator_c/trajectory_msgs/msg/detail/joint_trajectory_point__functions.c.o[0m
+[18.536s] [ 12%] [32m[1mLinking C shared library libtrajectory_msgs__rosidl_generator_c.so[0m
+[18.703s] [ 12%] Built target trajectory_msgs__rosidl_generator_c
+[18.741s] [ 14%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[22.372s] [ 16%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/trajectory_msgs/msg/detail/joint_trajectory__type_support.cpp.o[0m
+[24.314s] [ 18%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__type_support.cpp.o[0m
+[26.130s] [ 20%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__type_support.cpp.o[0m
+[27.578s] [ 21%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/trajectory_msgs/msg/detail/joint_trajectory_point__type_support.cpp.o[0m
+[29.127s] [ 23%] [32m[1mLinking CXX shared library libtrajectory_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[29.476s] [ 23%] Built target trajectory_msgs__rosidl_typesupport_introspection_cpp
+[29.506s] [ 25%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[31.298s] [ 27%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/trajectory_msgs/msg/joint_trajectory__type_support.cpp.o[0m
+[31.480s] [ 29%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/trajectory_msgs/msg/multi_dof_joint_trajectory_point__type_support.cpp.o[0m
+[31.591s] [ 30%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/trajectory_msgs/msg/multi_dof_joint_trajectory__type_support.cpp.o[0m
+[31.752s] [ 32%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/trajectory_msgs/msg/joint_trajectory_point__type_support.cpp.o[0m
+[31.849s] [ 34%] [32m[1mLinking CXX shared library libtrajectory_msgs__rosidl_typesupport_c.so[0m
+[31.998s] [ 34%] Built target trajectory_msgs__rosidl_typesupport_c
+[32.036s] [ 36%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[34.172s] [ 38%] [32mBuilding C object CMakeFiles/trajectory_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/trajectory_msgs/msg/detail/joint_trajectory__type_support.c.o[0m
+[34.300s] [ 40%] [32mBuilding C object CMakeFiles/trajectory_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__type_support.c.o[0m
+[34.430s] [ 41%] [32mBuilding C object CMakeFiles/trajectory_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__type_support.c.o[0m
+[34.567s] [ 43%] [32mBuilding C object CMakeFiles/trajectory_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/trajectory_msgs/msg/detail/joint_trajectory_point__type_support.c.o[0m
+[34.714s] [ 45%] [32m[1mLinking C shared library libtrajectory_msgs__rosidl_typesupport_introspection_c.so[0m
+[34.821s] [ 45%] Built target trajectory_msgs__rosidl_typesupport_introspection_c
+[34.853s] [ 47%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[37.237s] [ 49%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/trajectory_msgs/msg/detail/joint_trajectory__type_support_c.cpp.o[0m
+[38.197s] [ 50%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__type_support_c.cpp.o[0m
+[39.181s] [ 52%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__type_support_c.cpp.o[0m
+[40.186s] [ 54%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/trajectory_msgs/msg/detail/joint_trajectory_point__type_support_c.cpp.o[0m
+[41.280s] [ 56%] [32m[1mLinking CXX shared library libtrajectory_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[41.547s] [ 56%] Built target trajectory_msgs__rosidl_typesupport_fastrtps_c
+[41.572s] [ 58%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[43.431s] [ 60%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/trajectory_msgs/msg/detail/dds_fastrtps/joint_trajectory__type_support.cpp.o[0m
+[44.885s] [ 61%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/trajectory_msgs/msg/detail/dds_fastrtps/multi_dof_joint_trajectory_point__type_support.cpp.o[0m
+[46.341s] [ 63%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/trajectory_msgs/msg/detail/dds_fastrtps/multi_dof_joint_trajectory__type_support.cpp.o[0m
+[47.731s] [ 65%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/trajectory_msgs/msg/detail/dds_fastrtps/joint_trajectory_point__type_support.cpp.o[0m
+[48.692s] [ 67%] [32m[1mLinking CXX shared library libtrajectory_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[48.915s] [ 67%] Built target trajectory_msgs__rosidl_typesupport_fastrtps_cpp
+[48.939s] [ 69%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[50.109s] [ 70%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/trajectory_msgs/msg/joint_trajectory__type_support.cpp.o[0m
+[50.641s] [ 72%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/trajectory_msgs/msg/multi_dof_joint_trajectory_point__type_support.cpp.o[0m
+[51.279s] [ 74%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/trajectory_msgs/msg/multi_dof_joint_trajectory__type_support.cpp.o[0m
+[51.895s] [ 76%] [32mBuilding CXX object CMakeFiles/trajectory_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/trajectory_msgs/msg/joint_trajectory_point__type_support.cpp.o[0m
+[52.529s] [ 78%] [32m[1mLinking CXX shared library libtrajectory_msgs__rosidl_typesupport_cpp.so[0m
+[52.615s] [ 78%] Built target trajectory_msgs__rosidl_typesupport_cpp
+[52.659s] [ 78%] Built target trajectory_msgs
+[52.704s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[55.025s] [ 80%] Built target trajectory_msgs__py
+[55.064s] [ 81%] [32mBuilding C object CMakeFiles/trajectory_msgs__rosidl_generator_py.dir/rosidl_generator_py/trajectory_msgs/msg/_joint_trajectory_s.c.o[0m
+[55.293s] [ 83%] [32mBuilding C object CMakeFiles/trajectory_msgs__rosidl_generator_py.dir/rosidl_generator_py/trajectory_msgs/msg/_multi_dof_joint_trajectory_point_s.c.o[0m
+[55.514s] [ 85%] [32mBuilding C object CMakeFiles/trajectory_msgs__rosidl_generator_py.dir/rosidl_generator_py/trajectory_msgs/msg/_multi_dof_joint_trajectory_s.c.o[0m
+[55.751s] [ 87%] [32mBuilding C object CMakeFiles/trajectory_msgs__rosidl_generator_py.dir/rosidl_generator_py/trajectory_msgs/msg/_joint_trajectory_point_s.c.o[0m
+[56.046s] [ 89%] [32m[1mLinking C shared library rosidl_generator_py/trajectory_msgs/libtrajectory_msgs__rosidl_generator_py.so[0m
+[56.144s] [ 89%] Built target trajectory_msgs__rosidl_generator_py
+[56.192s] [ 90%] [32mBuilding C object CMakeFiles/trajectory_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/trajectory_msgs/_trajectory_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[56.421s] [ 92%] [32m[1mLinking C shared library rosidl_generator_py/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[56.506s] [ 92%] Built target trajectory_msgs__rosidl_typesupport_fastrtps_c__pyext
+[56.550s] [ 94%] [32mBuilding C object CMakeFiles/trajectory_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/trajectory_msgs/_trajectory_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[56.788s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[56.894s] [ 96%] Built target trajectory_msgs__rosidl_typesupport_c__pyext
+[56.940s] [ 98%] [32mBuilding C object CMakeFiles/trajectory_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/trajectory_msgs/_trajectory_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[57.197s] [100%] [32m[1mLinking C shared library rosidl_generator_py/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[57.294s] [100%] Built target trajectory_msgs__rosidl_typesupport_introspection_c__pyext
+[57.317s] Invoked command in '/home/lwenye/tmws/build/trajectory_msgs' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/lwenye/tmws/install/std_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/trajectory_msgs -- -j8 -l8
+[57.572s] Invoking command in '/home/lwenye/tmws/build/trajectory_msgs': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/lwenye/tmws/install/std_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/trajectory_msgs
+[57.588s] -- Install configuration: ""
+[57.588s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/ament_index/resource_index/rosidl_interfaces/trajectory_msgs
+[57.588s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs
+[57.589s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg
+[57.589s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/rosidl_generator_c__visibility_control.h
+[57.589s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/joint_trajectory_point.h
+[57.590s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/multi_dof_joint_trajectory_point.h
+[57.590s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/multi_dof_joint_trajectory.h
+[57.590s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/joint_trajectory.h
+[57.590s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail
+[57.590s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__functions.c
+[57.591s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__struct.h
+[57.591s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__functions.c
+[57.591s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__type_support.h
+[57.591s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__functions.h
+[57.592s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__type_support.h
+[57.592s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__functions.h
+[57.592s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__struct.h
+[57.592s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__struct.h
+[57.592s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__struct.h
+[57.593s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__functions.h
+[57.593s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__type_support.h
+[57.593s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__type_support.h
+[57.593s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__functions.c
+[57.593s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__functions.c
+[57.593s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__functions.h
+[57.594s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/environment/library_path.sh
+[57.594s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/environment/library_path.dsv
+[57.594s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_generator_c.so
+[57.595s] -- Set runtime path of "/home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_generator_c.so" to ""
+[57.595s] -- Up-to-date: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs
+[57.595s] -- Up-to-date: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg
+[57.595s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[57.595s] -- Up-to-date: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail
+[57.596s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__rosidl_typesupport_fastrtps_c.h
+[57.596s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__rosidl_typesupport_fastrtps_c.h
+[57.596s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__rosidl_typesupport_fastrtps_c.h
+[57.596s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__rosidl_typesupport_fastrtps_c.h
+[57.596s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_fastrtps_c.so
+[57.597s] -- Set runtime path of "/home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[57.597s] -- Up-to-date: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs
+[57.597s] -- Up-to-date: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg
+[57.597s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/multi_dof_joint_trajectory.hpp
+[57.598s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/joint_trajectory_point.hpp
+[57.598s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/joint_trajectory.hpp
+[57.598s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/multi_dof_joint_trajectory_point.hpp
+[57.598s] -- Up-to-date: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail
+[57.599s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__traits.hpp
+[57.599s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__builder.hpp
+[57.599s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__struct.hpp
+[57.599s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__builder.hpp
+[57.599s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__traits.hpp
+[57.600s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__struct.hpp
+[57.600s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__struct.hpp
+[57.600s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__builder.hpp
+[57.600s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__traits.hpp
+[57.600s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__builder.hpp
+[57.601s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__traits.hpp
+[57.601s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__struct.hpp
+[57.601s] -- Up-to-date: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs
+[57.601s] -- Up-to-date: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg
+[57.602s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[57.602s] -- Up-to-date: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail
+[57.602s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/dds_fastrtps
+[57.602s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[57.603s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[57.603s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__rosidl_typesupport_fastrtps_cpp.hpp
+[57.603s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__rosidl_typesupport_fastrtps_cpp.hpp
+[57.604s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_fastrtps_cpp.so
+[57.604s] -- Set runtime path of "/home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[57.605s] -- Up-to-date: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs
+[57.605s] -- Up-to-date: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg
+[57.606s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[57.606s] -- Up-to-date: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail
+[57.606s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__rosidl_typesupport_introspection_c.h
+[57.607s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__type_support.c
+[57.607s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__type_support.c
+[57.607s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__rosidl_typesupport_introspection_c.h
+[57.607s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__type_support.c
+[57.607s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__rosidl_typesupport_introspection_c.h
+[57.608s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__rosidl_typesupport_introspection_c.h
+[57.608s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__type_support.c
+[57.608s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_introspection_c.so
+[57.608s] -- Set runtime path of "/home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_introspection_c.so" to ""
+[57.609s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_c.so
+[57.610s] -- Set runtime path of "/home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_c.so" to ""
+[57.610s] -- Up-to-date: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs
+[57.610s] -- Up-to-date: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg
+[57.610s] -- Up-to-date: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail
+[57.611s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__rosidl_typesupport_introspection_cpp.hpp
+[57.611s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory_point__type_support.cpp
+[57.611s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__type_support.cpp
+[57.611s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__rosidl_typesupport_introspection_cpp.hpp
+[57.612s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__type_support.cpp
+[57.612s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory_point__type_support.cpp
+[57.612s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/multi_dof_joint_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[57.612s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/include/trajectory_msgs/trajectory_msgs/msg/detail/joint_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[57.612s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_introspection_cpp.so
+[57.613s] -- Set runtime path of "/home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[57.613s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_cpp.so
+[57.614s] -- Set runtime path of "/home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_typesupport_cpp.so" to ""
+[57.615s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/environment/pythonpath.sh
+[57.615s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/environment/pythonpath.dsv
+[57.615s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs-5.3.0-py3.10.egg-info
+[57.615s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs-5.3.0-py3.10.egg-info/PKG-INFO
+[57.616s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs-5.3.0-py3.10.egg-info/SOURCES.txt
+[57.616s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs-5.3.0-py3.10.egg-info/top_level.txt
+[57.616s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs-5.3.0-py3.10.egg-info/dependency_links.txt
+[57.616s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs
+[57.617s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[57.617s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[57.617s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/_trajectory_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[57.618s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[57.618s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/__init__.py
+[57.619s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/libtrajectory_msgs__rosidl_generator_py.so
+[57.619s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/_trajectory_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[57.619s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg
+[57.620s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_joint_trajectory_point.py
+[57.620s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_multi_dof_joint_trajectory_s.c
+[57.620s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_multi_dof_joint_trajectory_point_s.c
+[57.620s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/__init__.py
+[57.621s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_joint_trajectory_point_s.c
+[57.621s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_joint_trajectory_s.c
+[57.622s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_multi_dof_joint_trajectory.py
+[57.622s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_joint_trajectory.py
+[57.622s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_multi_dof_joint_trajectory_point.py
+[57.622s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/_trajectory_msgs_s.ep.rosidl_typesupport_c.c
+[57.706s] Listing '/home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs'...
+[57.706s] Compiling '/home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/__init__.py'...
+[57.706s] Listing '/home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg'...
+[57.706s] Compiling '/home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/__init__.py'...
+[57.707s] Compiling '/home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_joint_trajectory.py'...
+[57.707s] Compiling '/home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_joint_trajectory_point.py'...
+[57.707s] Compiling '/home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_multi_dof_joint_trajectory.py'...
+[57.707s] Compiling '/home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/msg/_multi_dof_joint_trajectory_point.py'...
+[57.721s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[57.722s] -- Set runtime path of "/home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[57.723s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[57.724s] -- Set runtime path of "/home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[57.724s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[57.725s] -- Set runtime path of "/home/lwenye/tmws/install/trajectory_msgs/local/lib/python3.10/dist-packages/trajectory_msgs/trajectory_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[57.725s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_generator_py.so
+[57.726s] -- Set runtime path of "/home/lwenye/tmws/install/trajectory_msgs/lib/libtrajectory_msgs__rosidl_generator_py.so" to ""
+[57.726s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/msg/JointTrajectory.idl
+[57.726s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/msg/JointTrajectoryPoint.idl
+[57.727s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/msg/MultiDOFJointTrajectory.idl
+[57.727s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/msg/MultiDOFJointTrajectoryPoint.idl
+[57.727s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/msg/JointTrajectory.msg
+[57.728s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/msg/JointTrajectoryPoint.msg
+[57.728s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/msg/MultiDOFJointTrajectory.msg
+[57.728s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/msg/MultiDOFJointTrajectoryPoint.msg
+[57.728s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/ament_index/resource_index/package_run_dependencies/trajectory_msgs
+[57.729s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/ament_index/resource_index/parent_prefix_path/trajectory_msgs
+[57.729s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/environment/ament_prefix_path.sh
+[57.729s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/environment/ament_prefix_path.dsv
+[57.730s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/environment/path.sh
+[57.730s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/environment/path.dsv
+[57.730s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/local_setup.bash
+[57.731s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/local_setup.sh
+[57.731s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/local_setup.zsh
+[57.731s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/local_setup.dsv
+[57.731s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/package.dsv
+[57.732s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/ament_index/resource_index/packages/trajectory_msgs
+[57.732s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_generator_cExport.cmake
+[57.732s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_generator_cExport-noconfig.cmake
+[57.733s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[57.733s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[57.733s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_generator_cppExport.cmake
+[57.734s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[57.734s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[57.734s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_introspection_cExport.cmake
+[57.735s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[57.735s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_cExport.cmake
+[57.735s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[57.736s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[57.736s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[57.737s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_cppExport.cmake
+[57.737s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[57.738s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_generator_pyExport.cmake
+[57.738s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/export_trajectory_msgs__rosidl_generator_pyExport-noconfig.cmake
+[57.738s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/rosidl_cmake-extras.cmake
+[57.739s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[57.739s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[57.739s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[57.739s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[57.740s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[57.740s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[57.740s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgsConfig.cmake
+[57.740s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/cmake/trajectory_msgsConfig-version.cmake
+[57.741s] -- Installing: /home/lwenye/tmws/install/trajectory_msgs/share/trajectory_msgs/package.xml
+[57.745s] Invoked command in '/home/lwenye/tmws/build/trajectory_msgs' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/lwenye/tmws/install/std_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/trajectory_msgs

@@ -1,0 +1,24 @@
+[2.919s] Invoking command in '/home/lwenye/tmws/src/tmr_ros2-humble/techman_robot_get_status': PYTHONPATH=/home/lwenye/tmws/build/tm_get_status/prefix_override:/home/lwenye/tmws/install/tm_get_status/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../build/tm_get_status build --build-base /home/lwenye/tmws/build/tm_get_status/build install --record /home/lwenye/tmws/build/tm_get_status/install.log --single-version-externally-managed
+[3.368s] running egg_info
+[3.372s] writing ../../../build/tm_get_status/tm_get_status.egg-info/PKG-INFO
+[3.373s] writing dependency_links to ../../../build/tm_get_status/tm_get_status.egg-info/dependency_links.txt
+[3.373s] writing entry points to ../../../build/tm_get_status/tm_get_status.egg-info/entry_points.txt
+[3.374s] writing requirements to ../../../build/tm_get_status/tm_get_status.egg-info/requires.txt
+[3.374s] writing top-level names to ../../../build/tm_get_status/tm_get_status.egg-info/top_level.txt
+[3.375s] reading manifest file '../../../build/tm_get_status/tm_get_status.egg-info/SOURCES.txt'
+[3.376s] writing manifest file '../../../build/tm_get_status/tm_get_status.egg-info/SOURCES.txt'
+[3.376s] running build
+[3.377s] running build_py
+[3.377s] running install
+[3.378s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[3.378s]   warnings.warn(
+[3.378s] running install_lib
+[3.381s] running install_data
+[3.382s] running install_egg_info
+[3.388s] removing '/home/lwenye/tmws/install/tm_get_status/lib/python3.10/site-packages/tm_get_status-1.0.1-py3.10.egg-info' (and everything under it)
+[3.389s] Copying ../../../build/tm_get_status/tm_get_status.egg-info to /home/lwenye/tmws/install/tm_get_status/lib/python3.10/site-packages/tm_get_status-1.0.1-py3.10.egg-info
+[3.390s] running install_scripts
+[3.435s] Installing image_talker script to /home/lwenye/tmws/install/tm_get_status/lib/tm_get_status
+[3.435s] Installing status_talker script to /home/lwenye/tmws/install/tm_get_status/lib/tm_get_status
+[3.436s] writing list of installed files to '/home/lwenye/tmws/build/tm_get_status/install.log'
+[3.736s] Invoked command in '/home/lwenye/tmws/src/tmr_ros2-humble/techman_robot_get_status' returned '0': PYTHONPATH=/home/lwenye/tmws/build/tm_get_status/prefix_override:/home/lwenye/tmws/install/tm_get_status/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../build/tm_get_status build --build-base /home/lwenye/tmws/build/tm_get_status/build install --record /home/lwenye/tmws/build/tm_get_status/install.log --single-version-externally-managed

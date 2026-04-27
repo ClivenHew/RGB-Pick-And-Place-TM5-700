@@ -1,0 +1,24 @@
+[0.964s] Invoking command in '/home/lwenye/tmws/build/tm_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/tm_msgs -- -j8 -l8
+[3.040s] [  0%] Built target tm_msgs__cpp
+[3.041s] [  0%] Built target ament_cmake_python_copy_tm_msgs
+[3.041s] [ 12%] Built target tm_msgs__rosidl_generator_c
+[3.042s] [ 24%] Built target tm_msgs__rosidl_typesupport_cpp
+[3.042s] [ 35%] Built target tm_msgs__rosidl_typesupport_fastrtps_cpp
+[3.043s] [ 47%] Built target tm_msgs__rosidl_typesupport_introspection_cpp
+[3.043s] [ 59%] Built target tm_msgs__rosidl_typesupport_introspection_c
+[3.044s] [ 71%] Built target tm_msgs__rosidl_typesupport_fastrtps_c
+[3.045s] [ 83%] Built target tm_msgs__rosidl_typesupport_c
+[3.045s] [ 83%] Built target tm_msgs
+[3.045s] [ 84%] Built target tm_msgs__py
+[3.046s] [ 95%] Built target tm_msgs__rosidl_generator_py
+[3.047s] [ 97%] Built target tm_msgs__rosidl_typesupport_fastrtps_c__pyext
+[3.047s] [ 99%] Built target tm_msgs__rosidl_typesupport_introspection_c__pyext
+[3.047s] [100%] Built target tm_msgs__rosidl_typesupport_c__pyext
+[3.047s] running egg_info
+[3.047s] writing tm_msgs.egg-info/PKG-INFO
+[3.047s] writing dependency_links to tm_msgs.egg-info/dependency_links.txt
+[3.047s] writing top-level names to tm_msgs.egg-info/top_level.txt
+[3.048s] reading manifest file 'tm_msgs.egg-info/SOURCES.txt'
+[3.048s] writing manifest file 'tm_msgs.egg-info/SOURCES.txt'
+[3.048s] [100%] Built target ament_cmake_python_build_tm_msgs_egg
+[3.683s] Invoked command in '/home/lwenye/tmws/build/tm_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/tm_msgs -- -j8 -l8

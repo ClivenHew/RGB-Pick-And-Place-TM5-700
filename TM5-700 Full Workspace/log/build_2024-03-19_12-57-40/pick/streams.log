@@ -1,0 +1,31 @@
+[0.427s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.581s] [35m[1mConsolidate compiler generated dependencies of target server[0m
+[0.607s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.650s] [ 16%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[0.686s] [ 50%] Built target pick_place
+[0.725s] [ 83%] Built target logCheck
+[16.181s] [100%] [32m[1mLinking CXX executable server[0m
+[17.037s] [100%] Built target server
+[17.054s] Invoked command in '/home/lwenye/tmws/build/pick' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[17.109s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/pick
+[17.119s] -- Install configuration: ""
+[17.119s] -- Installing: /home/lwenye/tmws/install/pick/lib/pick/server
+[17.126s] -- Set runtime path of "/home/lwenye/tmws/install/pick/lib/pick/server" to ""
+[17.126s] -- Up-to-date: /home/lwenye/tmws/install/pick/lib/pick/pick_place
+[17.126s] -- Up-to-date: /home/lwenye/tmws/install/pick/lib/pick/logCheck
+[17.127s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/package_run_dependencies/pick
+[17.127s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/parent_prefix_path/pick
+[17.128s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.sh
+[17.128s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.dsv
+[17.128s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/path.sh
+[17.128s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/path.dsv
+[17.128s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.bash
+[17.129s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.sh
+[17.129s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.zsh
+[17.129s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.dsv
+[17.129s] -- Installing: /home/lwenye/tmws/install/pick/share/pick/package.dsv
+[17.129s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/packages/pick
+[17.129s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig.cmake
+[17.129s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig-version.cmake
+[17.129s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/package.xml
+[17.132s] Invoked command in '/home/lwenye/tmws/build/pick' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/pick

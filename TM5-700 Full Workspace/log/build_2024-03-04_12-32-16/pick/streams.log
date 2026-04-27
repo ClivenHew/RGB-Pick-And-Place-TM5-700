@@ -1,0 +1,130 @@
+[0.284s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.396s] [ 25%] Built target server
+[0.396s] [ 37%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[0.409s] [ 62%] Built target logCheck
+[0.412s] [ 87%] Built target suction
+[2.799s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kvoid resetPosition(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, std::shared_ptr<rclcpp::Node>, rclcpp::executors::MultiThreadedExecutor&)[m[K’:
+[2.800s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:42:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = class rclcpp::Client<tm_msgs::srv::SetPositions>[m[K’ {aka ‘[01m[Kclass rclcpp::Client<tm_msgs::srv::SetPositions>[m[K’} has no member named ‘[01m[Kasync_wait_for_service[m[K’; did you mean ‘[01m[Kwait_for_service[m[K’?
+[2.800s]    42 |     client->[01;31m[Kasync_wait_for_service[m[K([client, request](const std::shared_future<rmw_service_info_t>& future) {
+[2.800s]       |             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.800s]       |             [32m[Kwait_for_service[m[K
+[2.800s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[2.800s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:47:22:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Krclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId[m[K’
+[2.800s]    47 |         result_future[01;31m[K->[m[Kset_on_completed([result_future]() {
+[2.800s]       |                      [01;31m[K^~[m[K
+[2.801s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[2.801s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:48:30:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Kconst rclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId[m[K’
+[2.801s]    48 |             if (result_future[01;31m[K->[m[Kvalid()) {
+[2.801s]       |                              [01;31m[K^~[m[K
+[2.801s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:49:44:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Kconst rclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId[m[K’
+[2.801s]    49 |                 auto result = result_future[01;31m[K->[m[Kget();
+[2.801s]       |                                            [01;31m[K^~[m[K
+[2.802s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[2.803s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:47:41:[m[K [01;31m[Kerror: [m[Kuse of deleted function ‘[01m[Krclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId::FutureAndRequestId(const rclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId&)[m[K’
+[2.803s]    47 |         result_future->set_on_completed([01;31m[K[result_future]() {[m[K
+[2.803s]       |                                         [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[2.803s]    48 | [01;31m[K            if (result_future->valid()) {[m[K
+[2.803s]       |             [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.803s]    49 | [01;31m[K                auto result = result_future->get();[m[K
+[2.803s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.803s]    50 | [01;31m[K                if(result->ok){[m[K
+[2.803s]       |                 [01;31m[K~~~~~~~~~~~~~~~[m[K          
+[2.803s]    51 | [01;31m[K                    RCLCPP_INFO_STREAM(rclcpp::get_logger("rclcpp"),"OK");[m[K
+[2.803s]       |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.803s]    52 | [01;31m[K                } else{[m[K
+[2.803s]       |                 [01;31m[K~~~~~~~[m[K                  
+[2.803s]    53 | [01;31m[K                    RCLCPP_INFO_STREAM(rclcpp::get_logger("rclcpp"),"not OK");[m[K
+[2.803s]       |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.803s]    54 | [01;31m[K                }[m[K
+[2.804s]       |                 [01;31m[K~[m[K                        
+[2.804s]    55 | [01;31m[K            } else {[m[K
+[2.804s]       |             [01;31m[K~~~~~~~~[m[K                     
+[2.804s]    56 | [01;31m[K                RCLCPP_ERROR_STREAM(rclcpp::get_logger("rclcpp"), "Failed to call service");[m[K
+[2.804s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.804s]    57 | [01;31m[K            }[m[K
+[2.804s]       |             [01;31m[K~[m[K                            
+[2.804s]    58 | [01;31m[K        }[m[K);
+[2.804s]       |         [01;31m[K~[m[K                                
+[2.804s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[2.804s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[2.804s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.804s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.804s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.804s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.804s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.804s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.804s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.804s]                  from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:1[m[K:
+[2.805s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:403:10:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId::FutureAndRequestId(const rclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId&)[m[K’ is implicitly deleted because the default definition would be ill-formed:
+[2.805s]   403 |   struct [01;36m[KFutureAndRequestId[m[K
+[2.805s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[2.805s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:403:10:[m[K [01;31m[Kerror: [m[Kuse of deleted function ‘[01m[Krclcpp::detail::FutureAndRequestId<FutureT>::FutureAndRequestId(const rclcpp::detail::FutureAndRequestId<FutureT>&) [with FutureT = std::future<std::shared_ptr<tm_msgs::srv::SetPositions_Response_<std::allocator<void> > > >][m[K’
+[2.805s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:107:3:[m[K [01;36m[Knote: [m[Kdeclared here
+[2.805s]   107 |   [01;36m[KFutureAndRequestId[m[K(const FutureAndRequestId & other) = delete;
+[2.805s]       |   [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[2.805s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:42:100:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kfuture[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.805s]    42 |     client->async_wait_for_service([client, request]([01;35m[Kconst std::shared_future<rmw_service_info_t>& future[m[K) {
+[2.805s]       |                                                      [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[2.805s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kvoid resetPosition(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, std::shared_ptr<rclcpp::Node>, rclcpp::executors::MultiThreadedExecutor&)[m[K’:
+[2.805s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:15:112:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.806s]    15 | void resetPosition(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, [01;35m[Kstd::shared_ptr<rclcpp::Node> node[m[K, rclcpp::executors::MultiThreadedExecutor& executor) {
+[2.806s]       |                                                                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[2.806s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:15:160:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kexecutor[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.806s]    15 | void resetPosition(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, std::shared_ptr<rclcpp::Node> node, [01;35m[Krclcpp::executors::MultiThreadedExecutor& executor[m[K) {
+[2.806s]       |                                                                                                                      [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[2.807s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kvoid moveCenter(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, std::shared_ptr<rclcpp::Node>, rclcpp::executors::MultiThreadedExecutor&)[m[K’:
+[2.807s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:93:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = class rclcpp::Client<tm_msgs::srv::SetPositions>[m[K’ {aka ‘[01m[Kclass rclcpp::Client<tm_msgs::srv::SetPositions>[m[K’} has no member named ‘[01m[Kasync_wait_for_service[m[K’; did you mean ‘[01m[Kwait_for_service[m[K’?
+[2.807s]    93 |     client->[01;31m[Kasync_wait_for_service[m[K([client, request](const std::shared_future<rmw_service_info_t>& future) {
+[2.808s]       |             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.808s]       |             [32m[Kwait_for_service[m[K
+[2.808s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[2.808s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:98:22:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Krclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId[m[K’
+[2.808s]    98 |         result_future[01;31m[K->[m[Kset_on_completed([result_future]() {
+[2.808s]       |                      [01;31m[K^~[m[K
+[2.808s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[2.808s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:99:30:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Kconst rclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId[m[K’
+[2.808s]    99 |             if (result_future[01;31m[K->[m[Kvalid()) {
+[2.808s]       |                              [01;31m[K^~[m[K
+[2.808s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:100:44:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Kconst rclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId[m[K’
+[2.808s]   100 |                 auto result = result_future[01;31m[K->[m[Kget();
+[2.808s]       |                                            [01;31m[K^~[m[K
+[2.810s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[2.810s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:98:41:[m[K [01;31m[Kerror: [m[Kuse of deleted function ‘[01m[Krclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId::FutureAndRequestId(const rclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId&)[m[K’
+[2.810s]    98 |         result_future->set_on_completed([01;31m[K[result_future]() {[m[K
+[2.810s]       |                                         [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[2.810s]    99 | [01;31m[K            if (result_future->valid()) {[m[K
+[2.810s]       |             [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.810s]   100 | [01;31m[K                auto result = result_future->get();[m[K
+[2.810s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.811s]   101 | [01;31m[K                if(result->ok){[m[K
+[2.811s]       |                 [01;31m[K~~~~~~~~~~~~~~~[m[K          
+[2.811s]   102 | [01;31m[K                    RCLCPP_INFO_STREAM(rclcpp::get_logger("rclcpp"),"OK");[m[K
+[2.811s]       |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.811s]   103 | [01;31m[K                } else{[m[K
+[2.811s]       |                 [01;31m[K~~~~~~~[m[K                  
+[2.811s]   104 | [01;31m[K                    RCLCPP_INFO_STREAM(rclcpp::get_logger("rclcpp"),"not OK");[m[K
+[2.811s]       |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.811s]   105 | [01;31m[K                }[m[K
+[2.811s]       |                 [01;31m[K~[m[K                        
+[2.811s]   106 | [01;31m[K            } else {[m[K
+[2.811s]       |             [01;31m[K~~~~~~~~[m[K                     
+[2.811s]   107 | [01;31m[K                RCLCPP_ERROR_STREAM(rclcpp::get_logger("rclcpp"), "Failed to call service");[m[K
+[2.811s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.811s]   108 | [01;31m[K            }[m[K
+[2.811s]       |             [01;31m[K~[m[K                            
+[2.812s]   109 | [01;31m[K        }[m[K);
+[2.812s]       |         [01;31m[K~[m[K                                
+[2.812s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:93:100:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kfuture[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.812s]    93 |     client->async_wait_for_service([client, request]([01;35m[Kconst std::shared_future<rmw_service_info_t>& future[m[K) {
+[2.812s]       |                                                      [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[2.812s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kvoid moveCenter(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, std::shared_ptr<rclcpp::Node>, rclcpp::executors::MultiThreadedExecutor&)[m[K’:
+[2.812s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:66:109:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.812s]    66 | void moveCenter(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, [01;35m[Kstd::shared_ptr<rclcpp::Node> node[m[K, rclcpp::executors::MultiThreadedExecutor& executor) {
+[2.812s]       |                                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[2.812s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:66:157:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kexecutor[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.812s]    66 | void moveCenter(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, std::shared_ptr<rclcpp::Node> node, [01;35m[Krclcpp::executors::MultiThreadedExecutor& executor[m[K) {
+[2.812s]       |                                                                                                                   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[5.444s] gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+[5.444s] gmake[1]: *** [CMakeFiles/Makefile2:169: CMakeFiles/pick_place.dir/all] Error 2
+[5.444s] gmake: *** [Makefile:146: all] Error 2
+[5.446s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

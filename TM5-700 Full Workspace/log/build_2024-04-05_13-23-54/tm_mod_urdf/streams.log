@@ -1,0 +1,24 @@
+[2.760s] Invoking command in '/home/lwenye/tmws/src/tmr_ros2-humble/tm_mod_urdf': PYTHONPATH=/home/lwenye/tmws/build/tm_mod_urdf/prefix_override:/home/lwenye/tmws/install/tm_mod_urdf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../build/tm_mod_urdf build --build-base /home/lwenye/tmws/build/tm_mod_urdf/build install --record /home/lwenye/tmws/build/tm_mod_urdf/install.log --single-version-externally-managed
+[3.234s] running egg_info
+[3.235s] writing ../../../build/tm_mod_urdf/tm_mod_urdf.egg-info/PKG-INFO
+[3.236s] writing dependency_links to ../../../build/tm_mod_urdf/tm_mod_urdf.egg-info/dependency_links.txt
+[3.237s] writing entry points to ../../../build/tm_mod_urdf/tm_mod_urdf.egg-info/entry_points.txt
+[3.237s] writing requirements to ../../../build/tm_mod_urdf/tm_mod_urdf.egg-info/requires.txt
+[3.237s] writing top-level names to ../../../build/tm_mod_urdf/tm_mod_urdf.egg-info/top_level.txt
+[3.240s] reading manifest file '../../../build/tm_mod_urdf/tm_mod_urdf.egg-info/SOURCES.txt'
+[3.244s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[3.244s]   warnings.warn(
+[3.244s] writing manifest file '../../../build/tm_mod_urdf/tm_mod_urdf.egg-info/SOURCES.txt'
+[3.244s] running build
+[3.244s] running build_py
+[3.244s] running install
+[3.244s] running install_lib
+[3.245s] running install_data
+[3.247s] running install_egg_info
+[3.250s] removing '/home/lwenye/tmws/install/tm_mod_urdf/lib/python3.10/site-packages/tm_mod_urdf-1.1.2-py3.10.egg-info' (and everything under it)
+[3.250s] Copying ../../../build/tm_mod_urdf/tm_mod_urdf.egg-info to /home/lwenye/tmws/install/tm_mod_urdf/lib/python3.10/site-packages/tm_mod_urdf-1.1.2-py3.10.egg-info
+[3.252s] running install_scripts
+[3.282s] Installing modify_urdf script to /home/lwenye/tmws/install/tm_mod_urdf/lib/tm_mod_urdf
+[3.282s] Installing modify_xacro script to /home/lwenye/tmws/install/tm_mod_urdf/lib/tm_mod_urdf
+[3.282s] writing list of installed files to '/home/lwenye/tmws/build/tm_mod_urdf/install.log'
+[3.629s] Invoked command in '/home/lwenye/tmws/src/tmr_ros2-humble/tm_mod_urdf' returned '0': PYTHONPATH=/home/lwenye/tmws/build/tm_mod_urdf/prefix_override:/home/lwenye/tmws/install/tm_mod_urdf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../build/tm_mod_urdf build --build-base /home/lwenye/tmws/build/tm_mod_urdf/build install --record /home/lwenye/tmws/build/tm_mod_urdf/install.log --single-version-externally-managed

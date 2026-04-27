@@ -1,0 +1,48 @@
+[0.311s] Invoking command in '/home/lwenye/tmws/build/demo': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/demo -- -j8 -l8
+[0.458s] [  7%] Built target demo_send_script
+[0.479s] [ 14%] Built target demo_set_positions
+[0.486s] [ 21%] Built target demo_write_item
+[0.513s] [ 28%] Built target demo_ask_sta
+[0.518s] [ 35%] Built target demo_set_io
+[0.523s] [ 42%] Built target demo_connect_tm
+[0.530s] [ 50%] Built target demo_set_event
+[0.546s] [ 57%] Built target demo_ask_item
+[0.600s] [ 64%] Built target demo_get_feedback
+[0.606s] [ 71%] Built target demo_get_sta_response
+[0.639s] [ 78%] Built target demo_get_torque_feedback
+[0.647s] [ 85%] Built target demo_get_sct_response
+[0.666s] [ 92%] Built target demo_get_svr_response
+[0.667s] [100%] Built target demo_leave_listen_node
+[1.024s] Invoked command in '/home/lwenye/tmws/build/demo' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/demo -- -j8 -l8
+[1.344s] Invoking command in '/home/lwenye/tmws/build/demo': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/demo
+[1.350s] -- Install configuration: ""
+[1.350s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_send_script
+[1.352s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_ask_sta
+[1.352s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_connect_tm
+[1.352s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_set_event
+[1.352s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_set_io
+[1.355s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_set_positions
+[1.357s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_write_item
+[1.357s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_ask_item
+[1.361s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_get_feedback
+[1.362s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_get_torque_feedback
+[1.363s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_get_sct_response
+[1.363s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_get_sta_response
+[1.363s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_get_svr_response
+[1.364s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_leave_listen_node
+[1.364s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/ament_index/resource_index/package_run_dependencies/demo
+[1.364s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/ament_index/resource_index/parent_prefix_path/demo
+[1.365s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/environment/ament_prefix_path.sh
+[1.365s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/environment/ament_prefix_path.dsv
+[1.365s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/environment/path.sh
+[1.365s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/environment/path.dsv
+[1.366s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/local_setup.bash
+[1.366s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/local_setup.sh
+[1.366s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/local_setup.zsh
+[1.366s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/local_setup.dsv
+[1.366s] -- Installing: /home/lwenye/tmws/install/demo/share/demo/package.dsv
+[1.366s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/ament_index/resource_index/packages/demo
+[1.367s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/cmake/demoConfig.cmake
+[1.367s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/cmake/demoConfig-version.cmake
+[1.367s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/package.xml
+[1.457s] Invoked command in '/home/lwenye/tmws/build/demo' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/demo

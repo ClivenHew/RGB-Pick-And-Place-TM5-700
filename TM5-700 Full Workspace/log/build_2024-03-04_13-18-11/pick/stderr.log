@@ -1,0 +1,45 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:90:57:[m[K [01;31m[Kerror: [m[K‘[01m[Kclient[m[K’ was not declared in this scope; did you mean ‘[01m[KIOclient[m[K’?
+   90 |             std::thread service_call_thread([msg, node, [01;31m[Kclient[m[K]() {
+      |                                                         [01;31m[K^~~~~~[m[K
+      |                                                         [32m[KIOclient[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:92:29:[m[K [01;31m[Kerror: [m[K‘[01m[KIOclient[m[K’ is not captured
+   92 |                     Suction([01;31m[KIOclient[m[K, true);
+      |                             [01;31m[K^~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:90:63:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+   90 |             std::thread service_call_thread([msg, node, client[01;36m[K][m[K() {
+      |                                                               [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:87:117:[m[K [01;36m[Knote: [m[K‘[01m[Kconst SharedPtr IOclient[m[K’ declared here
+   87 |     auto command_callback = [node, IOclient, Listenclient, &last_command](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                     [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:93:30:[m[K [01;31m[Kerror: [m[K‘[01m[KListenclient[m[K’ is not captured
+   93 |                     send_cmd([01;31m[KListenclient[m[K);
+      |                              [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:90:63:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+   90 |             std::thread service_call_thread([msg, node, client[01;36m[K][m[K() {
+      |                                                               [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:87:117:[m[K [01;36m[Knote: [m[K‘[01m[Kconst SharedPtr Listenclient[m[K’ declared here
+   87 |     auto command_callback = [node, IOclient, Listenclient, &last_command](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                     [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:95:29:[m[K [01;31m[Kerror: [m[K‘[01m[KIOclient[m[K’ is not captured
+   95 |                     Suction([01;31m[KIOclient[m[K, false);
+      |                             [01;31m[K^~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:90:63:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+   90 |             std::thread service_call_thread([msg, node, client[01;36m[K][m[K() {
+      |                                                               [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:87:117:[m[K [01;36m[Knote: [m[K‘[01m[Kconst SharedPtr IOclient[m[K’ declared here
+   87 |     auto command_callback = [node, IOclient, Listenclient, &last_command](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                     [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:96:30:[m[K [01;31m[Kerror: [m[K‘[01m[KListenclient[m[K’ is not captured
+   96 |                     send_cmd([01;31m[KListenclient[m[K);
+      |                              [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:90:63:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+   90 |             std::thread service_call_thread([msg, node, client[01;36m[K][m[K() {
+      |                                                               [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:87:117:[m[K [01;36m[Knote: [m[K‘[01m[Kconst SharedPtr Listenclient[m[K’ declared here
+   87 |     auto command_callback = [node, IOclient, Listenclient, &last_command](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                     [01;36m[K^[m[K
+gmake[2]: *** [CMakeFiles/suction.dir/build.make:76: CMakeFiles/suction.dir/src/suction.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:195: CMakeFiles/suction.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

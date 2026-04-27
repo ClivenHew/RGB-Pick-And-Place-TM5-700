@@ -1,0 +1,25 @@
+[5.357s] Invoking command in '/home/lwenye/tmws/src/custom': PYTHONPATH=/home/lwenye/tmws/build/custom/prefix_override:/home/lwenye/tmws/install/custom/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/custom build --build-base /home/lwenye/tmws/build/custom/build install --record /home/lwenye/tmws/build/custom/install.log --single-version-externally-managed
+[6.286s] running egg_info
+[6.287s] writing ../../build/custom/custom.egg-info/PKG-INFO
+[6.287s] writing dependency_links to ../../build/custom/custom.egg-info/dependency_links.txt
+[6.287s] writing entry points to ../../build/custom/custom.egg-info/entry_points.txt
+[6.288s] writing requirements to ../../build/custom/custom.egg-info/requires.txt
+[6.288s] writing top-level names to ../../build/custom/custom.egg-info/top_level.txt
+[6.288s] reading manifest file '../../build/custom/custom.egg-info/SOURCES.txt'
+[6.289s] adding license file 'LICENSE'
+[6.289s] writing manifest file '../../build/custom/custom.egg-info/SOURCES.txt'
+[6.289s] running build
+[6.289s] running build_py
+[6.290s] running install
+[6.290s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[6.290s]   warnings.warn(
+[6.290s] running install_lib
+[6.311s] running install_data
+[6.311s] running install_egg_info
+[6.312s] removing '/home/lwenye/tmws/install/custom/lib/python3.10/site-packages/custom-0.0.0-py3.10.egg-info' (and everything under it)
+[6.313s] Copying ../../build/custom/custom.egg-info to /home/lwenye/tmws/install/custom/lib/python3.10/site-packages/custom-0.0.0-py3.10.egg-info
+[6.313s] running install_scripts
+[6.346s] Installing depth script to /home/lwenye/tmws/install/custom/lib/custom
+[6.346s] Installing rgb script to /home/lwenye/tmws/install/custom/lib/custom
+[6.348s] writing list of installed files to '/home/lwenye/tmws/build/custom/install.log'
+[6.947s] Invoked command in '/home/lwenye/tmws/src/custom' returned '0': PYTHONPATH=/home/lwenye/tmws/build/custom/prefix_override:/home/lwenye/tmws/install/custom/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/custom build --build-base /home/lwenye/tmws/build/custom/build install --record /home/lwenye/tmws/build/custom/install.log --single-version-externally-managed

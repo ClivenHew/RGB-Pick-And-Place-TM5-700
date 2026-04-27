@@ -1,0 +1,6 @@
+{
+  "package_name": "stereo_msgs",
+  "non_idl_tuples": [
+    "/home/lwenye/tmws/src/common_interfaces/stereo_msgs:msg/DisparityImage.msg"
+  ]
+}

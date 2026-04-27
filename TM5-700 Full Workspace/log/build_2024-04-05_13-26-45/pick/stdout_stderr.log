@@ -1,0 +1,57 @@
+[35m[1mConsolidate compiler generated dependencies of target server[0m
+[35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[ 50%] Built target server
+[ 75%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool StartPoint(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:51:39:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Krclcpp::executors::SingleThreadedExecutor[m[K’
+   51 |     auto feedback_publisher = executor[01;31m[K->[m[Kcreate_publisher<std_msgs::msg::String>("feedback", 10);
+      |                                       [01;31m[K^~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:51:79:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+   51 |     auto feedback_publisher = executor->create_publisher<std_msgs::msg::String[01;31m[K>[m[K("feedback", 10);
+      |                                                                               [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:51:81:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   51 |     auto feedback_publisher = executor->create_publisher<std_msgs::msg::String>([01;35m[K"feedback"[m[K, 10);
+      |                                                                                 [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool setPoint(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, float*, float*, float*, double*, double*, double*)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:116:39:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Krclcpp::executors::SingleThreadedExecutor[m[K’
+  116 |     auto feedback_publisher = executor[01;31m[K->[m[Kcreate_publisher<std_msgs::msg::String>("feedback", 10);
+      |                                       [01;31m[K^~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:116:79:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+  116 |     auto feedback_publisher = executor->create_publisher<std_msgs::msg::String[01;31m[K>[m[K("feedback", 10);
+      |                                                                               [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:116:81:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+  116 |     auto feedback_publisher = executor->create_publisher<std_msgs::msg::String>([01;35m[K"feedback"[m[K, 10);
+      |                                                                                 [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool highSuction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:171:39:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Krclcpp::executors::SingleThreadedExecutor[m[K’
+  171 |     auto feedback_publisher = executor[01;31m[K->[m[Kcreate_publisher<std_msgs::msg::String>("feedback", 10);
+      |                                       [01;31m[K^~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:171:79:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+  171 |     auto feedback_publisher = executor->create_publisher<std_msgs::msg::String[01;31m[K>[m[K("feedback", 10);
+      |                                                                               [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:171:81:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+  171 |     auto feedback_publisher = executor->create_publisher<std_msgs::msg::String>([01;35m[K"feedback"[m[K, 10);
+      |                                                                                 [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool lowSuction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:214:39:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Krclcpp::executors::SingleThreadedExecutor[m[K’
+  214 |     auto feedback_publisher = executor[01;31m[K->[m[Kcreate_publisher<std_msgs::msg::String>("feedback", 10);
+      |                                       [01;31m[K^~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:214:79:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+  214 |     auto feedback_publisher = executor->create_publisher<std_msgs::msg::String[01;31m[K>[m[K("feedback", 10);
+      |                                                                               [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:214:81:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+  214 |     auto feedback_publisher = executor->create_publisher<std_msgs::msg::String>([01;35m[K"feedback"[m[K, 10);
+      |                                                                                 [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool send_cmd(rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:257:39:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Krclcpp::executors::SingleThreadedExecutor[m[K’
+  257 |     auto feedback_publisher = executor[01;31m[K->[m[Kcreate_publisher<std_msgs::msg::String>("feedback", 10);
+      |                                       [01;31m[K^~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:257:79:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+  257 |     auto feedback_publisher = executor->create_publisher<std_msgs::msg::String[01;31m[K>[m[K("feedback", 10);
+      |                                                                               [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:257:81:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+  257 |     auto feedback_publisher = executor->create_publisher<std_msgs::msg::String>([01;35m[K"feedback"[m[K, 10);
+      |                                                                                 [01;35m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

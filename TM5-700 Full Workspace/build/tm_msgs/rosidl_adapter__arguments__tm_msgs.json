@@ -1,0 +1,17 @@
+{
+  "package_name": "tm_msgs",
+  "non_idl_tuples": [
+    "/home/lwenye/tmws/src/tmr_ros2-humble/tm_msgs:msg/FeedbackState.msg",
+    "/home/lwenye/tmws/src/tmr_ros2-humble/tm_msgs:msg/SvrResponse.msg",
+    "/home/lwenye/tmws/src/tmr_ros2-humble/tm_msgs:msg/SctResponse.msg",
+    "/home/lwenye/tmws/src/tmr_ros2-humble/tm_msgs:msg/StaResponse.msg",
+    "/home/lwenye/tmws/src/tmr_ros2-humble/tm_msgs:srv/ConnectTM.srv",
+    "/home/lwenye/tmws/src/tmr_ros2-humble/tm_msgs:srv/WriteItem.srv",
+    "/home/lwenye/tmws/src/tmr_ros2-humble/tm_msgs:srv/AskItem.srv",
+    "/home/lwenye/tmws/src/tmr_ros2-humble/tm_msgs:srv/SendScript.srv",
+    "/home/lwenye/tmws/src/tmr_ros2-humble/tm_msgs:srv/SetEvent.srv",
+    "/home/lwenye/tmws/src/tmr_ros2-humble/tm_msgs:srv/SetIO.srv",
+    "/home/lwenye/tmws/src/tmr_ros2-humble/tm_msgs:srv/SetPositions.srv",
+    "/home/lwenye/tmws/src/tmr_ros2-humble/tm_msgs:srv/AskSta.srv"
+  ]
+}

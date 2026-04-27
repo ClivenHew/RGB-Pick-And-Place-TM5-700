@@ -1,0 +1,51 @@
+[0.838s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[1.006s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[1.120s] [ 25%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[1.120s] [ 75%] Built target server
+[6.380s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:33:[m[K [01;31m[Kerror: [m[K‘[01m[Ktm_driver[m[K’ was not declared in this scope
+[6.381s]   152 | bool DepthPoint1(rclcpp::Client<[01;31m[Ktm_driver[m[K::srv::setPositions>::SharedPtr client, float* x, float* y, float* z) {
+[6.381s]       |                                 [01;31m[K^~~~~~~~~[m[K
+[6.381s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:61:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[6.381s]   152 | bool DepthPoint1(rclcpp::Client<tm_driver::srv::setPositions[01;31m[K>[m[K::SharedPtr client, float* x, float* y, float* z) {
+[6.382s]       |                                                             [01;31m[K^[m[K
+[6.386s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:33:[m[K [01;31m[Kerror: [m[K‘[01m[Ktm_driver[m[K’ was not declared in this scope
+[6.386s]   152 | bool DepthPoint1(rclcpp::Client<[01;31m[Ktm_driver[m[K::srv::setPositions>::SharedPtr client, float* x, float* y, float* z) {
+[6.386s]       |                                 [01;31m[K^~~~~~~~~[m[K
+[6.387s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:61:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[6.387s]   152 | bool DepthPoint1(rclcpp::Client<tm_driver::srv::setPositions[01;31m[K>[m[K::SharedPtr client, float* x, float* y, float* z) {
+[6.387s]       |                                                             [01;31m[K^[m[K
+[6.391s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:33:[m[K [01;31m[Kerror: [m[K‘[01m[Ktm_driver[m[K’ was not declared in this scope
+[6.391s]   152 | bool DepthPoint1(rclcpp::Client<[01;31m[Ktm_driver[m[K::srv::setPositions>::SharedPtr client, float* x, float* y, float* z) {
+[6.391s]       |                                 [01;31m[K^~~~~~~~~[m[K
+[6.391s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:61:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[6.392s]   152 | bool DepthPoint1(rclcpp::Client<tm_driver::srv::setPositions[01;31m[K>[m[K::SharedPtr client, float* x, float* y, float* z) {
+[6.392s]       |                                                             [01;31m[K^[m[K
+[6.392s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:18:[m[K [01;31m[Kerror: [m[Kinvalid template-id
+[6.392s]   152 | bool DepthPoint1([01;31m[Krclcpp[m[K::Client<tm_driver::srv::setPositions>::SharedPtr client, float* x, float* y, float* z) {
+[6.392s]       |                  [01;31m[K^~~~~~[m[K
+[6.397s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:33:[m[K [01;31m[Kerror: [m[K‘[01m[Ktm_driver[m[K’ was not declared in this scope
+[6.397s]   152 | bool DepthPoint1(rclcpp::Client<[01;31m[Ktm_driver[m[K::srv::setPositions>::SharedPtr client, float* x, float* y, float* z) {
+[6.397s]       |                                 [01;31m[K^~~~~~~~~[m[K
+[6.398s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:26:[m[K [01;31m[Kerror: [m[K‘[01m[Ktemplate<class ServiceT> class rclcpp::Client[m[K’ used without template arguments
+[6.398s]   152 | bool DepthPoint1(rclcpp::[01;31m[KClient[m[K<tm_driver::srv::setPositions>::SharedPtr client, float* x, float* y, float* z) {
+[6.398s]       |                          [01;31m[K^~~~~~[m[K
+[6.398s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:82:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kfloat[m[K’
+[6.398s]   152 | bool DepthPoint1(rclcpp::Client<tm_driver::srv::setPositions>::SharedPtr client, [01;31m[Kfloat[m[K* x, float* y, float* z) {
+[6.398s]       |                                                                                  [01;31m[K^~~~~[m[K
+[6.398s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:92:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kfloat[m[K’
+[6.398s]   152 | bool DepthPoint1(rclcpp::Client<tm_driver::srv::setPositions>::SharedPtr client, float* x, [01;31m[Kfloat[m[K* y, float* z) {
+[6.398s]       |                                                                                            [01;31m[K^~~~~[m[K
+[6.398s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:102:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kfloat[m[K’
+[6.398s]   152 | bool DepthPoint1(rclcpp::Client<tm_driver::srv::setPositions>::SharedPtr client, float* x, float* y, [01;31m[Kfloat[m[K* z) {
+[6.398s]       |                                                                                                      [01;31m[K^~~~~[m[K
+[6.405s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:110:[m[K [01;31m[Kerror: [m[Kexpression list treated as compound expression in initializer [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[6.405s]   152 | bool DepthPoint1(rclcpp::Client<tm_driver::srv::setPositions>::SharedPtr client, float* x, float* y, float* z[01;31m[K)[m[K {
+[6.406s]       |                                                                                                              [01;31m[K^[m[K
+[6.649s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[6.649s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:398:32:[m[K [01;31m[Kerror: [m[K‘[01m[KDepthPoint1[m[K’ cannot be used as a function
+[6.649s]   398 |                     [01;31m[KDepthPoint1(moveClient, x, y, z)[m[K;
+[6.650s]       |                     [01;31m[K~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[13.581s] gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+[13.581s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+[13.582s] gmake: *** [Makefile:146: all] Error 2
+[13.585s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

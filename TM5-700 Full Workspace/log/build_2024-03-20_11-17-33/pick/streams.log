@@ -1,0 +1,12 @@
+[0.699s] Invoking command in '/home/lwenye/tmws/build/pick': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.902s] [ 33%] Built target pick_place
+[1.015s] [ 50%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[1.026s] [ 83%] Built target logCheck
+[1.773s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:5:10:[m[K [01;31m[Kfatal error: [m[Kexample_interfaces/msg/float32_multi_array.hpp: No such file or directory
+[1.773s]     5 | #include [01;31m[K"example_interfaces/msg/float32_multi_array.hpp"[m[K
+[1.773s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.773s] compilation terminated.
+[1.786s] gmake[2]: *** [CMakeFiles/server.dir/build.make:76: CMakeFiles/server.dir/src/server.cpp.o] Error 1
+[1.787s] gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/server.dir/all] Error 2
+[1.787s] gmake: *** [Makefile:146: all] Error 2
+[2.074s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

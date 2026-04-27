@@ -1,0 +1,30 @@
+[0.442s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.621s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.680s] [ 33%] Built target server
+[0.736s] [ 66%] Built target logCheck
+[0.747s] [ 83%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[5.247s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, int32_t, double*, double*, double*)[m[K’:
+[5.247s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:71:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdepth_val[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[5.247s]    71 | bool DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, [01;35m[Kstd::int32_t depth_val[m[K, double* joint2, double* joint3, double* joint4) {
+[5.247s]       |                                                                                [01;35m[K~~~~~~~~~~~~~^~~~~~~~~[m[K
+[5.453s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[5.453s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:285:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kthreads[m[K’ is not captured
+[5.453s]   285 |             [01;31m[Kthreads[m[K.push_back(std::thread([msg, node, moveClient, IOClient, listenClient, &depth, joint2, joint3, joint4] {
+[5.453s]       |             [01;31m[K^~~~~~~[m[K
+[5.453s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:282:117:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[5.453s]   282 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, &depth, joint2, joint3, joint4[01;36m[K][m[K(const std_msgs::msg::String::SharedPtr msg) {
+[5.453s]       |                                                                                                                     [01;36m[K^[m[K
+[5.454s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:279:30:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector<std::thread> threads[m[K’ declared here
+[5.454s]   279 |     std::vector<std::thread> [01;36m[Kthreads[m[K;  // Add this line
+[5.454s]       |                              [01;36m[K^~~~~~~[m[K
+[5.615s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[5.615s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:268:18:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Klast_command_int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.615s]   268 |     std::int32_t [01;35m[Klast_command_int[m[K = -1;
+[5.615s]       |                  [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[5.615s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:269:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcheck[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[5.615s]   269 |     bool [01;35m[Kcheck[m[K = false;
+[5.615s]       |          [01;35m[K^~~~~[m[K
+[11.537s] gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+[11.537s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/pick_place.dir/all] Error 2
+[11.538s] gmake: *** [Makefile:146: all] Error 2
+[11.541s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

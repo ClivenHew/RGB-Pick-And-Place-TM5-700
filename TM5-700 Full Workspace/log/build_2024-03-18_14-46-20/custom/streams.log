@@ -1,0 +1,40 @@
+[5.977s] Invoking command in '/home/lwenye/tmws/src/custom': PYTHONPATH=/home/lwenye/tmws/build/custom/prefix_override:/home/lwenye/tmws/install/custom/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/custom build --build-base /home/lwenye/tmws/build/custom/build install --record /home/lwenye/tmws/build/custom/install.log --single-version-externally-managed
+[6.614s] running egg_info
+[6.617s] creating ../../build/custom/custom.egg-info
+[6.618s] writing ../../build/custom/custom.egg-info/PKG-INFO
+[6.618s] writing dependency_links to ../../build/custom/custom.egg-info/dependency_links.txt
+[6.619s] writing entry points to ../../build/custom/custom.egg-info/entry_points.txt
+[6.620s] writing requirements to ../../build/custom/custom.egg-info/requires.txt
+[6.620s] writing top-level names to ../../build/custom/custom.egg-info/top_level.txt
+[6.643s] writing manifest file '../../build/custom/custom.egg-info/SOURCES.txt'
+[6.652s] reading manifest file '../../build/custom/custom.egg-info/SOURCES.txt'
+[6.660s] adding license file 'LICENSE'
+[6.660s] writing manifest file '../../build/custom/custom.egg-info/SOURCES.txt'
+[6.661s] running build
+[6.661s] running build_py
+[6.661s] creating /home/lwenye/tmws/build/custom/build
+[6.661s] creating /home/lwenye/tmws/build/custom/build/lib
+[6.662s] creating /home/lwenye/tmws/build/custom/build/lib/custom
+[6.662s] copying custom/depth.py -> /home/lwenye/tmws/build/custom/build/lib/custom
+[6.662s] copying custom/__init__.py -> /home/lwenye/tmws/build/custom/build/lib/custom
+[6.663s] running install
+[6.663s] running install_lib
+[6.663s] creating /home/lwenye/tmws/install/custom/lib/python3.10/site-packages/custom
+[6.663s] copying /home/lwenye/tmws/build/custom/build/lib/custom/depth.py -> /home/lwenye/tmws/install/custom/lib/python3.10/site-packages/custom
+[6.664s] copying /home/lwenye/tmws/build/custom/build/lib/custom/__init__.py -> /home/lwenye/tmws/install/custom/lib/python3.10/site-packages/custom
+[6.664s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[6.664s]   warnings.warn(
+[6.664s] byte-compiling /home/lwenye/tmws/install/custom/lib/python3.10/site-packages/custom/depth.py to depth.cpython-310.pyc
+[6.665s] byte-compiling /home/lwenye/tmws/install/custom/lib/python3.10/site-packages/custom/__init__.py to __init__.cpython-310.pyc
+[6.665s] running install_data
+[6.666s] creating /home/lwenye/tmws/install/custom/share/ament_index
+[6.666s] creating /home/lwenye/tmws/install/custom/share/ament_index/resource_index
+[6.666s] creating /home/lwenye/tmws/install/custom/share/ament_index/resource_index/packages
+[6.666s] copying resource/custom -> /home/lwenye/tmws/install/custom/share/ament_index/resource_index/packages
+[6.667s] copying package.xml -> /home/lwenye/tmws/install/custom/share/custom
+[6.667s] running install_egg_info
+[6.677s] Copying ../../build/custom/custom.egg-info to /home/lwenye/tmws/install/custom/lib/python3.10/site-packages/custom-0.0.0-py3.10.egg-info
+[6.681s] running install_scripts
+[6.721s] Installing depth script to /home/lwenye/tmws/install/custom/lib/custom
+[6.722s] writing list of installed files to '/home/lwenye/tmws/build/custom/install.log'
+[7.098s] Invoked command in '/home/lwenye/tmws/src/custom' returned '0': PYTHONPATH=/home/lwenye/tmws/build/custom/prefix_override:/home/lwenye/tmws/install/custom/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/custom build --build-base /home/lwenye/tmws/build/custom/build install --record /home/lwenye/tmws/build/custom/install.log --single-version-externally-managed

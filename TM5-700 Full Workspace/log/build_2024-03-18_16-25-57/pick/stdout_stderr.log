@@ -1,0 +1,66 @@
+[35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[ 33%] Built target server
+[ 66%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[ 83%] Built target logCheck
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:307:50:[m[K [01;31m[Kerror: [m[Ktoo few arguments to function ‘[01m[Kint DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, std::string, double*, double*, double*)[m[K’
+  307 |                     auto depthcheck = [01;31m[KDepthPoint1(moveClient, depth)[m[K;
+      |                                       [01;31m[K~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:70:5:[m[K [01;36m[Knote: [m[Kdeclared here
+   70 | int [01;36m[KDepthPoint1[m[K(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, std::string depth, double* joint2, double* joint3, double* joint4) {
+      |     [01;36m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:1[m[K:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:335:34:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ is not captured
+  335 |                     RCLCPP_ERROR([01;31m[Knode[m[K->get_logger(), "Invalid command.");
+      |                                  [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:305:117:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  305 |             std::thread service_call_thread([msg, moveClient, IOClient, listenClient, &depth, joint2, joint3, joint4[01;36m[K][m[K() {
+      |                                                                                                                     [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:302:161:[m[K [01;36m[Knote: [m[K‘[01m[Kconst std::shared_ptr<rclcpp::Node> node[m[K’ declared here
+  302 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, &depth, joint2, joint3, joint4](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                 [01;36m[K^[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:1[m[K:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:335:34:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ is not captured
+  335 |                     RCLCPP_ERROR([01;31m[Knode[m[K->get_logger(), "Invalid command.");
+      |                                  [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:305:117:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  305 |             std::thread service_call_thread([msg, moveClient, IOClient, listenClient, &depth, joint2, joint3, joint4[01;36m[K][m[K() {
+      |                                                                                                                     [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:302:161:[m[K [01;36m[Knote: [m[K‘[01m[Kconst std::shared_ptr<rclcpp::Node> node[m[K’ declared here
+  302 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, &depth, joint2, joint3, joint4](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                 [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:340:5:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kauto[m[K’
+  340 |     [01;31m[Kauto[m[K subscriber = node->create_subscription<std_msgs::msg::String>("command", 10, command_callback);
+      |     [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:291:18:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Klast_command_int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  291 |     std::int32_t [01;35m[Klast_command_int[m[K = -1;
+      |                  [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:292:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcheck[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  292 |     bool [01;35m[Kcheck[m[K = false;
+      |          [01;35m[K^~~~~[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

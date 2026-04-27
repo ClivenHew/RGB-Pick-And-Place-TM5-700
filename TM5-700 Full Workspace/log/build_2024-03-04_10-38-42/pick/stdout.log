@@ -1,0 +1,5 @@
+[35m[1mConsolidate compiler generated dependencies of target logCheck[0m
+[ 25%] Built target pick_place
+[ 50%] Built target suction
+[ 75%] Built target server
+[ 87%] [32mBuilding CXX object CMakeFiles/logCheck.dir/src/logCheck.cpp.o[0m

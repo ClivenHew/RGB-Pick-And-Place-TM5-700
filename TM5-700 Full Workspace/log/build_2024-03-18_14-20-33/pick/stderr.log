@@ -1,0 +1,18 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:358:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdepth[m[K’ is not captured
+  358 |         [01;31m[Kdepth[m[K = msg->data;
+      |         [01;31m[K^~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:357:28:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  357 |     auto depth_callback = [[01;36m[K][m[K(const std_msgs::msg::String::SharedPtr msg) -> void {
+      |                            [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:275:17:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::string depth[m[K’ declared here
+  275 |     std::string [01;36m[Kdepth[m[K = "";
+      |                 [01;36m[K^~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kdepth_subscriber[m[K’ was not declared in this scope; did you mean ‘[01m[Kauto_subscriber[m[K’?
+  361 |     [01;31m[Kdepth_subscriber[m[K = node->create_subscription<std_msgs::msg::String>("average_depth", 10, depth_callback);
+      |     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+      |     [32m[Kauto_subscriber[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

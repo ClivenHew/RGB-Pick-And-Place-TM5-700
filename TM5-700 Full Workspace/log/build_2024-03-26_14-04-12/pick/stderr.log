@@ -1,0 +1,7 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:80:17:[m[K [01;35m[Kwarning: [m[Kthis statement may fall through [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wimplicit-fallthrough=-Wimplicit-fallthrough=]8;;[m[K]
+   80 |                 [01;35m[K}[m[K
+      |                 [01;35m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:81:13:[m[K [01;36m[Knote: [m[Khere
+   81 |             [01;36m[Kcase[m[K 3:
+      |             [01;36m[K^~~~[m[K

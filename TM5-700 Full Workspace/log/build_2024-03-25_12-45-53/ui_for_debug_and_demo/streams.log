@@ -1,0 +1,26 @@
+[0.116s] Invoking command in '/home/lwenye/tmws/build/ui_for_debug_and_demo': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/ui_for_debug_and_demo -- -j8 -l8
+[0.338s] [ 14%] [34m[1mAutomatic MOC and UIC for target robot_ui[0m
+[0.438s] [ 14%] Built target robot_ui_autogen
+[0.489s] [100%] Built target robot_ui
+[0.796s] Invoked command in '/home/lwenye/tmws/build/ui_for_debug_and_demo' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/ui_for_debug_and_demo -- -j8 -l8
+[1.117s] Invoking command in '/home/lwenye/tmws/build/ui_for_debug_and_demo': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/ui_for_debug_and_demo
+[1.126s] -- Install configuration: ""
+[1.127s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/lib/ui_for_debug_and_demo/robot_ui
+[1.129s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/launch
+[1.129s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/launch/tm_gui.launch.py
+[1.130s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ament_index/resource_index/package_run_dependencies/ui_for_debug_and_demo
+[1.131s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ament_index/resource_index/parent_prefix_path/ui_for_debug_and_demo
+[1.131s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/environment/ament_prefix_path.sh
+[1.132s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/environment/ament_prefix_path.dsv
+[1.132s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/environment/path.sh
+[1.133s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/environment/path.dsv
+[1.133s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/local_setup.bash
+[1.134s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/local_setup.sh
+[1.134s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/local_setup.zsh
+[1.134s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/local_setup.dsv
+[1.134s] -- Installing: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/package.dsv
+[1.135s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ament_index/resource_index/packages/ui_for_debug_and_demo
+[1.135s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/cmake/ui_for_debug_and_demoConfig.cmake
+[1.135s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/cmake/ui_for_debug_and_demoConfig-version.cmake
+[1.135s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/package.xml
+[1.326s] Invoked command in '/home/lwenye/tmws/build/ui_for_debug_and_demo' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/ui_for_debug_and_demo

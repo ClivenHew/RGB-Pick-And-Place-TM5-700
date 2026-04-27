@@ -1,0 +1,32 @@
+[35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[ 50%] Built target server
+[ 75%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool StartPoint(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:78:74:[m[K [01;31m[Kerror: [m[Kuse of deleted function ‘[01m[Krclcpp::Client<tm_msgs::srv::SetPositions>::SharedFutureAndRequestId::SharedFutureAndRequestId()[m[K’
+   78 |     rclcpp::Client<tm_msgs::srv::SetPositions>::SharedFutureAndRequestId [01;31m[Kresult[m[K;
+      |                                                                          [01;31m[K^~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:431:10:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::Client<tm_msgs::srv::SetPositions>::SharedFutureAndRequestId::SharedFutureAndRequestId()[m[K’ is implicitly deleted because the default definition would be ill-formed:
+  431 |   struct [01;36m[KSharedFutureAndRequestId[m[K
+      |          [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:431:10:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::detail::FutureAndRequestId<std::shared_future<std::shared_ptr<tm_msgs::srv::SetPositions_Response_<std::allocator<void> > > > >::FutureAndRequestId()[m[K’
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:105:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::detail::FutureAndRequestId<FutureT>::FutureAndRequestId(rclcpp::detail::FutureAndRequestId<FutureT>&&) [with FutureT = std::shared_future<std::shared_ptr<tm_msgs::srv::SetPositions_Response_<std::allocator<void> > > >][m[K’
+  105 |   [01;36m[KFutureAndRequestId[m[K(FutureAndRequestId && other) noexcept = default;
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:105:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:63:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::detail::FutureAndRequestId<FutureT>::FutureAndRequestId(FutureT, int64_t) [with FutureT = std::shared_future<std::shared_ptr<tm_msgs::srv::SetPositions_Response_<std::allocator<void> > > >; int64_t = long int][m[K’
+   63 |   [01;36m[KFutureAndRequestId[m[K(FutureT impl, int64_t req_id)
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:63:3:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 0 provided
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

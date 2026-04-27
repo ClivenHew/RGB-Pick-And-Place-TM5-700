@@ -1,0 +1,27 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:57:53:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kstd[m[K’
+   57 |         std::cout << "6.) lowSuction" << std::endl;2
+      |                                                     [01;31m[K^[m[K
+      |                                                     [32m[K;[m[K
+   58 |         [32m[Kstd[m[K::cout << "7.) leaveListen" << std::endl;
+      |         [32m[K~~~[m[K                                          
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:57:52:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   57 |         std::cout << "6.) lowSuction" << std::endl;[01;35m[K2[m[K
+      |                                                    [01;35m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:201:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kbool Point1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr)[m[K’
+  201 | bool [01;31m[KPoint1[m[K(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client) {
+      |      [01;31m[K^~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:100:6:[m[K [01;36m[Knote: [m[K‘[01m[Kbool Point1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr)[m[K’ previously defined here
+  100 | bool [01;36m[KPoint1[m[K(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client) {
+      |      [01;36m[K^~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:400:21:[m[K [01;31m[Kerror: [m[K‘[01m[KPoint2[m[K’ was not declared in this scope; did you mean ‘[01m[KPoint1[m[K’?
+  400 |                     [01;31m[KPoint2[m[K(moveClient, x, y, z, rx, ry, rz);
+      |                     [01;31m[K^~~~~~[m[K
+      |                     [32m[KPoint1[m[K
+gmake[2]: *** [CMakeFiles/server.dir/build.make:76: CMakeFiles/server.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/server.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

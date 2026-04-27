@@ -1,0 +1,21 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool StartPoint(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:93:5:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator=[m[K’ (operand types are ‘[01m[Krclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId[m[K’ and ‘[01m[Krclcpp::Client<tm_msgs::srv::SetPositions>::SharedFutureAndRequestId[m[K’)
+   93 |     [01;31m[K)[m[K;
+      |     [01;31m[K^[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:403:10:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId& rclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId::operator=(rclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId&&)[m[K’
+  403 |   struct [01;36m[KFutureAndRequestId[m[K
+      |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:403:10:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Krclcpp::Client<tm_msgs::srv::SetPositions>::SharedFutureAndRequestId[m[K’ to ‘[01m[Krclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId&&[m[K’
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

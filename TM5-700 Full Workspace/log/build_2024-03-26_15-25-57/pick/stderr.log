@@ -1,0 +1,10 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:410:29:[m[K [01;31m[Kerror: [m[Ktoo few arguments to function ‘[01m[Kbool setPoint(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, float*, float*, float*, double*, double*, double*)[m[K’
+  410 |                     [01;31m[KsetPoint(moveClient)[m[K;
+      |                     [01;31m[K~~~~~~~~^~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:6:[m[K [01;36m[Knote: [m[Kdeclared here
+  152 | bool [01;36m[KsetPoint[m[K(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, float *x, float *y, float *z, double *rx, double *ry, double *rz) {
+      |      [01;36m[K^~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

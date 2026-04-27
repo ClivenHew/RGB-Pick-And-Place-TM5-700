@@ -1,0 +1,59 @@
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/logCheck.cpp:1[m[K:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/logCheck.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/logCheck.cpp:11:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+   11 |         RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "I heard: '%s'", msg.data.c_str());
+      |                     [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/logCheck.cpp:11:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/logCheck.cpp:11:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   11 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "I heard: '%s'", msg.data.c_str());
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/logCheck.cpp:11:9:[m[K [01;31m[Kerror: [m[K‘[01m[K<declaration error>[m[K’ is not a template [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   11 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "I heard: '%s'", msg.data.c_str());
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/logCheck.cpp:11:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   11 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "I heard: '%s'", msg.data.c_str());
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/logCheck.cpp:11:9:[m[K [01;31m[Kerror: [m[K‘[01m[K<declaration error>[m[K’ is not a template [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   11 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "I heard: '%s'", msg.data.c_str());
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/logCheck.cpp:11:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   11 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "I heard: '%s'", msg.data.c_str());
+      |         [01;31m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/logCheck.cpp:1[m[K:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/logCheck.cpp:11:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kthis[m[K’ was not captured for this lambda function
+   11 |         RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "I heard: '%s'", msg.data.c_str());
+      |                     [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/logCheck.cpp:11:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kthis[m[K’ was not captured for this lambda function
+   11 |         RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "I heard: '%s'", msg.data.c_str());
+      |                     [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/logCheck.cpp:11:62:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst SharedPtr[m[K’ {aka ‘[01m[Kconst class std::shared_ptr<std_msgs::msg::String_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Kdata[m[K’
+   11 |         RCLCPP_INFO(this->get_logger(), "I heard: '%s'", msg.[01;31m[Kdata[m[K.c_str());
+      |                                                              [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/logCheck.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/logCheck.cpp:14:5:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Kauto[m[K’
+   14 |     [01;31m[Kauto[m[K subscriber = node->create_subscription<std_msgs::msg::String>("command", 10, command_callback);
+      |     [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/logCheck.dir/build.make:76: CMakeFiles/logCheck.dir/src/logCheck.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:221: CMakeFiles/logCheck.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

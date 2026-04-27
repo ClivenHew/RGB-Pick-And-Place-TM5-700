@@ -1,0 +1,34 @@
+[35m[1mConsolidate compiler generated dependencies of target server[0m
+[ 50%] Built target pick_place
+[ 75%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:54:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kflag[m[K’ is not captured
+   54 |         [01;31m[Kflag[m[K.zAxis = msg->pose.position.z;
+      |         [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:52:32:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+   52 |     auto tool_pose_callback = [[01;36m[K][m[K(const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+      |                                [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:26:10:[m[K [01;36m[Knote: [m[K‘[01m[KFlag flag[m[K’ declared here
+   26 |     Flag [01;36m[Kflag[m[K;
+      |          [01;36m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:56:84:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::create_subscription<geometry_msgs::msg::PoseStamped>(const char [10], main(int, char**)::<lambda(geometry_msgs::msg::PoseStamped_<std::allocator<void> >::SharedPtr)>&)[m[K’
+   56 | = [01;31m[Knode->create_subscription<geometry_msgs::msg::PoseStamped>("tool_pose", tool_pose_callback)[m[K;
+      |   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1321[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:92:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+   92 | [01;36m[KNode[m[K::create_subscription(
+      | [01;36m[K^~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:92:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:56:84:[m[K [01;36m[Knote: [m[K  candidate expects 5 arguments, 2 provided
+   56 | = [01;36m[Knode->create_subscription<geometry_msgs::msg::PoseStamped>("tool_pose", tool_pose_callback)[m[K;
+      |   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+gmake[2]: *** [CMakeFiles/server.dir/build.make:76: CMakeFiles/server.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/server.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

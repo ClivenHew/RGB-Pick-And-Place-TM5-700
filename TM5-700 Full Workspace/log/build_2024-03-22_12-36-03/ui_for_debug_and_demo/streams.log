@@ -1,0 +1,10 @@
+[0.110s] Invoking command in '/home/lwenye/tmws/build/ui_for_debug_and_demo': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/ui_for_debug_and_demo -- -j8 -l8
+[0.296s] [ 14%] [34m[1mAutomatic MOC and UIC for target robot_ui[0m
+[2.879s] [ 14%] Built target robot_ui_autogen
+[3.147s] [ 28%] [32mBuilding CXX object CMakeFiles/robot_ui.dir/src/main.cpp.o[0m
+[3.154s] [ 42%] [32mBuilding CXX object CMakeFiles/robot_ui.dir/robot_ui_autogen/mocs_compilation.cpp.o[0m
+[3.187s] [ 57%] [32mBuilding CXX object CMakeFiles/robot_ui.dir/src/tm_ros_driver_windows.cpp.o[0m
+[3.193s] [ 71%] [32mBuilding CXX object CMakeFiles/robot_ui.dir/src/ros_page.cpp.o[0m
+[45.471s] gmake[2]: *** [CMakeFiles/robot_ui.dir/build.make:108: CMakeFiles/robot_ui.dir/src/ros_page.cpp.o] Interrupt
+[45.471s] gmake[1]: *** [CMakeFiles/Makefile2:138: CMakeFiles/robot_ui.dir/all] Interrupt
+[45.471s] gmake: *** [Makefile:146: all] Interrupt

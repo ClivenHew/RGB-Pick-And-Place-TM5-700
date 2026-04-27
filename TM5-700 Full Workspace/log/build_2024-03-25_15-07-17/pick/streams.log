@@ -1,0 +1,92 @@
+[0.707s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.879s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.957s] [ 25%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[0.990s] [ 75%] Built target server
+[4.647s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, float*, float*, float*)[m[K’:
+[4.647s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:159:33:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kstd::vector<double, std::allocator<double> >::push_back(float*&)[m[K’
+[4.647s]   159 |     [01;31m[Krequest->positions.push_back(x)[m[K;
+[4.647s]       |     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[4.647s] In file included from [01m[K/usr/include/c++/11/vector:67[m[K,
+[4.647s]                  from [01m[K/usr/include/c++/11/functional:62[m[K,
+[4.647s]                  from [01m[K/usr/include/c++/11/pstl/glue_algorithm_defs.h:13[m[K,
+[4.648s]                  from [01m[K/usr/include/c++/11/algorithm:74[m[K,
+[4.648s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:18[m[K,
+[4.648s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.648s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.648s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.648s]                  from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:1[m[K:
+[4.648s] [01m[K/usr/include/c++/11/bits/stl_vector.h:1187:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = double; _Alloc = std::allocator<double>; std::vector<_Tp, _Alloc>::value_type = double][m[K’
+[4.648s]  1187 |       [01;36m[Kpush_back[m[K(const value_type& __x)
+[4.648s]       |       [01;36m[K^~~~~~~~~[m[K
+[4.648s] [01m[K/usr/include/c++/11/bits/stl_vector.h:1187:35:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kfloat*[m[K’ to ‘[01m[Kconst value_type&[m[K’ {aka ‘[01m[Kconst double&[m[K’}
+[4.648s]  1187 |       push_back([01;36m[Kconst value_type& __x[m[K)
+[4.648s]       |                 [01;36m[K~~~~~~~~~~~~~~~~~~^~~[m[K
+[4.648s] [01m[K/usr/include/c++/11/bits/stl_vector.h:1203:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid std::vector<_Tp, _Alloc>::push_back(std::vector<_Tp, _Alloc>::value_type&&) [with _Tp = double; _Alloc = std::allocator<double>; std::vector<_Tp, _Alloc>::value_type = double][m[K’
+[4.649s]  1203 |       [01;36m[Kpush_back[m[K(value_type&& __x)
+[4.649s]       |       [01;36m[K^~~~~~~~~[m[K
+[4.649s] [01m[K/usr/include/c++/11/bits/stl_vector.h:1203:30:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kfloat*[m[K’ to ‘[01m[Kstd::vector<double, std::allocator<double> >::value_type&&[m[K’ {aka ‘[01m[Kdouble&&[m[K’}
+[4.649s]  1203 |       push_back([01;36m[Kvalue_type&& __x[m[K)
+[4.649s]       |                 [01;36m[K~~~~~~~~~~~~~^~~[m[K
+[4.649s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:160:33:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kstd::vector<double, std::allocator<double> >::push_back(float*&)[m[K’
+[4.649s]   160 |     [01;31m[Krequest->positions.push_back(y)[m[K;
+[4.649s]       |     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[4.649s] In file included from [01m[K/usr/include/c++/11/vector:67[m[K,
+[4.649s]                  from [01m[K/usr/include/c++/11/functional:62[m[K,
+[4.649s]                  from [01m[K/usr/include/c++/11/pstl/glue_algorithm_defs.h:13[m[K,
+[4.650s]                  from [01m[K/usr/include/c++/11/algorithm:74[m[K,
+[4.650s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:18[m[K,
+[4.650s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.650s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.650s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.650s]                  from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:1[m[K:
+[4.650s] [01m[K/usr/include/c++/11/bits/stl_vector.h:1187:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = double; _Alloc = std::allocator<double>; std::vector<_Tp, _Alloc>::value_type = double][m[K’
+[4.650s]  1187 |       [01;36m[Kpush_back[m[K(const value_type& __x)
+[4.650s]       |       [01;36m[K^~~~~~~~~[m[K
+[4.650s] [01m[K/usr/include/c++/11/bits/stl_vector.h:1187:35:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kfloat*[m[K’ to ‘[01m[Kconst value_type&[m[K’ {aka ‘[01m[Kconst double&[m[K’}
+[4.650s]  1187 |       push_back([01;36m[Kconst value_type& __x[m[K)
+[4.650s]       |                 [01;36m[K~~~~~~~~~~~~~~~~~~^~~[m[K
+[4.650s] [01m[K/usr/include/c++/11/bits/stl_vector.h:1203:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid std::vector<_Tp, _Alloc>::push_back(std::vector<_Tp, _Alloc>::value_type&&) [with _Tp = double; _Alloc = std::allocator<double>; std::vector<_Tp, _Alloc>::value_type = double][m[K’
+[4.651s]  1203 |       [01;36m[Kpush_back[m[K(value_type&& __x)
+[4.651s]       |       [01;36m[K^~~~~~~~~[m[K
+[4.651s] [01m[K/usr/include/c++/11/bits/stl_vector.h:1203:30:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kfloat*[m[K’ to ‘[01m[Kstd::vector<double, std::allocator<double> >::value_type&&[m[K’ {aka ‘[01m[Kdouble&&[m[K’}
+[4.651s]  1203 |       push_back([01;36m[Kvalue_type&& __x[m[K)
+[4.651s]       |                 [01;36m[K~~~~~~~~~~~~~^~~[m[K
+[4.651s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:161:33:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kstd::vector<double, std::allocator<double> >::push_back(float*&)[m[K’
+[4.651s]   161 |     [01;31m[Krequest->positions.push_back(z)[m[K;
+[4.651s]       |     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[4.651s] In file included from [01m[K/usr/include/c++/11/vector:67[m[K,
+[4.651s]                  from [01m[K/usr/include/c++/11/functional:62[m[K,
+[4.651s]                  from [01m[K/usr/include/c++/11/pstl/glue_algorithm_defs.h:13[m[K,
+[4.652s]                  from [01m[K/usr/include/c++/11/algorithm:74[m[K,
+[4.652s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:18[m[K,
+[4.652s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.652s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.652s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.652s]                  from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:1[m[K:
+[4.652s] [01m[K/usr/include/c++/11/bits/stl_vector.h:1187:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid std::vector<_Tp, _Alloc>::push_back(const value_type&) [with _Tp = double; _Alloc = std::allocator<double>; std::vector<_Tp, _Alloc>::value_type = double][m[K’
+[4.652s]  1187 |       [01;36m[Kpush_back[m[K(const value_type& __x)
+[4.652s]       |       [01;36m[K^~~~~~~~~[m[K
+[4.652s] [01m[K/usr/include/c++/11/bits/stl_vector.h:1187:35:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kfloat*[m[K’ to ‘[01m[Kconst value_type&[m[K’ {aka ‘[01m[Kconst double&[m[K’}
+[4.652s]  1187 |       push_back([01;36m[Kconst value_type& __x[m[K)
+[4.652s]       |                 [01;36m[K~~~~~~~~~~~~~~~~~~^~~[m[K
+[4.653s] [01m[K/usr/include/c++/11/bits/stl_vector.h:1203:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvoid std::vector<_Tp, _Alloc>::push_back(std::vector<_Tp, _Alloc>::value_type&&) [with _Tp = double; _Alloc = std::allocator<double>; std::vector<_Tp, _Alloc>::value_type = double][m[K’
+[4.653s]  1203 |       [01;36m[Kpush_back[m[K(value_type&& __x)
+[4.653s]       |       [01;36m[K^~~~~~~~~[m[K
+[4.653s] [01m[K/usr/include/c++/11/bits/stl_vector.h:1203:30:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kfloat*[m[K’ to ‘[01m[Kstd::vector<double, std::allocator<double> >::value_type&&[m[K’ {aka ‘[01m[Kdouble&&[m[K’}
+[4.653s]  1203 |       push_back([01;36m[Kvalue_type&& __x[m[K)
+[4.653s]       |                 [01;36m[K~~~~~~~~~~~~~^~~[m[K
+[4.820s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[4.820s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:393:23:[m[K [01;31m[Kerror: [m[Kassignment of read-only variable ‘[01m[Kx[m[K’
+[4.820s]   393 |                     [01;31m[Kx = 0.100[m[K;
+[4.820s]       |                     [01;31m[K~~^~~~~~~[m[K
+[4.820s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:394:23:[m[K [01;31m[Kerror: [m[Kassignment of read-only variable ‘[01m[Ky[m[K’
+[4.820s]   394 |                     [01;31m[Ky = -0.600[m[K;
+[4.820s]       |                     [01;31m[K~~^~~~~~~~[m[K
+[4.820s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:395:23:[m[K [01;31m[Kerror: [m[Kinvalid operands of types ‘[01m[Kfloat* const[m[K’ and ‘[01m[Kdouble[m[K’ to binary ‘[01m[Koperator-[m[K’
+[4.820s]   395 |                     [01;31m[Kz -= 0.76[m[K;
+[4.821s]       |                     [01;31m[K~~^~~~~~~[m[K
+[4.821s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:395:23:[m[K [01;36m[Knote: [m[K  in evaluation of ‘[01m[Koperator-=(float* const, double)[m[K’
+[9.533s] gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+[9.533s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+[9.534s] gmake: *** [Makefile:146: all] Error 2
+[9.536s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

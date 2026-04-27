@@ -1,0 +1,33 @@
+[0.541s] Invoking command in '/home/lwenye/tmws/build/pick': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.669s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.759s] [ 16%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[0.772s] [ 33%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[0.838s] [ 66%] Built target logCheck
+[10.732s] [ 83%] [32m[1mLinking CXX executable server[0m
+[11.167s] [ 83%] Built target server
+[25.552s] [100%] [32m[1mLinking CXX executable pick_place[0m
+[26.868s] [100%] Built target pick_place
+[26.887s] Invoked command in '/home/lwenye/tmws/build/pick' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[26.939s] Invoking command in '/home/lwenye/tmws/build/pick': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/pick
+[26.956s] -- Install configuration: ""
+[26.956s] -- Installing: /home/lwenye/tmws/install/pick/lib/pick/server
+[26.960s] -- Set runtime path of "/home/lwenye/tmws/install/pick/lib/pick/server" to ""
+[26.960s] -- Installing: /home/lwenye/tmws/install/pick/lib/pick/pick_place
+[26.977s] -- Set runtime path of "/home/lwenye/tmws/install/pick/lib/pick/pick_place" to ""
+[26.977s] -- Up-to-date: /home/lwenye/tmws/install/pick/lib/pick/logCheck
+[26.978s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/package_run_dependencies/pick
+[26.978s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/parent_prefix_path/pick
+[26.978s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.sh
+[26.979s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.dsv
+[26.979s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/path.sh
+[26.979s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/path.dsv
+[26.980s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.bash
+[26.980s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.sh
+[26.980s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.zsh
+[26.980s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.dsv
+[26.981s] -- Installing: /home/lwenye/tmws/install/pick/share/pick/package.dsv
+[26.981s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/packages/pick
+[26.981s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig.cmake
+[26.981s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig-version.cmake
+[26.982s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/package.xml
+[26.984s] Invoked command in '/home/lwenye/tmws/build/pick' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/pick

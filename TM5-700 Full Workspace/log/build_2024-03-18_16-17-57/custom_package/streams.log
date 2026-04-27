@@ -1,0 +1,26 @@
+[0.282s] Invoking command in '/home/lwenye/tmws/build/custom_package': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/techman_robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/techman_robot_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/techman_robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/custom_package -- -j8 -l8
+[0.476s] [ 50%] Built target sub_img
+[0.484s] [100%] Built target tm_send_command
+[1.290s] Invoked command in '/home/lwenye/tmws/build/custom_package' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/techman_robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/techman_robot_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/techman_robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/custom_package -- -j8 -l8
+[1.608s] Invoking command in '/home/lwenye/tmws/build/custom_package': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/techman_robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/techman_robot_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/techman_robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/custom_package
+[1.653s] -- Install configuration: ""
+[1.654s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/lib/custom_package/tm_send_command
+[1.654s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/lib/custom_package/sub_img
+[1.654s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/custom_package/image
+[1.654s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/custom_package/image/techman_robot.jpg
+[1.654s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/ament_index/resource_index/package_run_dependencies/custom_package
+[1.655s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/ament_index/resource_index/parent_prefix_path/custom_package
+[1.655s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/custom_package/environment/ament_prefix_path.sh
+[1.655s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/custom_package/environment/ament_prefix_path.dsv
+[1.655s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/custom_package/environment/path.sh
+[1.655s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/custom_package/environment/path.dsv
+[1.656s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/custom_package/local_setup.bash
+[1.656s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/custom_package/local_setup.sh
+[1.656s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/custom_package/local_setup.zsh
+[1.656s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/custom_package/local_setup.dsv
+[1.656s] -- Installing: /home/lwenye/tmws/install/custom_package/share/custom_package/package.dsv
+[1.657s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/ament_index/resource_index/packages/custom_package
+[1.658s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/custom_package/cmake/custom_packageConfig.cmake
+[1.658s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/custom_package/cmake/custom_packageConfig-version.cmake
+[1.658s] -- Up-to-date: /home/lwenye/tmws/install/custom_package/share/custom_package/package.xml
+[1.667s] Invoked command in '/home/lwenye/tmws/build/custom_package' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/techman_robot_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/techman_robot_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/techman_robot_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/custom_package

@@ -1,0 +1,42 @@
+[35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[ 50%] Built target server
+[ 75%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:47:[m[K [01;31m[Kerror: [m[K‘[01m[KsetPositions[m[K’ is not a member of ‘[01m[Ktm_msgs::srv[m[K’; did you mean ‘[01m[KSetPositions[m[K’?
+  152 | bool DepthPoint1(rclcpp::Client<tm_msgs::srv::[01;31m[KsetPositions[m[K>::SharedPtr client, float* x, float* y, float* z) {
+      |                                               [01;31m[K^~~~~~~~~~~~[m[K
+      |                                               [32m[KSetPositions[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:59:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  152 | bool DepthPoint1(rclcpp::Client<tm_msgs::srv::setPositions[01;31m[K>[m[K::SharedPtr client, float* x, float* y, float* z) {
+      |                                                           [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:72:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before ‘[01m[Kclient[m[K’
+  152 | bool DepthPoint1(rclcpp::Client<tm_msgs::srv::setPositions>::SharedPtr [01;31m[Kclient[m[K, float* x, float* y, float* z) {
+      |                                                                        [01;31m[K^~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool DepthPoint1(int)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:159:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kx[m[K’ was not declared in this scope
+  159 |     request->positions.push_back(*[01;31m[Kx[m[K);
+      |                                   [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:160:35:[m[K [01;31m[Kerror: [m[K‘[01m[Ky[m[K’ was not declared in this scope; did you mean ‘[01m[Kyn[m[K’?
+  160 |     request->positions.push_back(*[01;31m[Ky[m[K);
+      |                                   [01;31m[K^[m[K
+      |                                   [32m[Kyn[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:161:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kz[m[K’ was not declared in this scope
+  161 |     request->positions.push_back(*[01;31m[Kz[m[K);
+      |                                   [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:172:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kclient[m[K’ was not declared in this scope
+  172 |     auto result = [01;31m[Kclient[m[K->async_send_request(request);
+      |                   [01;31m[K^~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:62:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KSharedPtr[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  152 | bool DepthPoint1([01;35m[Krclcpp::Client<tm_msgs::srv::setPositions>::SharedPtr[m[K client, float* x, float* y, float* z) {
+      |                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:398:33:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kconst SharedPtr[m[K’ {aka ‘[01m[Kconst std::shared_ptr<rclcpp::Client<tm_msgs::srv::SetPositions> >[m[K’} to ‘[01m[Kint[m[K’
+  398 |                     DepthPoint1([01;31m[KmoveClient[m[K, x, y, z);
+      |                                 [01;31m[K^~~~~~~~~~[m[K
+      |                                 [01;31m[K|[m[K
+      |                                 [01;31m[Kconst SharedPtr {aka const std::shared_ptr<rclcpp::Client<tm_msgs::srv::SetPositions> >}[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:62:[m[K [01;36m[Knote: [m[K  initializing argument 1 of ‘[01m[Kbool DepthPoint1(int)[m[K’
+  152 | bool DepthPoint1([01;36m[Krclcpp::Client<tm_msgs::srv::setPositions>::SharedPtr[m[K client, float* x, float* y, float* z) {
+      |                  [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

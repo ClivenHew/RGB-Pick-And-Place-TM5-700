@@ -1,0 +1,18 @@
+{
+  "package_name": "visualization_msgs",
+  "non_idl_tuples": [
+    "/home/lwenye/tmws/src/common_interfaces/visualization_msgs:msg/ImageMarker.msg",
+    "/home/lwenye/tmws/src/common_interfaces/visualization_msgs:msg/InteractiveMarker.msg",
+    "/home/lwenye/tmws/src/common_interfaces/visualization_msgs:msg/InteractiveMarkerControl.msg",
+    "/home/lwenye/tmws/src/common_interfaces/visualization_msgs:msg/InteractiveMarkerFeedback.msg",
+    "/home/lwenye/tmws/src/common_interfaces/visualization_msgs:msg/InteractiveMarkerInit.msg",
+    "/home/lwenye/tmws/src/common_interfaces/visualization_msgs:msg/InteractiveMarkerPose.msg",
+    "/home/lwenye/tmws/src/common_interfaces/visualization_msgs:msg/InteractiveMarkerUpdate.msg",
+    "/home/lwenye/tmws/src/common_interfaces/visualization_msgs:msg/Marker.msg",
+    "/home/lwenye/tmws/src/common_interfaces/visualization_msgs:msg/MarkerArray.msg",
+    "/home/lwenye/tmws/src/common_interfaces/visualization_msgs:msg/MenuEntry.msg",
+    "/home/lwenye/tmws/src/common_interfaces/visualization_msgs:msg/MeshFile.msg",
+    "/home/lwenye/tmws/src/common_interfaces/visualization_msgs:msg/UVCoordinate.msg",
+    "/home/lwenye/tmws/src/common_interfaces/visualization_msgs:srv/GetInteractiveMarkers.srv"
+  ]
+}

@@ -1,0 +1,62 @@
+[35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[ 33%] Built target server
+[ 66%] Built target logCheck
+[ 83%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:389:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_values[m[K’ is not captured
+  389 |                     *joint1 = [01;31m[Kjoint_values[m[K[0][0];
+      |                               [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:124:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6[01;36m[K][m[K {
+      |                                                                                                                            [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:378:192:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble (& joint_values)[9][6][m[K’ declared here
+  378 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                                                [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:390:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_values[m[K’ is not captured
+  390 |                     *joint2 = [01;31m[Kjoint_values[m[K[0][1];
+      |                               [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:124:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6[01;36m[K][m[K {
+      |                                                                                                                            [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:378:192:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble (& joint_values)[9][6][m[K’ declared here
+  378 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                                                [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:391:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_values[m[K’ is not captured
+  391 |                     *joint3 = [01;31m[Kjoint_values[m[K[0][2];
+      |                               [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:124:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6[01;36m[K][m[K {
+      |                                                                                                                            [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:378:192:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble (& joint_values)[9][6][m[K’ declared here
+  378 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                                                [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:392:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_values[m[K’ is not captured
+  392 |                     *joint4 = [01;31m[Kjoint_values[m[K[0][3];
+      |                               [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:124:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6[01;36m[K][m[K {
+      |                                                                                                                            [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:378:192:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble (& joint_values)[9][6][m[K’ declared here
+  378 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                                                [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:393:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_values[m[K’ is not captured
+  393 |                     *joint5 = [01;31m[Kjoint_values[m[K[0][4];
+      |                               [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:124:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6[01;36m[K][m[K {
+      |                                                                                                                            [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:378:192:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble (& joint_values)[9][6][m[K’ declared here
+  378 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                                                [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:394:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_values[m[K’ is not captured
+  394 |                     *joint6 = [01;31m[Kjoint_values[m[K[0][5];
+      |                               [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:124:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6[01;36m[K][m[K {
+      |                                                                                                                            [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:378:192:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble (& joint_values)[9][6][m[K’ declared here
+  378 |     auto command_callback = [node, moveClient, IOClient, listenClient, &last_command, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+      |                                                                                                                                                                                                [01;36m[K^[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

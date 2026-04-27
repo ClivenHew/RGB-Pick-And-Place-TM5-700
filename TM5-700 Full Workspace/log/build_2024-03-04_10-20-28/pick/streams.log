@@ -1,0 +1,65 @@
+[0.323s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.403s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.445s] [ 33%] Built target server
+[0.447s] [ 50%] [32mBuilding CXX object CMakeFiles/suction.dir/src/suction.cpp.o[0m
+[0.449s] [ 83%] Built target pick_place
+[2.927s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:[m[K In function ‘[01m[Kvoid Suction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr, rclcpp::executors::MultiThreadedExecutor&, bool)[m[K’:
+[2.927s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:12:111:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kexecutor[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.927s]    12 | void Suction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr client, [01;35m[Krclcpp::executors::MultiThreadedExecutor& executor[m[K, bool state) {
+[2.927s]       |                                                                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[2.976s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:[m[K In function ‘[01m[Kbool send_cmd(rclcpp::executors::MultiThreadedExecutor&, rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr)[m[K’:
+[2.976s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:53:43:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Client<tm_msgs::srv::SendScript>::async_send_request(std::shared_ptr<tm_msgs::srv::SendScript_Request_<std::allocator<void> > >&, send_cmd(rclcpp::executors::MultiThreadedExecutor&, rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr)::<lambda(rclcpp::Client<tm_msgs::srv::SetIO>::SharedFuture)>)[m[K’
+[2.976s]    53 |   auto result = [01;31m[Kclient->async_send_request(request, [](rclcpp::Client<tm_msgs::srv::SetIO>::SharedFuture future) {[m[K
+[2.976s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.976s]    54 | [01;31m[K    if (future.get()->ok) {[m[K
+[2.976s]       |     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~[m[K                
+[2.976s]    55 | [01;31m[K        RCLCPP_INFO_STREAM(rclcpp::get_logger("rclcpp"), "OK");[m[K
+[2.976s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.976s]    56 | [01;31m[K    } else {[m[K
+[2.977s]       |     [01;31m[K~~~~~~~~[m[K                               
+[2.977s]    57 | [01;31m[K        RCLCPP_INFO_STREAM(rclcpp::get_logger("rclcpp"), "not OK");[m[K
+[2.977s]       |         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.977s]    58 | [01;31m[K    }[m[K
+[2.977s]       |     [01;31m[K~[m[K                                      
+[2.977s]    59 | [01;31m[K  }[m[K
+[2.977s]       |   [01;31m[K~[m[K                                        
+[2.977s]    60 | [01;31m[K  )[m[K;
+[2.977s]       |   [01;31m[K~[m[K                                        
+[2.977s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[2.977s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[2.977s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.977s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.977s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.977s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.977s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.977s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.977s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.978s]                  from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:1[m[K:
+[2.978s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:643:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class CallbackT, typename std::enable_if<rclcpp::function_traits::same_arguments<CallbackT, std::function<void(std::shared_future<std::shared_ptr<tm_msgs::srv::SendScript_Response_<std::allocator<void> > > >)> >::value, void>::type* <anonymous> > rclcpp::Client<ServiceT>::SharedFutureAndRequestId rclcpp::Client<ServiceT>::async_send_request(rclcpp::Client<ServiceT>::SharedRequest, CallbackT&&) [with CallbackT = CallbackT; typename std::enable_if<rclcpp::function_traits::same_arguments<CallbackT, std::function<void(std::shared_future<typename ServiceT::Response::SharedPtr>)> >::value>::type* <anonymous> = <anonymous>; ServiceT = tm_msgs::srv::SendScript][m[K’
+[2.978s]   643 |   [01;36m[Kasync_send_request[m[K(SharedRequest request, CallbackT && cb)
+[2.978s]       |   [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[2.978s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:643:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[2.978s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:640:17:[m[K [01;31m[Kerror: [m[Kno type named ‘[01m[Ktype[m[K’ in ‘[01m[Kstruct std::enable_if<false, void>[m[K’
+[2.978s]   640 |     >::type * = [01;31m[Knullptr[m[K
+[2.978s]       |                 [01;31m[K^~~~~~~[m[K
+[2.978s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:674:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class CallbackT, typename std::enable_if<rclcpp::function_traits::same_arguments<CallbackT, std::function<void(std::shared_future<std::pair<std::shared_ptr<tm_msgs::srv::SendScript_Request_<std::allocator<void> > >, std::shared_ptr<tm_msgs::srv::SendScript_Response_<std::allocator<void> > > > >)> >::value, void>::type* <anonymous> > rclcpp::Client<ServiceT>::SharedFutureWithRequestAndRequestId rclcpp::Client<ServiceT>::async_send_request(rclcpp::Client<ServiceT>::SharedRequest, CallbackT&&) [with CallbackT = CallbackT; typename std::enable_if<rclcpp::function_traits::same_arguments<CallbackT, std::function<void(std::shared_future<std::pair<typename ServiceT::Request::SharedPtr, typename ServiceT::Response::SharedPtr> >)> >::value>::type* <anonymous> = <anonymous>; ServiceT = tm_msgs::srv::SendScript][m[K’
+[2.978s]   674 |   [01;36m[Kasync_send_request[m[K(SharedRequest request, CallbackT && cb)
+[2.978s]       |   [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[2.978s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:674:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[2.978s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:671:17:[m[K [01;31m[Kerror: [m[Kno type named ‘[01m[Ktype[m[K’ in ‘[01m[Kstruct std::enable_if<false, void>[m[K’
+[2.978s]   671 |     >::type * = [01;31m[Knullptr[m[K
+[2.978s]       |                 [01;31m[K^~~~~~~[m[K
+[2.978s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:608:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::Client<ServiceT>::FutureAndRequestId rclcpp::Client<ServiceT>::async_send_request(rclcpp::Client<ServiceT>::SharedRequest) [with ServiceT = tm_msgs::srv::SendScript; rclcpp::Client<ServiceT>::SharedRequest = std::shared_ptr<tm_msgs::srv::SendScript_Request_<std::allocator<void> > >][m[K’
+[2.978s]   608 |   [01;36m[Kasync_send_request[m[K(SharedRequest request)
+[2.978s]       |   [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[2.984s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:608:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 2 provided
+[2.984s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:39:57:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kexecutor[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.984s]    39 | bool send_cmd([01;35m[Krclcpp::executors::MultiThreadedExecutor& executor[m[K, rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr client) {
+[2.984s]       |               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[5.507s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:61:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+[5.507s]    61 | [01;35m[K}[m[K
+[5.507s]       | [01;35m[K^[m[K
+[5.747s] gmake[2]: *** [CMakeFiles/suction.dir/build.make:76: CMakeFiles/suction.dir/src/suction.cpp.o] Error 1
+[5.747s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/suction.dir/all] Error 2
+[5.747s] gmake: *** [Makefile:146: all] Error 2
+[5.749s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

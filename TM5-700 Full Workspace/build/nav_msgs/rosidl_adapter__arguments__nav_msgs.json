@@ -1,0 +1,14 @@
+{
+  "package_name": "nav_msgs",
+  "non_idl_tuples": [
+    "/home/lwenye/tmws/src/common_interfaces/nav_msgs:msg/GridCells.msg",
+    "/home/lwenye/tmws/src/common_interfaces/nav_msgs:msg/MapMetaData.msg",
+    "/home/lwenye/tmws/src/common_interfaces/nav_msgs:msg/OccupancyGrid.msg",
+    "/home/lwenye/tmws/src/common_interfaces/nav_msgs:msg/Odometry.msg",
+    "/home/lwenye/tmws/src/common_interfaces/nav_msgs:msg/Path.msg",
+    "/home/lwenye/tmws/src/common_interfaces/nav_msgs:srv/GetMap.srv",
+    "/home/lwenye/tmws/src/common_interfaces/nav_msgs:srv/GetPlan.srv",
+    "/home/lwenye/tmws/src/common_interfaces/nav_msgs:srv/LoadMap.srv",
+    "/home/lwenye/tmws/src/common_interfaces/nav_msgs:srv/SetMap.srv"
+  ]
+}

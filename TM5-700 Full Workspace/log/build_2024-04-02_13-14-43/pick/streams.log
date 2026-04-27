@@ -1,0 +1,15 @@
+[0.363s] Invoking command in '/home/lwenye/tmws/build/pick': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.522s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.571s] [ 25%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[0.615s] [ 75%] Built target pick_place
+[5.674s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[5.674s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:188:17:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K.[m[K’ token
+[5.674s]   188 |             Flag[01;31m[K.[m[Kchoice = std::stoi(message->data);
+[5.674s]       |                 [01;31m[K^[m[K
+[5.674s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:200:21:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K.[m[K’ token
+[5.674s]   200 |             if (Flag[01;31m[K.[m[Kchoice == 1) {
+[5.675s]       |                     [01;31m[K^[m[K
+[11.444s] gmake[2]: *** [CMakeFiles/server.dir/build.make:76: CMakeFiles/server.dir/src/server.cpp.o] Error 1
+[11.444s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/server.dir/all] Error 2
+[11.444s] gmake: *** [Makefile:146: all] Error 2
+[11.448s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

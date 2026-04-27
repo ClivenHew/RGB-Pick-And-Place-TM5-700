@@ -1,0 +1,236 @@
+[0.844s] Invoking command in '/home/lwenye/tmws/build/realsense2_camera_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/realsense2_camera_msgs -- -j8 -l8
+[2.962s] [ 11%] Built target realsense2_camera_msgs__rosidl_generator_c
+[2.963s] [ 11%] Built target ament_cmake_python_copy_realsense2_camera_msgs
+[2.964s] [ 12%] Built target realsense2_camera_msgs__cpp
+[2.965s] [ 23%] Built target realsense2_camera_msgs__rosidl_typesupport_fastrtps_c
+[2.965s] [ 34%] Built target realsense2_camera_msgs__rosidl_typesupport_introspection_c
+[2.966s] [ 46%] Built target realsense2_camera_msgs__rosidl_typesupport_c
+[2.966s] [ 57%] Built target realsense2_camera_msgs__rosidl_typesupport_cpp
+[2.967s] [ 68%] Built target realsense2_camera_msgs__rosidl_typesupport_fastrtps_cpp
+[2.968s] [ 79%] Built target realsense2_camera_msgs__rosidl_typesupport_introspection_cpp
+[2.969s] [ 79%] Built target realsense2_camera_msgs
+[2.969s] [ 80%] Built target realsense2_camera_msgs__py
+[2.971s] [ 90%] Built target realsense2_camera_msgs__rosidl_generator_py
+[2.971s] [ 95%] Built target realsense2_camera_msgs__rosidl_typesupport_fastrtps_c__pyext
+[2.971s] [ 96%] Built target realsense2_camera_msgs__rosidl_typesupport_c__pyext
+[2.973s] [100%] Built target realsense2_camera_msgs__rosidl_typesupport_introspection_c__pyext
+[2.974s] running egg_info
+[2.974s] writing realsense2_camera_msgs.egg-info/PKG-INFO
+[2.974s] writing dependency_links to realsense2_camera_msgs.egg-info/dependency_links.txt
+[2.974s] writing top-level names to realsense2_camera_msgs.egg-info/top_level.txt
+[2.974s] reading manifest file 'realsense2_camera_msgs.egg-info/SOURCES.txt'
+[2.974s] writing manifest file 'realsense2_camera_msgs.egg-info/SOURCES.txt'
+[2.975s] [100%] Built target ament_cmake_python_build_realsense2_camera_msgs_egg
+[2.984s] Invoked command in '/home/lwenye/tmws/build/realsense2_camera_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/realsense2_camera_msgs -- -j8 -l8
+[3.828s] Invoking command in '/home/lwenye/tmws/build/realsense2_camera_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/realsense2_camera_msgs
+[3.981s] -- Install configuration: ""
+[3.981s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/ament_index/resource_index/rosidl_interfaces/realsense2_camera_msgs
+[3.981s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs
+[3.981s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv
+[3.981s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/device_info.h
+[3.982s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail
+[4.003s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__type_support.h
+[4.004s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__struct.h
+[4.004s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__functions.h
+[4.012s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__functions.c
+[4.012s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg
+[4.013s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rosidl_generator_c__visibility_control.h
+[4.013s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/extrinsics.h
+[4.013s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/imu_info.h
+[4.013s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/metadata.h
+[4.014s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rgbd.h
+[4.014s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail
+[4.014s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__type_support.h
+[4.014s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__functions.c
+[4.014s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__struct.h
+[4.015s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/rgbd__functions.c
+[4.015s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/rgbd__type_support.h
+[4.015s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__type_support.h
+[4.015s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__struct.h
+[4.016s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__type_support.h
+[4.016s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__functions.c
+[4.016s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__functions.c
+[4.016s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__functions.h
+[4.016s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__functions.h
+[4.114s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__functions.h
+[4.115s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/rgbd__struct.h
+[4.117s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/rgbd__functions.h
+[4.117s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__struct.h
+[4.118s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/library_path.sh
+[4.118s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/library_path.dsv
+[4.119s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_generator_c.so
+[4.119s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs
+[4.119s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv
+[4.120s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail
+[4.121s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__rosidl_typesupport_fastrtps_c.h
+[4.121s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg
+[4.121s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[4.122s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail
+[4.123s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_fastrtps_c.h
+[4.123s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/rgbd__rosidl_typesupport_fastrtps_c.h
+[4.124s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__rosidl_typesupport_fastrtps_c.h
+[4.124s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__rosidl_typesupport_fastrtps_c.h
+[4.124s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_fastrtps_c.so
+[4.124s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs
+[4.124s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv
+[4.124s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail
+[4.125s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__rosidl_typesupport_introspection_c.h
+[4.125s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__type_support.c
+[4.125s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg
+[4.125s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.126s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail
+[4.126s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__rosidl_typesupport_introspection_c.h
+[4.139s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__type_support.c
+[4.140s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__rosidl_typesupport_introspection_c.h
+[4.140s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/rgbd__type_support.c
+[4.140s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/rgbd__rosidl_typesupport_introspection_c.h
+[4.140s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__type_support.c
+[4.141s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_introspection_c.h
+[4.141s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__type_support.c
+[4.141s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_introspection_c.so
+[4.142s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_c.so
+[4.142s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs
+[4.142s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv
+[4.143s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail
+[4.143s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__builder.hpp
+[4.143s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__traits.hpp
+[4.144s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__struct.hpp
+[4.145s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/device_info.hpp
+[4.146s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg
+[4.146s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rgbd.hpp
+[4.147s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/metadata.hpp
+[4.147s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/extrinsics.hpp
+[4.147s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/imu_info.hpp
+[4.148s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail
+[4.148s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/rgbd__traits.hpp
+[4.148s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__builder.hpp
+[4.148s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/rgbd__builder.hpp
+[4.149s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__traits.hpp
+[4.149s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__traits.hpp
+[4.149s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/rgbd__struct.hpp
+[4.151s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__builder.hpp
+[4.151s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__traits.hpp
+[4.152s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__builder.hpp
+[4.152s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__struct.hpp
+[4.153s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__struct.hpp
+[4.153s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__struct.hpp
+[4.153s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs
+[4.154s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv
+[4.154s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail
+[4.155s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/dds_fastrtps
+[4.155s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__rosidl_typesupport_fastrtps_cpp.hpp
+[4.155s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg
+[4.156s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.156s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail
+[4.156s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/dds_fastrtps
+[4.157s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__rosidl_typesupport_fastrtps_cpp.hpp
+[4.157s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__rosidl_typesupport_fastrtps_cpp.hpp
+[4.157s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_fastrtps_cpp.hpp
+[4.158s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/rgbd__rosidl_typesupport_fastrtps_cpp.hpp
+[4.158s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_fastrtps_cpp.so
+[4.159s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs
+[4.159s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv
+[4.159s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail
+[4.160s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__type_support.cpp
+[4.160s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/srv/detail/device_info__rosidl_typesupport_introspection_cpp.hpp
+[4.160s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg
+[4.161s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail
+[4.161s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__type_support.cpp
+[4.162s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__type_support.cpp
+[4.162s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/imu_info__rosidl_typesupport_introspection_cpp.hpp
+[4.162s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/extrinsics__rosidl_typesupport_introspection_cpp.hpp
+[4.163s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__rosidl_typesupport_introspection_cpp.hpp
+[4.163s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/rgbd__rosidl_typesupport_introspection_cpp.hpp
+[4.164s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/rgbd__type_support.cpp
+[4.164s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/include/realsense2_camera_msgs/realsense2_camera_msgs/msg/detail/metadata__type_support.cpp
+[4.165s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_introspection_cpp.so
+[4.165s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_typesupport_cpp.so
+[4.165s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/pythonpath.sh
+[4.166s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/pythonpath.dsv
+[4.167s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs-4.54.1-py3.10.egg-info
+[4.167s] -- Installing: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs-4.54.1-py3.10.egg-info/PKG-INFO
+[4.169s] -- Installing: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs-4.54.1-py3.10.egg-info/SOURCES.txt
+[4.170s] -- Installing: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs-4.54.1-py3.10.egg-info/top_level.txt
+[4.171s] -- Installing: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs-4.54.1-py3.10.egg-info/dependency_links.txt
+[4.172s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs
+[4.175s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/librealsense2_camera_msgs__rosidl_generator_py.so
+[4.176s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/_realsense2_camera_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.177s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/__init__.py
+[4.178s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/_realsense2_camera_msgs_s.ep.rosidl_typesupport_c.c
+[4.178s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv
+[4.179s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv/__init__.py
+[4.179s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv/_device_info.py
+[4.179s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv/_device_info_s.c
+[4.179s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/_realsense2_camera_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[4.181s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg
+[4.181s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_imu_info.py
+[4.182s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_metadata_s.c
+[4.182s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_extrinsics.py
+[4.185s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/__init__.py
+[4.185s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_imu_info_s.c
+[4.186s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_extrinsics_s.c
+[4.186s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_rgbd_s.c
+[4.186s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_metadata.py
+[4.187s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg/_rgbd.py
+[4.188s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.188s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.188s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.253s] Listing '/home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs'...
+[4.253s] Listing '/home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/msg'...
+[4.254s] Listing '/home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/srv'...
+[4.254s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.254s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.255s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages/realsense2_camera_msgs/realsense2_camera_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.256s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/lib/librealsense2_camera_msgs__rosidl_generator_py.so
+[4.256s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/IMUInfo.idl
+[4.256s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/Extrinsics.idl
+[4.257s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/Metadata.idl
+[4.257s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/RGBD.idl
+[4.257s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/srv/DeviceInfo.idl
+[4.258s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/IMUInfo.msg
+[4.258s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/Extrinsics.msg
+[4.259s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/Metadata.msg
+[4.259s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/msg/RGBD.msg
+[4.260s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/srv/DeviceInfo.srv
+[4.260s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/srv/DeviceInfo_Request.msg
+[4.261s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/srv/DeviceInfo_Response.msg
+[4.262s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/ament_index/resource_index/package_run_dependencies/realsense2_camera_msgs
+[4.262s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/ament_index/resource_index/parent_prefix_path/realsense2_camera_msgs
+[4.263s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/ament_prefix_path.sh
+[4.263s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/ament_prefix_path.dsv
+[4.263s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/path.sh
+[4.264s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/environment/path.dsv
+[4.264s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/local_setup.bash
+[4.264s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/local_setup.sh
+[4.265s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/local_setup.zsh
+[4.265s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/local_setup.dsv
+[4.265s] -- Installing: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.dsv
+[4.265s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/ament_index/resource_index/packages/realsense2_camera_msgs
+[4.265s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_generator_cExport.cmake
+[4.266s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_generator_cExport-noconfig.cmake
+[4.266s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[4.266s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.266s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_introspection_cExport.cmake
+[4.267s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.267s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_cExport.cmake
+[4.267s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[4.267s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_generator_cppExport.cmake
+[4.267s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.268s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.268s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[4.268s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.268s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_cppExport.cmake
+[4.268s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[4.272s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_generator_pyExport.cmake
+[4.272s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/export_realsense2_camera_msgs__rosidl_generator_pyExport-noconfig.cmake
+[4.272s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/rosidl_cmake-extras.cmake
+[4.273s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.273s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.274s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[4.274s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[4.274s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.275s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.275s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgsConfig.cmake
+[4.276s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/cmake/realsense2_camera_msgsConfig-version.cmake
+[4.277s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.xml
+[4.806s] Invoked command in '/home/lwenye/tmws/build/realsense2_camera_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/realsense2_camera_msgs

@@ -1,0 +1,22 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:426:15:[m[K [01;31m[Kerror: [m[Kassignment of read-only variable ‘[01m[KxAxis[m[K’
+  426 |         [01;31m[KxAxis = msg->pose.position.x[m[K;
+      |         [01;31m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:427:15:[m[K [01;31m[Kerror: [m[Kassignment of read-only variable ‘[01m[KyAxis[m[K’
+  427 |         [01;31m[KyAxis = msg->pose.position.y[m[K;
+      |         [01;31m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:428:15:[m[K [01;31m[Kerror: [m[Kassignment of read-only variable ‘[01m[KzAxis[m[K’
+  428 |         [01;31m[KzAxis = msg->pose.position.z[m[K;
+      |         [01;31m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:429:16:[m[K [01;31m[Kerror: [m[Kassignment of read-only variable ‘[01m[KrxAxis[m[K’
+  429 |         [01;31m[KrxAxis = msg->pose.orientation.x[m[K;
+      |         [01;31m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:430:16:[m[K [01;31m[Kerror: [m[Kassignment of read-only variable ‘[01m[KryAxis[m[K’
+  430 |         [01;31m[KryAxis = msg->pose.orientation.y[m[K;
+      |         [01;31m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:431:16:[m[K [01;31m[Kerror: [m[Kassignment of read-only variable ‘[01m[KrzAxis[m[K’
+  431 |         [01;31m[KrzAxis = msg->pose.orientation.z[m[K;
+      |         [01;31m[K~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

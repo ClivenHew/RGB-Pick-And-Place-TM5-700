@@ -1,0 +1,5 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, int32_t, double*, double*, double*)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:98:93:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdepth_val[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   98 | tm_msgs::srv::SetPositions>::SharedPtr client, [01;35m[Kstd::int32_t depth_val[m[K, double* joint2, double* joint3, double* joint4) {
+      |                                                [01;35m[K~~~~~~~~~~~~~^~~~~~~~~[m[K
+

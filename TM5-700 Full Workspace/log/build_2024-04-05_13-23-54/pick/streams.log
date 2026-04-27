@@ -1,0 +1,61 @@
+[0.430s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.536s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.601s] [ 25%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[0.611s] [ 50%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[3.579s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool StartPoint(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr)[m[K’:
+[3.579s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:51:31:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope
+[3.579s]    51 |     auto feedback_publisher = [01;31m[Knode[m[K->create_publisher<std_msgs::msg::Float32>("feedback", 10);
+[3.580s]       |                               [01;31m[K^~~~[m[K
+[3.580s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:51:76:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[3.580s]    51 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32[01;31m[K>[m[K("feedback", 10);
+[3.580s]       |                                                                            [01;31m[K^[m[K
+[3.587s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:51:78:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[3.587s]    51 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32>([01;35m[K"feedback"[m[K, 10);
+[3.587s]       |                                                                              [01;35m[K^~~~~~~~~~[m[K
+[3.599s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool setPoint(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, float*, float*, float*, double*, double*, double*)[m[K’:
+[3.599s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:116:31:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope
+[3.600s]   116 |     auto feedback_publisher = [01;31m[Knode[m[K->create_publisher<std_msgs::msg::Float32>("feedback", 10);
+[3.600s]       |                               [01;31m[K^~~~[m[K
+[3.600s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:116:76:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[3.600s]   116 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32[01;31m[K>[m[K("feedback", 10);
+[3.600s]       |                                                                            [01;31m[K^[m[K
+[3.600s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:116:78:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[3.600s]   116 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32>([01;35m[K"feedback"[m[K, 10);
+[3.600s]       |                                                                              [01;35m[K^~~~~~~~~~[m[K
+[3.655s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool highSuction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr)[m[K’:
+[3.655s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:171:31:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope
+[3.655s]   171 |     auto feedback_publisher = [01;31m[Knode[m[K->create_publisher<std_msgs::msg::Float32>("feedback", 10);
+[3.655s]       |                               [01;31m[K^~~~[m[K
+[3.655s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:171:76:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[3.655s]   171 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32[01;31m[K>[m[K("feedback", 10);
+[3.656s]       |                                                                            [01;31m[K^[m[K
+[3.656s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:171:78:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[3.656s]   171 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32>([01;35m[K"feedback"[m[K, 10);
+[3.656s]       |                                                                              [01;35m[K^~~~~~~~~~[m[K
+[3.663s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool lowSuction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr)[m[K’:
+[3.663s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:214:31:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope
+[3.663s]   214 |     auto feedback_publisher = [01;31m[Knode[m[K->create_publisher<std_msgs::msg::Float32>("feedback", 10);
+[3.663s]       |                               [01;31m[K^~~~[m[K
+[3.663s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:214:76:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[3.663s]   214 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32[01;31m[K>[m[K("feedback", 10);
+[3.663s]       |                                                                            [01;31m[K^[m[K
+[3.664s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:214:78:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[3.664s]   214 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32>([01;35m[K"feedback"[m[K, 10);
+[3.664s]       |                                                                              [01;35m[K^~~~~~~~~~[m[K
+[3.726s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool send_cmd(rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr)[m[K’:
+[3.726s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:257:31:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope
+[3.726s]   257 |     auto feedback_publisher = [01;31m[Knode[m[K->create_publisher<std_msgs::msg::Float32>("feedback", 10);
+[3.726s]       |                               [01;31m[K^~~~[m[K
+[3.726s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:257:76:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[3.726s]   257 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32[01;31m[K>[m[K("feedback", 10);
+[3.726s]       |                                                                            [01;31m[K^[m[K
+[3.726s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:257:78:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[3.726s]   257 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32>([01;35m[K"feedback"[m[K, 10);
+[3.726s]       |                                                                              [01;35m[K^~~~~~~~~~[m[K
+[9.470s] gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+[9.470s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+[9.470s] gmake[1]: *** Waiting for unfinished jobs....
+[12.451s] [ 75%] [32m[1mLinking CXX executable server[0m
+[13.007s] [ 75%] Built target server
+[13.009s] gmake: *** [Makefile:146: all] Error 2
+[13.011s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

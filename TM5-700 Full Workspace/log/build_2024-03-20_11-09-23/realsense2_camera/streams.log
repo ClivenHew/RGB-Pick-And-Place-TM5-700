@@ -1,0 +1,76 @@
+[1.050s] Invoking command in '/home/lwenye/tmws/build/realsense2_camera': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/realsense2_camera -- -j8 -l8
+[1.231s] [  9%] Built target gtest
+[1.262s] [ 18%] Built target gtest_main
+[1.273s] [ 27%] Built target realsense2_camera_node
+[1.395s] [ 90%] Built target realsense2_camera
+[1.449s] [100%] Built target gtest_template
+[1.564s] Invoked command in '/home/lwenye/tmws/build/realsense2_camera' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/realsense2_camera -- -j8 -l8
+[1.921s] Invoking command in '/home/lwenye/tmws/build/realsense2_camera': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/realsense2_camera
+[1.934s] -- Install configuration: "Release"
+[1.935s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/lib/realsense2_camera/realsense2_camera_node
+[1.936s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/lib/librealsense2_camera.so
+[1.936s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/include
+[1.938s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/include/profile_manager.h
+[1.939s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/include/dynamic_params.h
+[1.940s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/include/gl_window.h
+[1.941s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/include/ros_utils.h
+[1.944s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/include/image_publisher.h
+[1.945s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/include/sensor_params.h
+[1.945s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/include/realsense_node_factory.h
+[1.945s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/include/named_filter.h
+[1.945s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/include/ros_param_backend.h
+[1.947s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/include/base_realsense_node.h
+[1.947s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/include/constants.h
+[1.947s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/include/ros_sensor.h
+[1.947s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/launch
+[1.948s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/launch/default.rviz
+[1.948s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/launch/rs_intra_process_demo_launch.py
+[1.949s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/launch/rs_launch.py
+[1.949s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/launch/rs_multi_camera_launch.py
+[1.949s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples
+[1.950s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/pointcloud
+[1.950s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/pointcloud/rs_d405_pointcloud_launch.py
+[1.950s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/pointcloud/README.md
+[1.951s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/pointcloud/rs_d455_pointcloud_launch.py
+[1.951s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/pointcloud/rviz
+[1.951s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/pointcloud/rviz/urdf_pointcloud.rviz
+[1.952s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/pointcloud/rviz/pointcloud.rviz
+[1.952s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/pointcloud/rs_pointcloud_launch.py
+[1.952s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/align_depth
+[1.952s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/align_depth/rs_align_depth_launch.py
+[1.953s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/align_depth/README.md
+[1.953s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/launch_params_from_file
+[1.954s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/launch_params_from_file/rs_launch_get_params_from_yaml.py
+[1.954s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/launch_params_from_file/README.md
+[1.955s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/launch_params_from_file/config
+[1.956s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/launch_params_from_file/config/config.yaml
+[1.956s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/launch_from_rosbag
+[1.957s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/launch_from_rosbag/README.md
+[1.958s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/launch_from_rosbag/rs_launch_from_rosbag.py
+[1.958s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/dual_camera
+[1.959s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/dual_camera/README.md
+[1.959s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/dual_camera/rviz
+[1.960s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/dual_camera/rviz/dual_camera_pointcloud.rviz
+[1.961s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/examples/dual_camera/rs_dual_camera_launch.py
+[1.962s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/environment/library_path.sh
+[1.963s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/environment/library_path.dsv
+[1.963s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/ament_index/resource_index/package_run_dependencies/realsense2_camera
+[1.964s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/ament_index/resource_index/parent_prefix_path/realsense2_camera
+[1.964s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/environment/ament_prefix_path.sh
+[1.964s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/environment/ament_prefix_path.dsv
+[1.965s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/environment/path.sh
+[1.965s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/environment/path.dsv
+[1.965s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/local_setup.bash
+[1.966s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/local_setup.sh
+[1.967s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/local_setup.zsh
+[1.967s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/local_setup.dsv
+[1.968s] -- Installing: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/package.dsv
+[1.968s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/ament_index/resource_index/packages/realsense2_camera
+[1.969s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/ament_index/resource_index/rclcpp_components/realsense2_camera
+[1.970s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.979s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/cmake/ament_cmake_export_libraries-extras.cmake
+[1.979s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.979s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/cmake/realsense2_cameraConfig.cmake
+[1.980s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/cmake/realsense2_cameraConfig-version.cmake
+[1.980s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/package.xml
+[2.241s] Invoked command in '/home/lwenye/tmws/build/realsense2_camera' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/realsense2_camera_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/realsense2_camera

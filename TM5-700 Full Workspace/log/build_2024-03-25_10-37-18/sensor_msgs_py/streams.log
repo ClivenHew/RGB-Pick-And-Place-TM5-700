@@ -1,0 +1,40 @@
+[4.164s] Invoking command in '/home/lwenye/tmws/src/common_interfaces/sensor_msgs_py': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/build/sensor_msgs_py/prefix_override:/home/lwenye/tmws/install/sensor_msgs_py/lib/python3.10/site-packages:/home/lwenye/tmws/install/sensor_msgs/local/lib/python3.10/dist-packages:/home/lwenye/tmws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/lwenye/tmws/install/std_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../build/sensor_msgs_py build --build-base /home/lwenye/tmws/build/sensor_msgs_py/build install --record /home/lwenye/tmws/build/sensor_msgs_py/install.log --single-version-externally-managed
+[5.005s] running egg_info
+[5.006s] creating ../../../build/sensor_msgs_py/sensor_msgs_py.egg-info
+[5.006s] writing ../../../build/sensor_msgs_py/sensor_msgs_py.egg-info/PKG-INFO
+[5.007s] writing dependency_links to ../../../build/sensor_msgs_py/sensor_msgs_py.egg-info/dependency_links.txt
+[5.007s] writing requirements to ../../../build/sensor_msgs_py/sensor_msgs_py.egg-info/requires.txt
+[5.007s] writing top-level names to ../../../build/sensor_msgs_py/sensor_msgs_py.egg-info/top_level.txt
+[5.007s] writing manifest file '../../../build/sensor_msgs_py/sensor_msgs_py.egg-info/SOURCES.txt'
+[5.010s] reading manifest file '../../../build/sensor_msgs_py/sensor_msgs_py.egg-info/SOURCES.txt'
+[5.010s] adding license file 'LICENSE'
+[5.011s] writing manifest file '../../../build/sensor_msgs_py/sensor_msgs_py.egg-info/SOURCES.txt'
+[5.011s] running build
+[5.012s] running build_py
+[5.012s] creating /home/lwenye/tmws/build/sensor_msgs_py/build
+[5.012s] creating /home/lwenye/tmws/build/sensor_msgs_py/build/lib
+[5.012s] creating /home/lwenye/tmws/build/sensor_msgs_py/build/lib/sensor_msgs_py
+[5.013s] copying sensor_msgs_py/__init__.py -> /home/lwenye/tmws/build/sensor_msgs_py/build/lib/sensor_msgs_py
+[5.013s] copying sensor_msgs_py/numpy_compat.py -> /home/lwenye/tmws/build/sensor_msgs_py/build/lib/sensor_msgs_py
+[5.013s] copying sensor_msgs_py/point_cloud2.py -> /home/lwenye/tmws/build/sensor_msgs_py/build/lib/sensor_msgs_py
+[5.013s] running install
+[5.013s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[5.014s]   warnings.warn(
+[5.014s] running install_lib
+[5.014s] creating /home/lwenye/tmws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py
+[5.015s] copying /home/lwenye/tmws/build/sensor_msgs_py/build/lib/sensor_msgs_py/__init__.py -> /home/lwenye/tmws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py
+[5.015s] copying /home/lwenye/tmws/build/sensor_msgs_py/build/lib/sensor_msgs_py/numpy_compat.py -> /home/lwenye/tmws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py
+[5.015s] copying /home/lwenye/tmws/build/sensor_msgs_py/build/lib/sensor_msgs_py/point_cloud2.py -> /home/lwenye/tmws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py
+[5.016s] byte-compiling /home/lwenye/tmws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py/__init__.py to __init__.cpython-310.pyc
+[5.017s] byte-compiling /home/lwenye/tmws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py/numpy_compat.py to numpy_compat.cpython-310.pyc
+[5.019s] byte-compiling /home/lwenye/tmws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py/point_cloud2.py to point_cloud2.cpython-310.pyc
+[5.022s] running install_data
+[5.024s] creating /home/lwenye/tmws/install/sensor_msgs_py/share/ament_index
+[5.024s] creating /home/lwenye/tmws/install/sensor_msgs_py/share/ament_index/resource_index
+[5.024s] creating /home/lwenye/tmws/install/sensor_msgs_py/share/ament_index/resource_index/packages
+[5.025s] copying resource/sensor_msgs_py -> /home/lwenye/tmws/install/sensor_msgs_py/share/ament_index/resource_index/packages
+[5.025s] copying package.xml -> /home/lwenye/tmws/install/sensor_msgs_py/share/sensor_msgs_py
+[5.025s] running install_egg_info
+[5.029s] Copying ../../../build/sensor_msgs_py/sensor_msgs_py.egg-info to /home/lwenye/tmws/install/sensor_msgs_py/lib/python3.10/site-packages/sensor_msgs_py-5.3.0-py3.10.egg-info
+[5.030s] running install_scripts
+[5.072s] writing list of installed files to '/home/lwenye/tmws/build/sensor_msgs_py/install.log'

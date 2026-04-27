@@ -1,0 +1,11 @@
+/home/lwenye/tmws/build/pick/CMakeFiles/uninstall.dir
+/home/lwenye/tmws/build/pick/CMakeFiles/pick_uninstall.dir
+/home/lwenye/tmws/build/pick/CMakeFiles/server.dir
+/home/lwenye/tmws/build/pick/CMakeFiles/pick_place.dir
+/home/lwenye/tmws/build/pick/CMakeFiles/test.dir
+/home/lwenye/tmws/build/pick/CMakeFiles/edit_cache.dir
+/home/lwenye/tmws/build/pick/CMakeFiles/rebuild_cache.dir
+/home/lwenye/tmws/build/pick/CMakeFiles/list_install_components.dir
+/home/lwenye/tmws/build/pick/CMakeFiles/install.dir
+/home/lwenye/tmws/build/pick/CMakeFiles/install/local.dir
+/home/lwenye/tmws/build/pick/CMakeFiles/install/strip.dir

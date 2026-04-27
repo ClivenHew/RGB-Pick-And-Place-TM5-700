@@ -1,0 +1,24 @@
+[2.874s] Invoking command in '/home/lwenye/tmws/src/depthcam': PYTHONPATH=/home/lwenye/tmws/build/depthcam/prefix_override:/home/lwenye/tmws/install/depthcam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/depthcam build --build-base /home/lwenye/tmws/build/depthcam/build install --record /home/lwenye/tmws/build/depthcam/install.log --single-version-externally-managed
+[3.700s] running egg_info
+[3.702s] writing ../../build/depthcam/depthcam.egg-info/PKG-INFO
+[3.702s] writing dependency_links to ../../build/depthcam/depthcam.egg-info/dependency_links.txt
+[3.703s] writing entry points to ../../build/depthcam/depthcam.egg-info/entry_points.txt
+[3.705s] writing requirements to ../../build/depthcam/depthcam.egg-info/requires.txt
+[3.705s] writing top-level names to ../../build/depthcam/depthcam.egg-info/top_level.txt
+[3.711s] reading manifest file '../../build/depthcam/depthcam.egg-info/SOURCES.txt'
+[3.713s] adding license file 'LICENSE'
+[3.717s] writing manifest file '../../build/depthcam/depthcam.egg-info/SOURCES.txt'
+[3.718s] running build
+[3.718s] running build_py
+[3.718s] /usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+[3.719s]   warnings.warn(
+[3.720s] running install
+[3.721s] running install_lib
+[3.722s] running install_data
+[3.722s] running install_egg_info
+[3.728s] removing '/home/lwenye/tmws/install/depthcam/lib/python3.10/site-packages/depthcam-0.0.0-py3.10.egg-info' (and everything under it)
+[3.728s] Copying ../../build/depthcam/depthcam.egg-info to /home/lwenye/tmws/install/depthcam/lib/python3.10/site-packages/depthcam-0.0.0-py3.10.egg-info
+[3.729s] running install_scripts
+[3.784s] Installing depth script to /home/lwenye/tmws/install/depthcam/lib/depthcam
+[3.785s] writing list of installed files to '/home/lwenye/tmws/build/depthcam/install.log'
+[4.445s] Invoked command in '/home/lwenye/tmws/src/depthcam' returned '0': PYTHONPATH=/home/lwenye/tmws/build/depthcam/prefix_override:/home/lwenye/tmws/install/depthcam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/depthcam build --build-base /home/lwenye/tmws/build/depthcam/build install --record /home/lwenye/tmws/build/depthcam/install.log --single-version-externally-managed

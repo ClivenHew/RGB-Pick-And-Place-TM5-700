@@ -1,0 +1,66 @@
+[35m[1mConsolidate compiler generated dependencies of target server[0m
+[35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[ 75%] Built target server
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:423:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kflag[m[K’ was not declared in this scope
+  423 |     auto tool_pose_callback = [&[01;31m[Kflag[m[K](const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+      |                                 [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:426:9:[m[K [01;31m[Kerror: [m[K‘[01m[KxAxis[m[K’ is not captured
+  426 |         [01;31m[KxAxis[m[K = msg->pose.position.x;
+      |         [01;31m[K^~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:423:37:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  423 |     auto tool_pose_callback = [&flag[01;36m[K][m[K(const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+      |                                     [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:363:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat xAxis[m[K’ declared here
+  363 |     float [01;36m[KxAxis[m[K = 0.0;
+      |           [01;36m[K^~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:427:9:[m[K [01;31m[Kerror: [m[K‘[01m[KyAxis[m[K’ is not captured
+  427 |         [01;31m[KyAxis[m[K = msg->pose.position.y;
+      |         [01;31m[K^~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:423:37:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  423 |     auto tool_pose_callback = [&flag[01;36m[K][m[K(const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+      |                                     [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:364:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat yAxis[m[K’ declared here
+  364 |     float [01;36m[KyAxis[m[K = 0.0;
+      |           [01;36m[K^~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:428:9:[m[K [01;31m[Kerror: [m[K‘[01m[KzAxis[m[K’ is not captured
+  428 |         [01;31m[KzAxis[m[K = msg->pose.position.z;
+      |         [01;31m[K^~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:423:37:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  423 |     auto tool_pose_callback = [&flag[01;36m[K][m[K(const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+      |                                     [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:365:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat zAxis[m[K’ declared here
+  365 |     float [01;36m[KzAxis[m[K = 0.0;
+      |           [01;36m[K^~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:429:9:[m[K [01;31m[Kerror: [m[K‘[01m[KrxAxis[m[K’ is not captured
+  429 |         [01;31m[KrxAxis[m[K = msg->pose.orientation.x;
+      |         [01;31m[K^~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:423:37:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  423 |     auto tool_pose_callback = [&flag[01;36m[K][m[K(const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+      |                                     [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:366:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat rxAxis[m[K’ declared here
+  366 |     float [01;36m[KrxAxis[m[K = 0.0;
+      |           [01;36m[K^~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:430:9:[m[K [01;31m[Kerror: [m[K‘[01m[KryAxis[m[K’ is not captured
+  430 |         [01;31m[KryAxis[m[K = msg->pose.orientation.y;
+      |         [01;31m[K^~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:423:37:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  423 |     auto tool_pose_callback = [&flag[01;36m[K][m[K(const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+      |                                     [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:367:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat ryAxis[m[K’ declared here
+  367 |     float [01;36m[KryAxis[m[K = 0.0;
+      |           [01;36m[K^~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:431:9:[m[K [01;31m[Kerror: [m[K‘[01m[KrzAxis[m[K’ is not captured
+  431 |         [01;31m[KrzAxis[m[K = msg->pose.orientation.z;
+      |         [01;31m[K^~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:423:37:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  423 |     auto tool_pose_callback = [&flag[01;36m[K][m[K(const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+      |                                     [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:368:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat rzAxis[m[K’ declared here
+  368 |     float [01;36m[KrzAxis[m[K = 0.0;
+      |           [01;36m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

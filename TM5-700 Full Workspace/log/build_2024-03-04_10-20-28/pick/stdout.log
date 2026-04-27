@@ -1,0 +1,4 @@
+[35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[ 33%] Built target server
+[ 50%] [32mBuilding CXX object CMakeFiles/suction.dir/src/suction.cpp.o[0m
+[ 83%] Built target pick_place

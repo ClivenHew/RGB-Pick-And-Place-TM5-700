@@ -1,0 +1,8 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:47:66:[m[K [01;31m[Kerror: [m[Kuse of ‘[01m[Khandle_input[m[K’ before deduction of ‘[01m[Kauto[m[K’
+   47 |    input.async_read_some(boost::asio::buffer(input_buffer), [01;31m[Khandle_input[m[K);
+      |                                                             [01;31m[K^~~~~~~~~~~~[m[K
+
+gmake[2]: *** [CMakeFiles/server.dir/build.make:76: CMakeFiles/server.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/server.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

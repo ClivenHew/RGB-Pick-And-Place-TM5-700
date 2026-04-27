@@ -1,0 +1,159 @@
+[0.308s] Invoking command in '/home/lwenye/tmws/build/pick': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.438s] [35m[1mConsolidate compiler generated dependencies of target server[0m
+[0.481s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.516s] [ 33%] Built target logCheck
+[0.546s] [ 66%] Built target server
+[0.631s] [ 83%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[5.673s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kint Point1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, std::string)[m[K’:
+[5.674s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:81:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint2[m[K’ was not declared in this scope; did you mean ‘[01m[KPoint1[m[K’?
+[5.674s]    81 |         *[01;31m[Kjoint2[m[K += 0.05;
+[5.674s]       |          [01;31m[K^~~~~~[m[K
+[5.674s]       |          [32m[KPoint1[m[K
+[5.680s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:82:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint3[m[K’ was not declared in this scope; did you mean ‘[01m[KPoint1[m[K’?
+[5.680s]    82 |         *[01;31m[Kjoint3[m[K -= 0.05;
+[5.680s]       |          [01;31m[K^~~~~~[m[K
+[5.680s]       |          [32m[KPoint1[m[K
+[5.685s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:83:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint4[m[K’ was not declared in this scope; did you mean ‘[01m[KPoint1[m[K’?
+[5.686s]    83 |         *[01;31m[Kjoint4[m[K += 0.05;
+[5.686s]       |          [01;31m[K^~~~~~[m[K
+[5.686s]       |          [32m[KPoint1[m[K
+[5.901s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[5.901s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:293:22:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kdouble[m[K’ to ‘[01m[Kdouble*[m[K’ in initialization
+[5.901s]   293 |     double *joint2 = [01;31m[K-0.5235[m[K;
+[5.901s]       |                      [01;31m[K^~~~~~~[m[K
+[5.902s]       |                      [01;31m[K|[m[K
+[5.902s]       |                      [01;31m[Kdouble[m[K
+[5.902s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:294:22:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kdouble[m[K’ to ‘[01m[Kdouble*[m[K’ in initialization
+[5.902s]   294 |     double *joint3 = [01;31m[K-0.4326[m[K;
+[5.902s]       |                      [01;31m[K^~~~~~~[m[K
+[5.902s]       |                      [01;31m[K|[m[K
+[5.902s]       |                      [01;31m[Kdouble[m[K
+[5.902s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:295:22:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kdouble[m[K’ to ‘[01m[Kdouble*[m[K’ in initialization
+[5.902s]   295 |     double *joint4 = [01;31m[K-0.6231[m[K;
+[5.903s]       |                      [01;31m[K^~~~~~~[m[K
+[5.903s]       |                      [01;31m[K|[m[K
+[5.903s]       |                      [01;31m[Kdouble[m[K
+[5.921s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[5.921s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:303:39:[m[K [01;31m[Kerror: [m[K‘[01m[KDepthPoint1[m[K’ was not declared in this scope
+[5.921s]   303 |                     auto depthcheck = [01;31m[KDepthPoint1[m[K(moveClient, depth);
+[5.921s]       |                                       [01;31m[K^~~~~~~~~~~[m[K
+[5.921s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:306:70:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint2[m[K’ is not captured
+[5.922s]   306 |                depthcheck = DepthPoint1(moveClient, depth, &[01;31m[Kjoint2[m[K, &joint3, &joint4);
+[5.922s]       |                                                             [01;31m[K^~~~~~[m[K
+[5.922s] 
+[5.922s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:301:93:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[5.922s]   301 | rvice_call_thread([msg, moveClient, IOClient, listenClient, &depth[01;36m[K][m[K() {
+[5.922s]       |                                                                   [01;36m[K^[m[K
+[5.922s] 
+[5.922s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:293:13:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble* joint2[m[K’ declared here
+[5.922s]   293 |     double *[01;36m[Kjoint2[m[K = -0.5235;
+[5.922s]       |             [01;36m[K^~~~~~[m[K
+[5.922s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:306:79:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint3[m[K’ is not captured
+[5.922s]   306 |       depthcheck = DepthPoint1(moveClient, depth, &joint2, &[01;31m[Kjoint3[m[K, &joint4);
+[5.923s]       |                                                             [01;31m[K^~~~~~[m[K
+[5.923s] 
+[5.923s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:301:93:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[5.923s]   301 | rvice_call_thread([msg, moveClient, IOClient, listenClient, &depth[01;36m[K][m[K() {
+[5.923s]       |                                                                   [01;36m[K^[m[K
+[5.923s] 
+[5.923s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:294:13:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble* joint3[m[K’ declared here
+[5.923s]   294 |     double *[01;36m[Kjoint3[m[K = -0.4326;
+[5.923s]       |             [01;36m[K^~~~~~[m[K
+[5.923s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:306:88:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint4[m[K’ is not captured
+[5.923s]   306 | depthcheck = DepthPoint1(moveClient, depth, &joint2, &joint3, &[01;31m[Kjoint4[m[K);
+[5.924s]       |                                                                [01;31m[K^~~~~~[m[K
+[5.924s] 
+[5.924s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:301:93:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[5.924s]   301 | rvice_call_thread([msg, moveClient, IOClient, listenClient, &depth[01;36m[K][m[K() {
+[5.924s]       |                                                                   [01;36m[K^[m[K
+[5.924s] 
+[5.924s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:295:13:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble* joint4[m[K’ declared here
+[5.924s]   295 |     double *[01;36m[Kjoint4[m[K = -0.6231;
+[5.924s]       |             [01;36m[K^~~~~~[m[K
+[5.924s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:310:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint2[m[K’ is not captured
+[5.924s]   310 |                         *[01;31m[Kjoint2[m[K = -0.5235;
+[5.924s]       |                          [01;31m[K^~~~~~[m[K
+[5.924s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:301:93:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[5.924s]   301 | rvice_call_thread([msg, moveClient, IOClient, listenClient, &depth[01;36m[K][m[K() {
+[5.925s]       |                                                                   [01;36m[K^[m[K
+[5.925s] 
+[5.925s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:293:13:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble* joint2[m[K’ declared here
+[5.925s]   293 |     double *[01;36m[Kjoint2[m[K = -0.5235;
+[5.925s]       |             [01;36m[K^~~~~~[m[K
+[5.925s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:311:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint3[m[K’ is not captured
+[5.925s]   311 |                         *[01;31m[Kjoint3[m[K = -0.4326;
+[5.925s]       |                          [01;31m[K^~~~~~[m[K
+[5.925s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:301:93:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[5.925s]   301 | rvice_call_thread([msg, moveClient, IOClient, listenClient, &depth[01;36m[K][m[K() {
+[5.925s]       |                                                                   [01;36m[K^[m[K
+[5.926s] 
+[5.926s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:294:13:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble* joint3[m[K’ declared here
+[5.926s]   294 |     double *[01;36m[Kjoint3[m[K = -0.4326;
+[5.926s]       |             [01;36m[K^~~~~~[m[K
+[5.926s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:312:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint4[m[K’ is not captured
+[5.926s]   312 |                         *[01;31m[Kjoint4[m[K = -0.6231;
+[5.926s]       |                          [01;31m[K^~~~~~[m[K
+[5.926s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:301:93:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[5.926s]   301 | rvice_call_thread([msg, moveClient, IOClient, listenClient, &depth[01;36m[K][m[K() {
+[5.927s]       |                                                                   [01;36m[K^[m[K
+[5.927s] 
+[5.927s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:295:13:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble* joint4[m[K’ declared here
+[5.927s]   295 |     double *[01;36m[Kjoint4[m[K = -0.6231;
+[5.927s]       |             [01;36m[K^~~~~~[m[K
+[5.928s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[5.928s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[5.928s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[5.929s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[5.929s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[5.929s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[5.929s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[5.929s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[5.929s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[5.929s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[5.930s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.930s]                  from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:1[m[K:
+[5.930s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:331:34:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ is not captured
+[5.930s]   331 |                     RCLCPP_ERROR([01;31m[Knode[m[K->get_logger(), "Invalid command.");
+[5.930s]       |                                  [01;31m[K^~~~[m[K
+[5.930s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:301:93:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[5.931s]   301 | rvice_call_thread([msg, moveClient, IOClient, listenClient, &depth[01;36m[K][m[K() {
+[5.931s]       |                                                                   [01;36m[K^[m[K
+[5.931s] 
+[5.931s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:298:137:[m[K [01;36m[Knote: [m[K‘[01m[Kconst std::shared_ptr<rclcpp::Node> node[m[K’ declared here
+[5.931s]   298 | t, &last_command, &depth](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+[5.931s]       |                                                                     [01;36m[K^[m[K
+[5.931s] 
+[5.932s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[5.932s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[5.932s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[5.932s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[5.932s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[5.932s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[5.932s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[5.933s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[5.933s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[5.933s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[5.933s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[5.933s]                  from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:1[m[K:
+[5.933s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:331:34:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ is not captured
+[5.933s]   331 |                     RCLCPP_ERROR([01;31m[Knode[m[K->get_logger(), "Invalid command.");
+[5.934s]       |                                  [01;31m[K^~~~[m[K
+[5.934s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:301:93:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[5.934s]   301 | rvice_call_thread([msg, moveClient, IOClient, listenClient, &depth[01;36m[K][m[K() {
+[5.934s]       |                                                                   [01;36m[K^[m[K
+[5.934s] 
+[5.934s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:298:137:[m[K [01;36m[Knote: [m[K‘[01m[Kconst std::shared_ptr<rclcpp::Node> node[m[K’ declared here
+[5.934s]   298 | t, &last_command, &depth](const std_msgs::msg::String::SharedPtr msg[01;36m[K)[m[K {
+[5.935s]       |                                                                     [01;36m[K^[m[K
+[5.935s] 
+[6.039s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[6.039s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:291:18:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Klast_command_int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.039s]   291 |     std::int32_t [01;35m[Klast_command_int[m[K = -1;
+[6.039s]       |                  [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[6.039s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:292:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcheck[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.040s]   292 |     bool [01;35m[Kcheck[m[K = false;
+[6.040s]       |          [01;35m[K^~~~~[m[K
+[11.231s] gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+[11.231s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/pick_place.dir/all] Error 2
+[11.231s] gmake: *** [Makefile:146: all] Error 2
+[11.235s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

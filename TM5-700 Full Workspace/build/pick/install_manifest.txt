@@ -1,0 +1,17 @@
+/home/lwenye/tmws/install/pick/lib/pick/server
+/home/lwenye/tmws/install/pick/lib/pick/pick_place
+/home/lwenye/tmws/install/pick/share/ament_index/resource_index/package_run_dependencies/pick
+/home/lwenye/tmws/install/pick/share/ament_index/resource_index/parent_prefix_path/pick
+/home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.sh
+/home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.dsv
+/home/lwenye/tmws/install/pick/share/pick/environment/path.sh
+/home/lwenye/tmws/install/pick/share/pick/environment/path.dsv
+/home/lwenye/tmws/install/pick/share/pick/local_setup.bash
+/home/lwenye/tmws/install/pick/share/pick/local_setup.sh
+/home/lwenye/tmws/install/pick/share/pick/local_setup.zsh
+/home/lwenye/tmws/install/pick/share/pick/local_setup.dsv
+/home/lwenye/tmws/install/pick/share/pick/package.dsv
+/home/lwenye/tmws/install/pick/share/ament_index/resource_index/packages/pick
+/home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig.cmake
+/home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig-version.cmake
+/home/lwenye/tmws/install/pick/share/pick/package.xml

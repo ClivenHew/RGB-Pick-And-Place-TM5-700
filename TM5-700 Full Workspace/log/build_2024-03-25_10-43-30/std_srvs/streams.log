@@ -1,0 +1,5 @@
+[0.421s] Invoking command in '/home/lwenye/tmws/build/std_srvs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/std_srvs -- -j8 -l8
+[0.463s] [0mCMake Error: The source directory "/home/lwenye/tmws/src/common_interfaces/std_srvs" does not exist.
+[0.464s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.467s] gmake: *** [Makefile:1179: cmake_check_build_system] Error 1
+[1.151s] Invoked command in '/home/lwenye/tmws/build/std_srvs' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/std_srvs -- -j8 -l8

@@ -1,0 +1,5 @@
+[ 33%] Built target pick_place
+[ 66%] [32mBuilding CXX object CMakeFiles/suction.dir/src/suction.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[ 83%] [32m[1mLinking CXX executable server[0m
+[ 83%] Built target server

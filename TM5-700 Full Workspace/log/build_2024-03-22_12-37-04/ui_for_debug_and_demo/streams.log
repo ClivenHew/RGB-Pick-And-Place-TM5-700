@@ -1,0 +1,7 @@
+[0.099s] Invoking command in '/home/lwenye/tmws/build/ui_for_debug_and_demo': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/ui_for_debug_and_demo -- -j8 -l8
+[0.258s] [ 14%] [34m[1mAutomatic MOC and UIC for target robot_ui[0m
+[0.320s] [ 14%] Built target robot_ui_autogen
+[0.363s] [35m[1mConsolidate compiler generated dependencies of target robot_ui[0m
+[0.436s] [ 28%] [32mBuilding CXX object CMakeFiles/robot_ui.dir/src/ros_page.cpp.o[0m
+[27.201s] [ 42%] [32m[1mLinking CXX executable robot_ui[0m
+[29.293s] [100%] Built target robot_ui

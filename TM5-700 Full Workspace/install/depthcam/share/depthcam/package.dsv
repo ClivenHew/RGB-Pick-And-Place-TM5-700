@@ -1,0 +1,3 @@
+source;share/depthcam/hook/pythonpath.ps1
+source;share/depthcam/hook/pythonpath.dsv
+source;share/depthcam/hook/pythonpath.sh

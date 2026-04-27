@@ -1,0 +1,9 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:399:33:[m[K [01;31m[Kerror: [m[Kcould not convert ‘[01m[Kx[m[K’ from ‘[01m[Kfloat* const[m[K’ to ‘[01m[Krclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr[m[K’ {aka ‘[01m[Kstd::shared_ptr<rclcpp::Client<tm_msgs::srv::SetPositions> >[m[K’}
+  399 |                     DepthPoint1([01;31m[Kx[m[K,y,z, moveClient);
+      |                                 [01;31m[K^[m[K
+      |                                 [01;31m[K|[m[K
+      |                                 [01;31m[Kfloat* const[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

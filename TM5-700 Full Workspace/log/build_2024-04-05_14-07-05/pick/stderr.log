@@ -1,0 +1,26 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool StartPoint(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, rclcpp::Node::SharedPtr)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:97:12:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Krclcpp::Client<tm_msgs::srv::SetPositions>::FutureAndRequestId[m[K’ to ‘[01m[Kbool[m[K’ in return
+   97 |     return [01;31m[Kresult[m[K;
+      |            [01;31m[K^~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:48:103:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   48 | bool StartPoint(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, [01;35m[Krclcpp::Node::SharedPtr node[m[K) {
+      |                                                                               [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:297:45:[m[K [01;31m[Kerror: [m[Ktoo few arguments to function ‘[01m[Kbool StartPoint(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, rclcpp::Node::SharedPtr)[m[K’
+  297 |                     auto result = [01;31m[KStartPoint(moveClient)[m[K;
+      |                                   [01;31m[K~~~~~~~~~~^~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:48:6:[m[K [01;36m[Knote: [m[Kdeclared here
+   48 | bool [01;36m[KStartPoint[m[K(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, rclcpp::Node::SharedPtr node) {
+      |      [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:298:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst class std::shared_ptr<rclcpp::Node>[m[K’ has no member named ‘[01m[Kspin_until_future_complete[m[K’
+  298 |                     while (node.[01;31m[Kspin_until_future_complete[m[K(result) != rclcpp::FutureReturnCode::SUCCESS) {
+      |                                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:301:44:[m[K [01;31m[Kerror: [m[Ktoo few arguments to function ‘[01m[Kbool StartPoint(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, rclcpp::Node::SharedPtr)[m[K’
+  301 |                         result = [01;31m[KStartPoint(moveClient)[m[K;
+      |                                  [01;31m[K~~~~~~~~~~^~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:48:6:[m[K [01;36m[Knote: [m[Kdeclared here
+   48 | bool [01;36m[KStartPoint[m[K(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, rclcpp::Node::SharedPtr node) {
+      |      [01;36m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,48 @@
+[1.022s] Invoking command in '/home/lwenye/tmws/build/demo': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/demo -- -j8 -l8
+[1.328s] [  7%] Built target demo_ask_sta
+[1.353s] [ 14%] Built target demo_send_script
+[1.385s] [ 21%] Built target demo_connect_tm
+[1.385s] [ 28%] Built target demo_set_io
+[1.385s] [ 35%] Built target demo_write_item
+[1.408s] [ 42%] Built target demo_set_event
+[1.453s] [ 50%] Built target demo_ask_item
+[1.453s] [ 57%] Built target demo_set_positions
+[1.560s] [ 64%] Built target demo_get_svr_response
+[1.593s] [ 71%] Built target demo_get_torque_feedback
+[1.639s] [ 78%] Built target demo_get_feedback
+[1.639s] [ 85%] Built target demo_get_sct_response
+[1.648s] [ 92%] Built target demo_leave_listen_node
+[1.656s] [100%] Built target demo_get_sta_response
+[1.906s] Invoked command in '/home/lwenye/tmws/build/demo' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/demo -- -j8 -l8
+[2.186s] Invoking command in '/home/lwenye/tmws/build/demo': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/demo
+[2.216s] -- Install configuration: ""
+[2.217s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_send_script
+[2.231s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_ask_sta
+[2.237s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_connect_tm
+[2.237s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_set_event
+[2.237s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_set_io
+[2.237s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_set_positions
+[2.238s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_write_item
+[2.238s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_ask_item
+[2.238s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_get_feedback
+[2.238s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_get_torque_feedback
+[2.238s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_get_sct_response
+[2.239s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_get_sta_response
+[2.239s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_get_svr_response
+[2.239s] -- Up-to-date: /home/lwenye/tmws/install/demo/lib/demo/demo_leave_listen_node
+[2.239s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/ament_index/resource_index/package_run_dependencies/demo
+[2.239s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/ament_index/resource_index/parent_prefix_path/demo
+[2.240s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/environment/ament_prefix_path.sh
+[2.240s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/environment/ament_prefix_path.dsv
+[2.240s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/environment/path.sh
+[2.240s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/environment/path.dsv
+[2.240s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/local_setup.bash
+[2.241s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/local_setup.sh
+[2.241s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/local_setup.zsh
+[2.241s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/local_setup.dsv
+[2.241s] -- Installing: /home/lwenye/tmws/install/demo/share/demo/package.dsv
+[2.242s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/ament_index/resource_index/packages/demo
+[2.242s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/cmake/demoConfig.cmake
+[2.242s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/cmake/demoConfig-version.cmake
+[2.242s] -- Up-to-date: /home/lwenye/tmws/install/demo/share/demo/package.xml
+[2.649s] Invoked command in '/home/lwenye/tmws/build/demo' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/demo

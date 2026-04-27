@@ -1,0 +1,74 @@
+[0.328s] Invoking command in '/home/lwenye/tmws/build/pick': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.511s] [35m[1mConsolidate compiler generated dependencies of target server[0m
+[0.595s] [ 25%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[0.613s] [ 50%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[4.719s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, float*, float*, float*, float*, float*, float*)[m[K’:
+[4.719s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:156:65:[m[K [01;31m[Kerror: [m[K‘[01m[KPTP_C[m[K’ is not a member of ‘[01m[Ktm_msgs::srv::SetPositions::Request[m[K’ {aka ‘[01m[Ktm_msgs::srv::SetPositions_Request_<std::allocator<void> >[m[K’}
+[4.719s]   156 |     request->motion_type = tm_msgs::srv::SetPositions::Request::[01;31m[KPTP_C[m[K;
+[4.719s]       |                                                                 [01;31m[K^~~~~[m[K
+[4.974s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[4.974s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:423:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kflag[m[K’ was not declared in this scope
+[4.974s]   423 |     auto tool_pose_callback = [&[01;31m[Kflag[m[K](const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+[4.974s]       |                                 [01;31m[K^~~~[m[K
+[4.979s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[4.979s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:426:9:[m[K [01;31m[Kerror: [m[K‘[01m[KxAxis[m[K’ is not captured
+[4.979s]   426 |         [01;31m[KxAxis[m[K = msg->pose.position.x;
+[4.979s]       |         [01;31m[K^~~~~[m[K
+[4.979s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:423:37:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[4.979s]   423 |     auto tool_pose_callback = [&flag[01;36m[K][m[K(const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+[4.979s]       |                                     [01;36m[K^[m[K
+[4.979s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:363:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat xAxis[m[K’ declared here
+[4.979s]   363 |     float [01;36m[KxAxis[m[K = 0.0;
+[4.979s]       |           [01;36m[K^~~~~[m[K
+[4.980s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:427:9:[m[K [01;31m[Kerror: [m[K‘[01m[KyAxis[m[K’ is not captured
+[4.980s]   427 |         [01;31m[KyAxis[m[K = msg->pose.position.y;
+[4.980s]       |         [01;31m[K^~~~~[m[K
+[4.980s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:423:37:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[4.980s]   423 |     auto tool_pose_callback = [&flag[01;36m[K][m[K(const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+[4.980s]       |                                     [01;36m[K^[m[K
+[4.980s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:364:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat yAxis[m[K’ declared here
+[4.980s]   364 |     float [01;36m[KyAxis[m[K = 0.0;
+[4.980s]       |           [01;36m[K^~~~~[m[K
+[4.980s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:428:9:[m[K [01;31m[Kerror: [m[K‘[01m[KzAxis[m[K’ is not captured
+[4.980s]   428 |         [01;31m[KzAxis[m[K = msg->pose.position.z;
+[4.980s]       |         [01;31m[K^~~~~[m[K
+[4.980s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:423:37:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[4.980s]   423 |     auto tool_pose_callback = [&flag[01;36m[K][m[K(const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+[4.980s]       |                                     [01;36m[K^[m[K
+[4.981s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:365:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat zAxis[m[K’ declared here
+[4.981s]   365 |     float [01;36m[KzAxis[m[K = 0.0;
+[4.981s]       |           [01;36m[K^~~~~[m[K
+[4.981s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:429:9:[m[K [01;31m[Kerror: [m[K‘[01m[KrxAxis[m[K’ is not captured
+[4.981s]   429 |         [01;31m[KrxAxis[m[K = msg->pose.orientation.x;
+[4.981s]       |         [01;31m[K^~~~~~[m[K
+[4.981s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:423:37:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[4.981s]   423 |     auto tool_pose_callback = [&flag[01;36m[K][m[K(const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+[4.981s]       |                                     [01;36m[K^[m[K
+[4.981s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:366:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat rxAxis[m[K’ declared here
+[4.981s]   366 |     float [01;36m[KrxAxis[m[K = 0.0;
+[4.981s]       |           [01;36m[K^~~~~~[m[K
+[4.981s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:430:9:[m[K [01;31m[Kerror: [m[K‘[01m[KryAxis[m[K’ is not captured
+[4.981s]   430 |         [01;31m[KryAxis[m[K = msg->pose.orientation.y;
+[4.982s]       |         [01;31m[K^~~~~~[m[K
+[4.982s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:423:37:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[4.982s]   423 |     auto tool_pose_callback = [&flag[01;36m[K][m[K(const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+[4.982s]       |                                     [01;36m[K^[m[K
+[4.982s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:367:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat ryAxis[m[K’ declared here
+[4.982s]   367 |     float [01;36m[KryAxis[m[K = 0.0;
+[4.982s]       |           [01;36m[K^~~~~~[m[K
+[4.982s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:431:9:[m[K [01;31m[Kerror: [m[K‘[01m[KrzAxis[m[K’ is not captured
+[4.982s]   431 |         [01;31m[KrzAxis[m[K = msg->pose.orientation.z;
+[4.982s]       |         [01;31m[K^~~~~~[m[K
+[4.982s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:423:37:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[4.982s]   423 |     auto tool_pose_callback = [&flag[01;36m[K][m[K(const geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+[4.982s]       |                                     [01;36m[K^[m[K
+[4.983s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:368:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat rzAxis[m[K’ declared here
+[4.983s]   368 |     float [01;36m[KrzAxis[m[K = 0.0;
+[4.983s]       |           [01;36m[K^~~~~~[m[K
+[10.589s] gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+[10.589s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+[10.589s] gmake[1]: *** Waiting for unfinished jobs....
+[21.740s] [ 75%] [32m[1mLinking CXX executable server[0m
+[22.810s] [ 75%] Built target server
+[22.812s] gmake: *** [Makefile:146: all] Error 2
+[22.814s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

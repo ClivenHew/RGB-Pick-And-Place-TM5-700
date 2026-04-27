@@ -1,0 +1,148 @@
+[0.825s] Invoking command in '/home/lwenye/tmws/build/techman_robot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/techman_robot_msgs -- -j8 -l8
+[3.259s] [  9%] Built target techman_robot_msgs__rosidl_generator_c
+[3.259s] [ 12%] Built target techman_robot_msgs__cpp
+[3.259s] [ 22%] Built target techman_robot_msgs__rosidl_typesupport_fastrtps_c
+[3.259s] [ 22%] Built target ament_cmake_python_copy_techman_robot_msgs
+[3.260s] [ 32%] Built target techman_robot_msgs__rosidl_typesupport_c
+[3.260s] [ 41%] Built target techman_robot_msgs__rosidl_typesupport_fastrtps_cpp
+[3.260s] [ 51%] Built target techman_robot_msgs__rosidl_typesupport_introspection_c
+[3.260s] [ 61%] Built target techman_robot_msgs__rosidl_typesupport_introspection_cpp
+[3.260s] [ 70%] Built target techman_robot_msgs__rosidl_typesupport_cpp
+[3.260s] [ 70%] Built target techman_robot_msgs
+[3.261s] [ 74%] Built target techman_robot_msgs__py
+[3.261s] [ 80%] Built target techman_robot_msgs__rosidl_generator_py
+[3.261s] [ 87%] Built target techman_robot_msgs__rosidl_typesupport_introspection_c__pyext
+[3.261s] [ 93%] Built target techman_robot_msgs__rosidl_typesupport_c__pyext
+[3.261s] [100%] Built target techman_robot_msgs__rosidl_typesupport_fastrtps_c__pyext
+[3.262s] running egg_info
+[3.262s] writing techman_robot_msgs.egg-info/PKG-INFO
+[3.262s] writing dependency_links to techman_robot_msgs.egg-info/dependency_links.txt
+[3.262s] writing top-level names to techman_robot_msgs.egg-info/top_level.txt
+[3.263s] reading manifest file 'techman_robot_msgs.egg-info/SOURCES.txt'
+[3.263s] writing manifest file 'techman_robot_msgs.egg-info/SOURCES.txt'
+[3.263s] [100%] Built target ament_cmake_python_build_techman_robot_msgs_egg
+[3.264s] Invoked command in '/home/lwenye/tmws/build/techman_robot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/techman_robot_msgs -- -j8 -l8
+[4.096s] Invoking command in '/home/lwenye/tmws/build/techman_robot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/techman_robot_msgs
+[4.129s] -- Install configuration: ""
+[4.130s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/ament_index/resource_index/rosidl_interfaces/techman_robot_msgs
+[4.130s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs
+[4.132s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv
+[4.132s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/techman_robot_command.h
+[4.132s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail
+[4.133s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__functions.c
+[4.133s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__type_support.h
+[4.133s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__struct.h
+[4.135s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__functions.h
+[4.141s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg
+[4.141s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg/rosidl_generator_c__visibility_control.h
+[4.142s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/environment/library_path.sh
+[4.144s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/environment/library_path.dsv
+[4.158s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_generator_c.so
+[4.190s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs
+[4.190s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv
+[4.191s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail
+[4.191s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__rosidl_typesupport_fastrtps_c.h
+[4.191s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg
+[4.193s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[4.193s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_fastrtps_c.so
+[4.294s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs
+[4.294s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv
+[4.294s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail
+[4.295s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__type_support.c
+[4.306s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__rosidl_typesupport_introspection_c.h
+[4.306s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg
+[4.306s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.311s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_introspection_c.so
+[4.321s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_c.so
+[4.323s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs
+[4.330s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv
+[4.331s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/techman_robot_command.hpp
+[4.338s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail
+[4.368s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__struct.hpp
+[4.369s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__builder.hpp
+[4.369s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__traits.hpp
+[4.369s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs
+[4.369s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv
+[4.369s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail
+[4.370s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__rosidl_typesupport_fastrtps_cpp.hpp
+[4.370s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/dds_fastrtps
+[4.370s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg
+[4.370s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.370s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_fastrtps_cpp.so
+[4.371s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs
+[4.371s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv
+[4.371s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail
+[4.371s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__type_support.cpp
+[4.371s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/include/techman_robot_msgs/techman_robot_msgs/srv/detail/techman_robot_command__rosidl_typesupport_introspection_cpp.hpp
+[4.372s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_introspection_cpp.so
+[4.372s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_typesupport_cpp.so
+[4.372s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/environment/pythonpath.sh
+[4.372s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/environment/pythonpath.dsv
+[4.373s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs-1.0.0-py3.10.egg-info
+[4.373s] -- Installing: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs-1.0.0-py3.10.egg-info/PKG-INFO
+[4.373s] -- Installing: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs-1.0.0-py3.10.egg-info/SOURCES.txt
+[4.373s] -- Installing: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs-1.0.0-py3.10.egg-info/top_level.txt
+[4.374s] -- Installing: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs-1.0.0-py3.10.egg-info/dependency_links.txt
+[4.374s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs
+[4.374s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/_techman_robot_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.374s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/__init__.py
+[4.375s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.375s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/_techman_robot_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[4.375s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/libtechman_robot_msgs__rosidl_generator_py.so
+[4.375s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/_techman_robot_msgs_s.ep.rosidl_typesupport_c.c
+[4.376s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/srv
+[4.376s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/srv/__init__.py
+[4.376s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/srv/_techman_robot_command_s.c
+[4.376s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/srv/_techman_robot_command.py
+[4.376s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.377s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.378s] Listing '/home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs'...
+[4.378s] Listing '/home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/srv'...
+[4.378s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.393s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.393s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/local/lib/python3.10/dist-packages/techman_robot_msgs/techman_robot_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[4.393s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/lib/libtechman_robot_msgs__rosidl_generator_py.so
+[4.393s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/srv/TechmanRobotCommand.idl
+[4.394s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/srv/TechmanRobotCommand.srv
+[4.394s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/srv/TechmanRobotCommand_Request.msg
+[4.394s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/srv/TechmanRobotCommand_Response.msg
+[4.394s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/ament_index/resource_index/package_run_dependencies/techman_robot_msgs
+[4.394s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/ament_index/resource_index/parent_prefix_path/techman_robot_msgs
+[4.395s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/environment/ament_prefix_path.sh
+[4.395s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/environment/ament_prefix_path.dsv
+[4.395s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/environment/path.sh
+[4.395s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/environment/path.dsv
+[4.395s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/local_setup.bash
+[4.396s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/local_setup.sh
+[4.396s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/local_setup.zsh
+[4.396s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/local_setup.dsv
+[4.396s] -- Installing: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/package.dsv
+[4.396s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/ament_index/resource_index/packages/techman_robot_msgs
+[4.397s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_generator_cExport.cmake
+[4.397s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_generator_cExport-noconfig.cmake
+[4.397s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[4.397s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.397s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_introspection_cExport.cmake
+[4.398s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.398s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_cExport.cmake
+[4.398s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[4.398s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_generator_cppExport.cmake
+[4.398s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.399s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.399s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[4.399s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.399s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_cppExport.cmake
+[4.399s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[4.400s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_generator_pyExport.cmake
+[4.400s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/export_techman_robot_msgs__rosidl_generator_pyExport-noconfig.cmake
+[4.400s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/rosidl_cmake-extras.cmake
+[4.400s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.400s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[4.401s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[4.401s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.401s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.401s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.401s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgsConfig.cmake
+[4.402s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/cmake/techman_robot_msgsConfig-version.cmake
+[4.402s] -- Up-to-date: /home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/package.xml
+[4.541s] Invoked command in '/home/lwenye/tmws/build/techman_robot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/techman_robot_msgs

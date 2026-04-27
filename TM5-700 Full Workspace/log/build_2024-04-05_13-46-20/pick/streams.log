@@ -1,0 +1,369 @@
+[0.463s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.710s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.728s] [ 50%] Built target server
+[0.767s] [ 75%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[6.221s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[6.221s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:292:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.221s]   292 |                     [01;31m[Kfeedback_publisher[m[K->publish(*wait_message);
+[6.221s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.222s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.222s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.222s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.223s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.223s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.223s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.223s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:292:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kwait_message[m[K’ is not captured
+[6.223s]   292 |                     feedback_publisher->publish(*[01;31m[Kwait_message[m[K);
+[6.224s]       |                                                  [01;31m[K^~~~~~~~~~~~[m[K
+[6.224s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.224s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.224s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.224s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:255:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > wait_message[m[K’ declared here
+[6.224s]   255 |     auto [01;36m[Kwait_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.225s]       |          [01;36m[K^~~~~~~~~~~~[m[K
+[6.225s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:295:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.225s]   295 |                     [01;31m[Kfeedback_publisher[m[K->publish(*ready_message);
+[6.225s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.226s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.226s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.226s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.226s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.227s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.227s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.227s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:295:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kready_message[m[K’ is not captured
+[6.227s]   295 |                     feedback_publisher->publish(*[01;31m[Kready_message[m[K);
+[6.228s]       |                                                  [01;31m[K^~~~~~~~~~~~~[m[K
+[6.237s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.238s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.238s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.238s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:254:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > ready_message[m[K’ declared here
+[6.238s]   254 |     auto [01;36m[Kready_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.238s]       |          [01;36m[K^~~~~~~~~~~~~[m[K
+[6.238s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:298:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.238s]   298 |                     [01;31m[Kfeedback_publisher[m[K->publish(*wait_message);
+[6.239s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.239s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.239s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.239s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.239s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.239s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.239s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.239s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:298:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kwait_message[m[K’ is not captured
+[6.240s]   298 |                     feedback_publisher->publish(*[01;31m[Kwait_message[m[K);
+[6.240s]       |                                                  [01;31m[K^~~~~~~~~~~~[m[K
+[6.240s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.240s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.240s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.241s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:255:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > wait_message[m[K’ declared here
+[6.241s]   255 |     auto [01;36m[Kwait_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.241s]       |          [01;36m[K^~~~~~~~~~~~[m[K
+[6.241s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:319:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.242s]   319 |                     [01;31m[Kfeedback_publisher[m[K->publish(*ready_message);
+[6.242s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.242s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.242s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.243s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.243s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.243s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.243s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.243s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:319:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kready_message[m[K’ is not captured
+[6.244s]   319 |                     feedback_publisher->publish(*[01;31m[Kready_message[m[K);
+[6.244s]       |                                                  [01;31m[K^~~~~~~~~~~~~[m[K
+[6.245s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.245s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.245s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.246s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:254:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > ready_message[m[K’ declared here
+[6.246s]   254 |     auto [01;36m[Kready_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.247s]       |          [01;36m[K^~~~~~~~~~~~~[m[K
+[6.247s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:322:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.247s]   322 |                     [01;31m[Kfeedback_publisher[m[K->publish(*wait_message);
+[6.247s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.247s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.247s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.247s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.248s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.250s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.250s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.250s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:322:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kwait_message[m[K’ is not captured
+[6.250s]   322 |                     feedback_publisher->publish(*[01;31m[Kwait_message[m[K);
+[6.250s]       |                                                  [01;31m[K^~~~~~~~~~~~[m[K
+[6.251s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.251s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.251s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.251s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:255:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > wait_message[m[K’ declared here
+[6.251s]   255 |     auto [01;36m[Kwait_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.251s]       |          [01;36m[K^~~~~~~~~~~~[m[K
+[6.251s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:331:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.252s]   331 |                     [01;31m[Kfeedback_publisher[m[K->publish(*ready_message);
+[6.252s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.252s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.252s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.252s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.252s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.252s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.253s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.253s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:331:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kready_message[m[K’ is not captured
+[6.253s]   331 |                     feedback_publisher->publish(*[01;31m[Kready_message[m[K);
+[6.253s]       |                                                  [01;31m[K^~~~~~~~~~~~~[m[K
+[6.253s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.253s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.254s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.254s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:254:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > ready_message[m[K’ declared here
+[6.254s]   254 |     auto [01;36m[Kready_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.254s]       |          [01;36m[K^~~~~~~~~~~~~[m[K
+[6.254s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:334:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.254s]   334 |                     [01;31m[Kfeedback_publisher[m[K->publish(*wait_message);
+[6.254s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.255s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.255s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.255s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.255s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.255s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.255s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.255s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:334:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kwait_message[m[K’ is not captured
+[6.255s]   334 |                     feedback_publisher->publish(*[01;31m[Kwait_message[m[K);
+[6.257s]       |                                                  [01;31m[K^~~~~~~~~~~~[m[K
+[6.257s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.257s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.258s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.258s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:255:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > wait_message[m[K’ declared here
+[6.258s]   255 |     auto [01;36m[Kwait_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.259s]       |          [01;36m[K^~~~~~~~~~~~[m[K
+[6.259s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:339:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.259s]   339 |                     [01;31m[Kfeedback_publisher[m[K->publish(*ready_message);
+[6.260s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.260s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.264s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.265s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.265s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.265s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.265s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.265s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:339:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kready_message[m[K’ is not captured
+[6.265s]   339 |                     feedback_publisher->publish(*[01;31m[Kready_message[m[K);
+[6.265s]       |                                                  [01;31m[K^~~~~~~~~~~~~[m[K
+[6.266s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.266s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.266s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.266s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:254:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > ready_message[m[K’ declared here
+[6.266s]   254 |     auto [01;36m[Kready_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.266s]       |          [01;36m[K^~~~~~~~~~~~~[m[K
+[6.267s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:342:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.267s]   342 |                     [01;31m[Kfeedback_publisher[m[K->publish(*wait_message);
+[6.267s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.267s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.267s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.267s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.267s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.268s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.268s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.268s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:342:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kwait_message[m[K’ is not captured
+[6.268s]   342 |                     feedback_publisher->publish(*[01;31m[Kwait_message[m[K);
+[6.268s]       |                                                  [01;31m[K^~~~~~~~~~~~[m[K
+[6.268s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.268s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.269s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.269s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:255:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > wait_message[m[K’ declared here
+[6.269s]   255 |     auto [01;36m[Kwait_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.269s]       |          [01;36m[K^~~~~~~~~~~~[m[K
+[6.269s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:347:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.269s]   347 |                     [01;31m[Kfeedback_publisher[m[K->publish(*ready_message);
+[6.269s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.270s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.270s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.270s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.270s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.270s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.270s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.270s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:347:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kready_message[m[K’ is not captured
+[6.271s]   347 |                     feedback_publisher->publish(*[01;31m[Kready_message[m[K);
+[6.271s]       |                                                  [01;31m[K^~~~~~~~~~~~~[m[K
+[6.271s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.271s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.271s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.271s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:254:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > ready_message[m[K’ declared here
+[6.272s]   254 |     auto [01;36m[Kready_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.272s]       |          [01;36m[K^~~~~~~~~~~~~[m[K
+[6.272s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:350:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.272s]   350 |                     [01;31m[Kfeedback_publisher[m[K->publish(*wait_message);
+[6.272s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.272s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.272s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.273s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.273s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.273s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.273s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.273s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:350:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kwait_message[m[K’ is not captured
+[6.273s]   350 |                     feedback_publisher->publish(*[01;31m[Kwait_message[m[K);
+[6.273s]       |                                                  [01;31m[K^~~~~~~~~~~~[m[K
+[6.274s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.274s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.274s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.274s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:255:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > wait_message[m[K’ declared here
+[6.274s]   255 |     auto [01;36m[Kwait_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.274s]       |          [01;36m[K^~~~~~~~~~~~[m[K
+[6.274s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:371:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.275s]   371 |                     [01;31m[Kfeedback_publisher[m[K->publish(*ready_message);
+[6.275s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.275s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.275s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.275s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.275s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.275s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.276s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.276s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:371:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kready_message[m[K’ is not captured
+[6.276s]   371 |                     feedback_publisher->publish(*[01;31m[Kready_message[m[K);
+[6.276s]       |                                                  [01;31m[K^~~~~~~~~~~~~[m[K
+[6.276s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.276s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.276s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.277s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:254:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > ready_message[m[K’ declared here
+[6.277s]   254 |     auto [01;36m[Kready_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.277s]       |          [01;36m[K^~~~~~~~~~~~~[m[K
+[6.277s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:374:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.277s]   374 |                     [01;31m[Kfeedback_publisher[m[K->publish(*wait_message);
+[6.277s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.277s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.278s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.278s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.278s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.278s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.278s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.278s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:374:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kwait_message[m[K’ is not captured
+[6.278s]   374 |                     feedback_publisher->publish(*[01;31m[Kwait_message[m[K);
+[6.278s]       |                                                  [01;31m[K^~~~~~~~~~~~[m[K
+[6.279s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.279s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.279s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.279s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:255:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > wait_message[m[K’ declared here
+[6.279s]   255 |     auto [01;36m[Kwait_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.279s]       |          [01;36m[K^~~~~~~~~~~~[m[K
+[6.279s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:379:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.280s]   379 |                     [01;31m[Kfeedback_publisher[m[K->publish(*ready_message);
+[6.280s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.280s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.280s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.280s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.280s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.280s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.281s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.281s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:379:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kready_message[m[K’ is not captured
+[6.281s]   379 |                     feedback_publisher->publish(*[01;31m[Kready_message[m[K);
+[6.281s]       |                                                  [01;31m[K^~~~~~~~~~~~~[m[K
+[6.281s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.281s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.281s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.282s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:254:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > ready_message[m[K’ declared here
+[6.282s]   254 |     auto [01;36m[Kready_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.282s]       |          [01;36m[K^~~~~~~~~~~~~[m[K
+[6.282s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:382:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.282s]   382 |                     [01;31m[Kfeedback_publisher[m[K->publish(*wait_message);
+[6.282s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.283s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.283s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.283s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.283s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.283s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.283s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.283s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:382:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kwait_message[m[K’ is not captured
+[6.283s]   382 |                     feedback_publisher->publish(*[01;31m[Kwait_message[m[K);
+[6.284s]       |                                                  [01;31m[K^~~~~~~~~~~~[m[K
+[6.284s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.284s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.284s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.284s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:255:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > wait_message[m[K’ declared here
+[6.285s]   255 |     auto [01;36m[Kwait_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.285s]       |          [01;36m[K^~~~~~~~~~~~[m[K
+[6.285s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:384:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.285s]   384 |                     [01;31m[Kfeedback_publisher[m[K->publish(*ready_message);
+[6.285s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.285s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.286s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.286s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.286s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.286s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.286s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.287s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:384:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kready_message[m[K’ is not captured
+[6.287s]   384 |                     feedback_publisher->publish(*[01;31m[Kready_message[m[K);
+[6.287s]       |                                                  [01;31m[K^~~~~~~~~~~~~[m[K
+[6.287s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.288s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.288s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.288s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:254:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > ready_message[m[K’ declared here
+[6.288s]   254 |     auto [01;36m[Kready_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.288s]       |          [01;36m[K^~~~~~~~~~~~~[m[K
+[6.289s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:387:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.289s]   387 |                     [01;31m[Kfeedback_publisher[m[K->publish(*wait_message);
+[6.289s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.289s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.289s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.289s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.290s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.290s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.290s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.290s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:387:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kwait_message[m[K’ is not captured
+[6.290s]   387 |                     feedback_publisher->publish(*[01;31m[Kwait_message[m[K);
+[6.291s]       |                                                  [01;31m[K^~~~~~~~~~~~[m[K
+[6.291s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.291s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.291s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.291s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:255:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > wait_message[m[K’ declared here
+[6.291s]   255 |     auto [01;36m[Kwait_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.292s]       |          [01;36m[K^~~~~~~~~~~~[m[K
+[6.292s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:389:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.292s]   389 |                     [01;31m[Kfeedback_publisher[m[K->publish(*ready_message);
+[6.292s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.292s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.292s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.293s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.293s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.293s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.293s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.293s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:389:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kready_message[m[K’ is not captured
+[6.293s]   389 |                     feedback_publisher->publish(*[01;31m[Kready_message[m[K);
+[6.294s]       |                                                  [01;31m[K^~~~~~~~~~~~~[m[K
+[6.294s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.294s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.294s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.294s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:254:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > ready_message[m[K’ declared here
+[6.294s]   254 |     auto [01;36m[Kready_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.294s]       |          [01;36m[K^~~~~~~~~~~~~[m[K
+[6.295s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:392:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.295s]   392 |                     [01;31m[Kfeedback_publisher[m[K->publish(*wait_message);
+[6.295s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.295s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.295s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.295s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.296s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.296s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.296s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.296s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:392:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kwait_message[m[K’ is not captured
+[6.296s]   392 |                     feedback_publisher->publish(*[01;31m[Kwait_message[m[K);
+[6.296s]       |                                                  [01;31m[K^~~~~~~~~~~~[m[K
+[6.296s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.297s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.297s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.297s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:255:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > wait_message[m[K’ declared here
+[6.297s]   255 |     auto [01;36m[Kwait_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.297s]       |          [01;36m[K^~~~~~~~~~~~[m[K
+[6.297s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:394:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kfeedback_publisher[m[K’ is not captured
+[6.298s]   394 |                     [01;31m[Kfeedback_publisher[m[K->publish(*ready_message);
+[6.298s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.298s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.298s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.298s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.298s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:253:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<rclcpp::Publisher<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > > feedback_publisher[m[K’ declared here
+[6.299s]   253 |     auto [01;36m[Kfeedback_publisher[m[K = node->create_publisher<std_msgs::msg::String>("feedback", 10);
+[6.299s]       |          [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.299s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:394:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kready_message[m[K’ is not captured
+[6.299s]   394 |                     feedback_publisher->publish(*[01;31m[Kready_message[m[K);
+[6.299s]       |                                                  [01;31m[K^~~~~~~~~~~~~[m[K
+[6.299s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:290:156:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.300s]   290 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth, multiplier, &distance_to_ground, &reverse_movement[01;36m[K][m[K {
+[6.300s]       |                                                                                                                                                            [01;36m[K^[m[K
+[6.300s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:254:10:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::shared_ptr<std_msgs::msg::String_<std::allocator<void> > > ready_message[m[K’ declared here
+[6.300s]   254 |     auto [01;36m[Kready_message[m[K = std::make_shared<std_msgs::msg::String>();
+[6.300s]       |          [01;36m[K^~~~~~~~~~~~~[m[K
+[15.860s] gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+[15.860s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+[15.860s] gmake: *** [Makefile:146: all] Error 2
+[15.864s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

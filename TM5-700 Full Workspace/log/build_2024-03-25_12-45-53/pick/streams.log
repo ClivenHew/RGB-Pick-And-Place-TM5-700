@@ -1,0 +1,29 @@
+[0.264s] Invoking command in '/home/lwenye/tmws/build/pick': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.402s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.421s] [ 50%] Built target server
+[0.485s] [ 75%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[18.397s] [100%] [32m[1mLinking CXX executable pick_place[0m
+[19.336s] [100%] Built target pick_place
+[19.349s] Invoked command in '/home/lwenye/tmws/build/pick' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[19.383s] Invoking command in '/home/lwenye/tmws/build/pick': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/pick
+[19.394s] -- Install configuration: ""
+[19.395s] -- Installing: /home/lwenye/tmws/install/pick/lib/pick/server
+[19.404s] -- Set runtime path of "/home/lwenye/tmws/install/pick/lib/pick/server" to ""
+[19.404s] -- Installing: /home/lwenye/tmws/install/pick/lib/pick/pick_place
+[19.412s] -- Set runtime path of "/home/lwenye/tmws/install/pick/lib/pick/pick_place" to ""
+[19.412s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/package_run_dependencies/pick
+[19.412s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/parent_prefix_path/pick
+[19.413s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.sh
+[19.413s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/ament_prefix_path.dsv
+[19.413s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/path.sh
+[19.413s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/environment/path.dsv
+[19.413s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.bash
+[19.413s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.sh
+[19.414s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.zsh
+[19.414s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/local_setup.dsv
+[19.414s] -- Installing: /home/lwenye/tmws/install/pick/share/pick/package.dsv
+[19.414s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/ament_index/resource_index/packages/pick
+[19.414s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig.cmake
+[19.414s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/cmake/pickConfig-version.cmake
+[19.415s] -- Up-to-date: /home/lwenye/tmws/install/pick/share/pick/package.xml
+[19.416s] Invoked command in '/home/lwenye/tmws/build/pick' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/pick

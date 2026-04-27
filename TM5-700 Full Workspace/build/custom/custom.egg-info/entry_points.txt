@@ -1,0 +1,4 @@
+[console_scripts]
+depth = custom.depth:main
+rgb = custom.rgb:main
+

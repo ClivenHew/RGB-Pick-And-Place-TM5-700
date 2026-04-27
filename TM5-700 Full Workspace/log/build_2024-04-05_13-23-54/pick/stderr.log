@@ -1,0 +1,54 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool StartPoint(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:51:31:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope
+   51 |     auto feedback_publisher = [01;31m[Knode[m[K->create_publisher<std_msgs::msg::Float32>("feedback", 10);
+      |                               [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:51:76:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+   51 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32[01;31m[K>[m[K("feedback", 10);
+      |                                                                            [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:51:78:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   51 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32>([01;35m[K"feedback"[m[K, 10);
+      |                                                                              [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool setPoint(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, float*, float*, float*, double*, double*, double*)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:116:31:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope
+  116 |     auto feedback_publisher = [01;31m[Knode[m[K->create_publisher<std_msgs::msg::Float32>("feedback", 10);
+      |                               [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:116:76:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+  116 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32[01;31m[K>[m[K("feedback", 10);
+      |                                                                            [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:116:78:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+  116 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32>([01;35m[K"feedback"[m[K, 10);
+      |                                                                              [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool highSuction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:171:31:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope
+  171 |     auto feedback_publisher = [01;31m[Knode[m[K->create_publisher<std_msgs::msg::Float32>("feedback", 10);
+      |                               [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:171:76:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+  171 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32[01;31m[K>[m[K("feedback", 10);
+      |                                                                            [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:171:78:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+  171 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32>([01;35m[K"feedback"[m[K, 10);
+      |                                                                              [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool lowSuction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:214:31:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope
+  214 |     auto feedback_publisher = [01;31m[Knode[m[K->create_publisher<std_msgs::msg::Float32>("feedback", 10);
+      |                               [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:214:76:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+  214 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32[01;31m[K>[m[K("feedback", 10);
+      |                                                                            [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:214:78:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+  214 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32>([01;35m[K"feedback"[m[K, 10);
+      |                                                                              [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In function ‘[01m[Kbool send_cmd(rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:257:31:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope
+  257 |     auto feedback_publisher = [01;31m[Knode[m[K->create_publisher<std_msgs::msg::Float32>("feedback", 10);
+      |                               [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:257:76:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+  257 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32[01;31m[K>[m[K("feedback", 10);
+      |                                                                            [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:257:78:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+  257 |     auto feedback_publisher = node->create_publisher<std_msgs::msg::Float32>([01;35m[K"feedback"[m[K, 10);
+      |                                                                              [01;35m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

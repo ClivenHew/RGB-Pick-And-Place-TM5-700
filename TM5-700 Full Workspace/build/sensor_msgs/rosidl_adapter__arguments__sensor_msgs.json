@@ -1,0 +1,33 @@
+{
+  "package_name": "sensor_msgs",
+  "non_idl_tuples": [
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/BatteryState.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/CameraInfo.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/ChannelFloat32.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/CompressedImage.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/FluidPressure.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/Illuminance.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/Image.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/Imu.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/JointState.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/Joy.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/JoyFeedback.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/JoyFeedbackArray.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/LaserEcho.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/LaserScan.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/MagneticField.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/MultiDOFJointState.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/MultiEchoLaserScan.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/NavSatFix.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/NavSatStatus.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/PointCloud.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/PointCloud2.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/PointField.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/Range.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/RegionOfInterest.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/RelativeHumidity.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/Temperature.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:msg/TimeReference.msg",
+    "/home/lwenye/tmws/src/common_interfaces/sensor_msgs:srv/SetCameraInfo.srv"
+  ]
+}

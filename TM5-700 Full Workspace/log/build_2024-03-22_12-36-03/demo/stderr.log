@@ -1,0 +1,3 @@
+gmake[2]: *** [CMakeFiles/demo_get_sta_response.dir/build.make:76: CMakeFiles/demo_get_sta_response.dir/get_status_demo_src/demo_get_sta_response.cpp.o] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:449: CMakeFiles/demo_get_sta_response.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

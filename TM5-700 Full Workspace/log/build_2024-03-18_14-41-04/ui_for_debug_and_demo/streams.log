@@ -1,0 +1,26 @@
+[0.186s] Invoking command in '/home/lwenye/tmws/build/ui_for_debug_and_demo': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/ui_for_debug_and_demo -- -j8 -l8
+[0.458s] [ 14%] [34m[1mAutomatic MOC and UIC for target robot_ui[0m
+[0.566s] [ 14%] Built target robot_ui_autogen
+[0.680s] [100%] Built target robot_ui
+[0.982s] Invoked command in '/home/lwenye/tmws/build/ui_for_debug_and_demo' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/ui_for_debug_and_demo -- -j8 -l8
+[1.508s] Invoking command in '/home/lwenye/tmws/build/ui_for_debug_and_demo': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/ui_for_debug_and_demo
+[1.814s] -- Install configuration: ""
+[1.815s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/lib/ui_for_debug_and_demo/robot_ui
+[1.816s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/launch
+[1.816s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/launch/tm_gui.launch.py
+[1.817s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ament_index/resource_index/package_run_dependencies/ui_for_debug_and_demo
+[1.817s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ament_index/resource_index/parent_prefix_path/ui_for_debug_and_demo
+[1.818s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/environment/ament_prefix_path.sh
+[1.818s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/environment/ament_prefix_path.dsv
+[1.819s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/environment/path.sh
+[1.819s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/environment/path.dsv
+[1.820s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/local_setup.bash
+[1.820s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/local_setup.sh
+[1.820s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/local_setup.zsh
+[1.821s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/local_setup.dsv
+[1.821s] -- Installing: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/package.dsv
+[1.821s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ament_index/resource_index/packages/ui_for_debug_and_demo
+[1.822s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/cmake/ui_for_debug_and_demoConfig.cmake
+[1.822s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/cmake/ui_for_debug_and_demoConfig-version.cmake
+[1.823s] -- Up-to-date: /home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/package.xml
+[1.823s] Invoked command in '/home/lwenye/tmws/build/ui_for_debug_and_demo' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/ui_for_debug_and_demo

@@ -1,0 +1,57 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:9:1:[m[K [01;31m[Kerror: [m[K‘[01m[KStruct[m[K’ does not name a type; did you mean ‘[01m[Kstruct[m[K’?
+    9 | [01;31m[KStruct[m[K Flag {
+      | [01;31m[K^~~~~~[m[K
+      | [32m[Kstruct[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:24:5:[m[K [01;31m[Kerror: [m[K‘[01m[KFlag[m[K’ was not declared in this scope
+   24 |     [01;31m[KFlag[m[K flag;
+      |     [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:40:48:[m[K [01;31m[Kerror: [m[K‘[01m[Kflag[m[K’ was not declared in this scope
+   40 |     auto rgb_callback = [&red, &green, &blue, &[01;31m[Kflag[m[K](const std_msgs::msg::Float32MultiArray::SharedPtr msg) -> void {
+      |                                                [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:40:75:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32MultiArray[m[K’ in namespace ‘[01m[Kstd_msgs::msg[m[K’ does not name a type
+   40 | allback = [&red, &green, &blue, &flag](const std_msgs::msg::[01;31m[KFloat32MultiArray[m[K::SharedPtr msg) -> void {
+      |                                                             [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:53:6:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+   53 |     }[01;31m[K;[m[K
+      |      [01;31m[K^[m[K
+      |      [32m[K)[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:40:53:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   40 |     auto rgb_callback = [&red, &green, &blue, &flag][01;36m[K([m[Kconst std_msgs::msg::Float32MultiArray::SharedPtr msg) -> void {
+      |                                                     [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:53:6:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K;[m[K’ token
+   53 |     }[01;31m[K;[m[K
+      |      [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:56:10:[m[K [01;31m[Kerror: [m[Kconflicting declaration ‘[01m[Kauto depth_subscriber[m[K’
+   56 |     auto [01;31m[Kdepth_subscriber[m[K = node->create_subscription<std_msgs::msg::Float32MultiArray>("average_depth", 10, rgb_callback);
+      |          [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:37:10:[m[K [01;36m[Knote: [m[Kprevious declaration as ‘[01m[Kstd::shared_ptr<rclcpp::Subscription<std_msgs::msg::Float32_<std::allocator<void> >, std::allocator<void>, std_msgs::msg::Float32_<std::allocator<void> >, std_msgs::msg::Float32_<std::allocator<void> >, rclcpp::message_memory_strategy::MessageMemoryStrategy<std_msgs::msg::Float32_<std::allocator<void> >, std::allocator<void> > > > depth_subscriber[m[K’
+   37 |     auto [01;36m[Kdepth_subscriber[m[K = node->create_subscription<std_msgs::msg::Float32>("average_depth", 10, depth_callback);
+      |          [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:56:70:[m[K [01;31m[Kerror: [m[K‘[01m[KFloat32MultiArray[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   56 | depth_subscriber = node->create_subscription<std_msgs::msg::[01;31m[KFloat32MultiArray[m[K>("average_depth", 10, rgb_callback);
+      |                                                             [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:56:88:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::create_subscription<<expression error> >(const char [14], int, main(int, char**)::<lambda(int)>&)[m[K’
+   56 |  [01;31m[Knode->create_subscription<std_msgs::msg::Float32MultiArray>("average_depth", 10, rgb_callback)[m[K;
+      |  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1321[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:92:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+   92 | [01;36m[KNode[m[K::create_subscription(
+      | [01;36m[K^~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:92:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:56:88:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   56 |  [01;31m[Knode->create_subscription<std_msgs::msg::Float32MultiArray>("average_depth", 10, rgb_callback)[m[K;
+      |  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+gmake[2]: *** [CMakeFiles/server.dir/build.make:76: CMakeFiles/server.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/server.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

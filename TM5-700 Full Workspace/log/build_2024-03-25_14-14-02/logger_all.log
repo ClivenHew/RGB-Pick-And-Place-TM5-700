@@ -1,0 +1,1015 @@
+[2.091s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[2.091s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7cf45f0908e0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7cf45f093c70>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7cf45f093c70>>)
+[2.186s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[2.186s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[2.186s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[2.186s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[2.186s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[2.186s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[2.186s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/lwenye/tmws'
+[2.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[2.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[2.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[2.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[2.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[2.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[2.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[2.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[2.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[2.205s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[2.205s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[2.205s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[2.205s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[2.205s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[2.206s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[2.206s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[2.206s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[2.206s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[2.206s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[2.206s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[2.207s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[2.207s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[2.207s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[2.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[2.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[2.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[2.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[2.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[2.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[2.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[2.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[2.208s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom) by extensions ['ignore', 'ignore_ament_install']
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom) by extension 'ignore'
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom) by extension 'ignore_ament_install'
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom) by extensions ['colcon_pkg']
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom) by extension 'colcon_pkg'
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom) by extensions ['colcon_meta']
+[2.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom) by extension 'colcon_meta'
+[2.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom) by extensions ['ros']
+[2.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/custom) by extension 'ros'
+[2.214s] DEBUG:colcon.colcon_core.package_identification:Package 'src/custom' with type 'ros.ament_python' and name 'custom'
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['ignore', 'ignore_ament_install']
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'ignore'
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'ignore_ament_install'
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['colcon_pkg']
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'colcon_pkg'
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['colcon_meta']
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'colcon_meta'
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['ros']
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'ros'
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['cmake', 'python']
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'cmake'
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'python'
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['python_setup_py']
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'python_setup_py'
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extensions ['ignore', 'ignore_ament_install']
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extension 'ignore'
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extension 'ignore_ament_install'
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extensions ['colcon_pkg']
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extension 'colcon_pkg'
+[2.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extensions ['colcon_meta']
+[2.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extension 'colcon_meta'
+[2.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extensions ['ros']
+[2.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extension 'ros'
+[2.219s] DEBUG:colcon.colcon_core.package_identification:Package 'src/realsense-ros/realsense2_camera' with type 'ros.ament_cmake' and name 'realsense2_camera'
+[2.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extensions ['ignore', 'ignore_ament_install']
+[2.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extension 'ignore'
+[2.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extension 'ignore_ament_install'
+[2.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extensions ['colcon_pkg']
+[2.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extension 'colcon_pkg'
+[2.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extensions ['colcon_meta']
+[2.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extension 'colcon_meta'
+[2.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extensions ['ros']
+[2.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extension 'ros'
+[2.221s] DEBUG:colcon.colcon_core.package_identification:Package 'src/realsense-ros/realsense2_camera_msgs' with type 'ros.ament_cmake' and name 'realsense2_camera_msgs'
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extensions ['ignore', 'ignore_ament_install']
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extension 'ignore'
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extension 'ignore_ament_install'
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extensions ['colcon_pkg']
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extension 'colcon_pkg'
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extensions ['colcon_meta']
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extension 'colcon_meta'
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extensions ['ros']
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extension 'ros'
+[2.223s] DEBUG:colcon.colcon_core.package_identification:Package 'src/realsense-ros/realsense2_description' with type 'ros.ament_cmake' and name 'realsense2_description'
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['ignore', 'ignore_ament_install']
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'ignore'
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'ignore_ament_install'
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['colcon_pkg']
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'colcon_pkg'
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['colcon_meta']
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'colcon_meta'
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['ros']
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'ros'
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['cmake', 'python']
+[2.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'cmake'
+[2.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'python'
+[2.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['python_setup_py']
+[2.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'python_setup_py'
+[2.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble) by extensions ['ignore', 'ignore_ament_install']
+[2.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble) by extension 'ignore'
+[2.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble) by extension 'ignore_ament_install'
+[2.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble) by extensions ['colcon_pkg']
+[2.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble) by extension 'colcon_pkg'
+[2.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble) by extensions ['colcon_meta']
+[2.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble) by extension 'colcon_meta'
+[2.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble) by extensions ['ros']
+[2.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble) by extension 'ros'
+[2.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble) by extensions ['cmake', 'python']
+[2.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble) by extension 'cmake'
+[2.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble) by extension 'python'
+[2.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble) by extensions ['python_setup_py']
+[2.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble) by extension 'python_setup_py'
+[2.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/custom_package) by extensions ['ignore', 'ignore_ament_install']
+[2.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/custom_package) by extension 'ignore'
+[2.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/custom_package) by extension 'ignore_ament_install'
+[2.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/custom_package) by extensions ['colcon_pkg']
+[2.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/custom_package) by extension 'colcon_pkg'
+[2.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/custom_package) by extensions ['colcon_meta']
+[2.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/custom_package) by extension 'colcon_meta'
+[2.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/custom_package) by extensions ['ros']
+[2.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/custom_package) by extension 'ros'
+[2.227s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tmr_ros2-humble/custom_package' with type 'ros.ament_cmake' and name 'custom_package'
+[2.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/demo) by extensions ['ignore', 'ignore_ament_install']
+[2.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/demo) by extension 'ignore'
+[2.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/demo) by extension 'ignore_ament_install'
+[2.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/demo) by extensions ['colcon_pkg']
+[2.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/demo) by extension 'colcon_pkg'
+[2.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/demo) by extensions ['colcon_meta']
+[2.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/demo) by extension 'colcon_meta'
+[2.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/demo) by extensions ['ros']
+[2.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/demo) by extension 'ros'
+[2.229s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tmr_ros2-humble/demo' with type 'ros.ament_cmake' and name 'demo'
+[2.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/figures) by extensions ['ignore', 'ignore_ament_install']
+[2.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/figures) by extension 'ignore'
+[2.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/figures) by extension 'ignore_ament_install'
+[2.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/figures) by extensions ['colcon_pkg']
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/figures) by extension 'colcon_pkg'
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/figures) by extensions ['colcon_meta']
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/figures) by extension 'colcon_meta'
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/figures) by extensions ['ros']
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/figures) by extension 'ros'
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/figures) by extensions ['cmake', 'python']
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/figures) by extension 'cmake'
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/figures) by extension 'python'
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/figures) by extensions ['python_setup_py']
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/figures) by extension 'python_setup_py'
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/pick) by extensions ['ignore', 'ignore_ament_install']
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/pick) by extension 'ignore'
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/pick) by extension 'ignore_ament_install'
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/pick) by extensions ['colcon_pkg']
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/pick) by extension 'colcon_pkg'
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/pick) by extensions ['colcon_meta']
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/pick) by extension 'colcon_meta'
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/pick) by extensions ['ros']
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/pick) by extension 'ros'
+[2.232s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tmr_ros2-humble/pick' with type 'ros.ament_cmake' and name 'pick'
+[2.232s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_get_status) by extensions ['ignore', 'ignore_ament_install']
+[2.232s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_get_status) by extension 'ignore'
+[2.232s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_get_status) by extension 'ignore_ament_install'
+[2.232s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_get_status) by extensions ['colcon_pkg']
+[2.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_get_status) by extension 'colcon_pkg'
+[2.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_get_status) by extensions ['colcon_meta']
+[2.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_get_status) by extension 'colcon_meta'
+[2.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_get_status) by extensions ['ros']
+[2.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_get_status) by extension 'ros'
+[2.234s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tmr_ros2-humble/techman_robot_get_status' with type 'ros.ament_python' and name 'tm_get_status'
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_msgs) by extensions ['ignore', 'ignore_ament_install']
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_msgs) by extension 'ignore'
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_msgs) by extension 'ignore_ament_install'
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_msgs) by extensions ['colcon_pkg']
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_msgs) by extension 'colcon_pkg'
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_msgs) by extensions ['colcon_meta']
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_msgs) by extension 'colcon_meta'
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_msgs) by extensions ['ros']
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/techman_robot_msgs) by extension 'ros'
+[2.236s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tmr_ros2-humble/techman_robot_msgs' with type 'ros.ament_cmake' and name 'techman_robot_msgs'
+[2.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_description) by extensions ['ignore', 'ignore_ament_install']
+[2.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_description) by extension 'ignore'
+[2.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_description) by extension 'ignore_ament_install'
+[2.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_description) by extensions ['colcon_pkg']
+[2.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_description) by extension 'colcon_pkg'
+[2.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_description) by extensions ['colcon_meta']
+[2.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_description) by extension 'colcon_meta'
+[2.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_description) by extensions ['ros']
+[2.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_description) by extension 'ros'
+[2.238s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tmr_ros2-humble/tm_description' with type 'ros.ament_cmake' and name 'tm_description'
+[2.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_driver) by extensions ['ignore', 'ignore_ament_install']
+[2.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_driver) by extension 'ignore'
+[2.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_driver) by extension 'ignore_ament_install'
+[2.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_driver) by extensions ['colcon_pkg']
+[2.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_driver) by extension 'colcon_pkg'
+[2.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_driver) by extensions ['colcon_meta']
+[2.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_driver) by extension 'colcon_meta'
+[2.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_driver) by extensions ['ros']
+[2.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_driver) by extension 'ros'
+[2.240s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tmr_ros2-humble/tm_driver' with type 'ros.ament_cmake' and name 'tm_driver'
+[2.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_mod_urdf) by extensions ['ignore', 'ignore_ament_install']
+[2.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_mod_urdf) by extension 'ignore'
+[2.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_mod_urdf) by extension 'ignore_ament_install'
+[2.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_mod_urdf) by extensions ['colcon_pkg']
+[2.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_mod_urdf) by extension 'colcon_pkg'
+[2.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_mod_urdf) by extensions ['colcon_meta']
+[2.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_mod_urdf) by extension 'colcon_meta'
+[2.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_mod_urdf) by extensions ['ros']
+[2.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_mod_urdf) by extension 'ros'
+[2.243s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tmr_ros2-humble/tm_mod_urdf' with type 'ros.ament_python' and name 'tm_mod_urdf'
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_msgs) by extensions ['ignore', 'ignore_ament_install']
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_msgs) by extension 'ignore'
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_msgs) by extension 'ignore_ament_install'
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_msgs) by extensions ['colcon_pkg']
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_msgs) by extension 'colcon_pkg'
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_msgs) by extensions ['colcon_meta']
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_msgs) by extension 'colcon_meta'
+[2.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_msgs) by extensions ['ros']
+[2.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/tm_msgs) by extension 'ros'
+[2.246s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tmr_ros2-humble/tm_msgs' with type 'ros.ament_cmake' and name 'tm_msgs'
+[2.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/ui_for_debug_and_demo) by extensions ['ignore', 'ignore_ament_install']
+[2.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/ui_for_debug_and_demo) by extension 'ignore'
+[2.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/ui_for_debug_and_demo) by extension 'ignore_ament_install'
+[2.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/ui_for_debug_and_demo) by extensions ['colcon_pkg']
+[2.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/ui_for_debug_and_demo) by extension 'colcon_pkg'
+[2.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/ui_for_debug_and_demo) by extensions ['colcon_meta']
+[2.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/ui_for_debug_and_demo) by extension 'colcon_meta'
+[2.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/ui_for_debug_and_demo) by extensions ['ros']
+[2.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/tmr_ros2-humble/ui_for_debug_and_demo) by extension 'ros'
+[2.249s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tmr_ros2-humble/ui_for_debug_and_demo' with type 'ros.ament_cmake' and name 'ui_for_debug_and_demo'
+[2.249s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[2.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[2.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[2.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[2.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.459s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.459s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.519s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 24 installed packages in /home/lwenye/tmws/install
+[2.552s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 385 installed packages in /opt/ros/humble
+[2.556s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.786s] Level 5:colcon.colcon_core.verb:set package 'custom' build argument 'cmake_args' from command line to 'None'
+[2.786s] Level 5:colcon.colcon_core.verb:set package 'custom' build argument 'cmake_target' from command line to 'None'
+[2.786s] Level 5:colcon.colcon_core.verb:set package 'custom' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.786s] Level 5:colcon.colcon_core.verb:set package 'custom' build argument 'cmake_clean_cache' from command line to 'False'
+[2.786s] Level 5:colcon.colcon_core.verb:set package 'custom' build argument 'cmake_clean_first' from command line to 'False'
+[2.786s] Level 5:colcon.colcon_core.verb:set package 'custom' build argument 'cmake_force_configure' from command line to 'False'
+[2.786s] Level 5:colcon.colcon_core.verb:set package 'custom' build argument 'ament_cmake_args' from command line to 'None'
+[2.786s] Level 5:colcon.colcon_core.verb:set package 'custom' build argument 'catkin_cmake_args' from command line to 'None'
+[2.786s] Level 5:colcon.colcon_core.verb:set package 'custom' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.786s] DEBUG:colcon.colcon_core.verb:Building package 'custom' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lwenye/tmws/build/custom', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lwenye/tmws/install/custom', 'merge_install': False, 'path': '/home/lwenye/tmws/src/custom', 'symlink_install': False, 'test_result_base': None}
+[2.824s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_args' from command line to 'None'
+[2.824s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_target' from command line to 'None'
+[2.824s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.824s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[2.824s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[2.824s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[2.824s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[2.824s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[2.824s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.824s] DEBUG:colcon.colcon_core.verb:Building package 'realsense2_camera_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lwenye/tmws/build/realsense2_camera_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lwenye/tmws/install/realsense2_camera_msgs', 'merge_install': False, 'path': '/home/lwenye/tmws/src/realsense-ros/realsense2_camera_msgs', 'symlink_install': False, 'test_result_base': None}
+[2.862s] Level 5:colcon.colcon_core.verb:set package 'techman_robot_msgs' build argument 'cmake_args' from command line to 'None'
+[2.863s] Level 5:colcon.colcon_core.verb:set package 'techman_robot_msgs' build argument 'cmake_target' from command line to 'None'
+[2.863s] Level 5:colcon.colcon_core.verb:set package 'techman_robot_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.863s] Level 5:colcon.colcon_core.verb:set package 'techman_robot_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[2.863s] Level 5:colcon.colcon_core.verb:set package 'techman_robot_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[2.863s] Level 5:colcon.colcon_core.verb:set package 'techman_robot_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[2.863s] Level 5:colcon.colcon_core.verb:set package 'techman_robot_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[2.863s] Level 5:colcon.colcon_core.verb:set package 'techman_robot_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[2.863s] Level 5:colcon.colcon_core.verb:set package 'techman_robot_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.863s] DEBUG:colcon.colcon_core.verb:Building package 'techman_robot_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lwenye/tmws/build/techman_robot_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lwenye/tmws/install/techman_robot_msgs', 'merge_install': False, 'path': '/home/lwenye/tmws/src/tmr_ros2-humble/techman_robot_msgs', 'symlink_install': False, 'test_result_base': None}
+[2.902s] Level 5:colcon.colcon_core.verb:set package 'tm_description' build argument 'cmake_args' from command line to 'None'
+[2.903s] Level 5:colcon.colcon_core.verb:set package 'tm_description' build argument 'cmake_target' from command line to 'None'
+[2.903s] Level 5:colcon.colcon_core.verb:set package 'tm_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.903s] Level 5:colcon.colcon_core.verb:set package 'tm_description' build argument 'cmake_clean_cache' from command line to 'False'
+[2.903s] Level 5:colcon.colcon_core.verb:set package 'tm_description' build argument 'cmake_clean_first' from command line to 'False'
+[2.903s] Level 5:colcon.colcon_core.verb:set package 'tm_description' build argument 'cmake_force_configure' from command line to 'False'
+[2.903s] Level 5:colcon.colcon_core.verb:set package 'tm_description' build argument 'ament_cmake_args' from command line to 'None'
+[2.903s] Level 5:colcon.colcon_core.verb:set package 'tm_description' build argument 'catkin_cmake_args' from command line to 'None'
+[2.903s] Level 5:colcon.colcon_core.verb:set package 'tm_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.903s] DEBUG:colcon.colcon_core.verb:Building package 'tm_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lwenye/tmws/build/tm_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lwenye/tmws/install/tm_description', 'merge_install': False, 'path': '/home/lwenye/tmws/src/tmr_ros2-humble/tm_description', 'symlink_install': False, 'test_result_base': None}
+[2.940s] Level 5:colcon.colcon_core.verb:set package 'tm_get_status' build argument 'cmake_args' from command line to 'None'
+[2.940s] Level 5:colcon.colcon_core.verb:set package 'tm_get_status' build argument 'cmake_target' from command line to 'None'
+[2.940s] Level 5:colcon.colcon_core.verb:set package 'tm_get_status' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.940s] Level 5:colcon.colcon_core.verb:set package 'tm_get_status' build argument 'cmake_clean_cache' from command line to 'False'
+[2.940s] Level 5:colcon.colcon_core.verb:set package 'tm_get_status' build argument 'cmake_clean_first' from command line to 'False'
+[2.940s] Level 5:colcon.colcon_core.verb:set package 'tm_get_status' build argument 'cmake_force_configure' from command line to 'False'
+[2.940s] Level 5:colcon.colcon_core.verb:set package 'tm_get_status' build argument 'ament_cmake_args' from command line to 'None'
+[2.941s] Level 5:colcon.colcon_core.verb:set package 'tm_get_status' build argument 'catkin_cmake_args' from command line to 'None'
+[2.941s] Level 5:colcon.colcon_core.verb:set package 'tm_get_status' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.941s] DEBUG:colcon.colcon_core.verb:Building package 'tm_get_status' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lwenye/tmws/build/tm_get_status', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lwenye/tmws/install/tm_get_status', 'merge_install': False, 'path': '/home/lwenye/tmws/src/tmr_ros2-humble/techman_robot_get_status', 'symlink_install': False, 'test_result_base': None}
+[2.984s] Level 5:colcon.colcon_core.verb:set package 'tm_mod_urdf' build argument 'cmake_args' from command line to 'None'
+[2.984s] Level 5:colcon.colcon_core.verb:set package 'tm_mod_urdf' build argument 'cmake_target' from command line to 'None'
+[2.984s] Level 5:colcon.colcon_core.verb:set package 'tm_mod_urdf' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.984s] Level 5:colcon.colcon_core.verb:set package 'tm_mod_urdf' build argument 'cmake_clean_cache' from command line to 'False'
+[2.984s] Level 5:colcon.colcon_core.verb:set package 'tm_mod_urdf' build argument 'cmake_clean_first' from command line to 'False'
+[2.984s] Level 5:colcon.colcon_core.verb:set package 'tm_mod_urdf' build argument 'cmake_force_configure' from command line to 'False'
+[2.984s] Level 5:colcon.colcon_core.verb:set package 'tm_mod_urdf' build argument 'ament_cmake_args' from command line to 'None'
+[2.984s] Level 5:colcon.colcon_core.verb:set package 'tm_mod_urdf' build argument 'catkin_cmake_args' from command line to 'None'
+[2.984s] Level 5:colcon.colcon_core.verb:set package 'tm_mod_urdf' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.985s] DEBUG:colcon.colcon_core.verb:Building package 'tm_mod_urdf' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lwenye/tmws/build/tm_mod_urdf', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lwenye/tmws/install/tm_mod_urdf', 'merge_install': False, 'path': '/home/lwenye/tmws/src/tmr_ros2-humble/tm_mod_urdf', 'symlink_install': False, 'test_result_base': None}
+[3.025s] Level 5:colcon.colcon_core.verb:set package 'tm_msgs' build argument 'cmake_args' from command line to 'None'
+[3.025s] Level 5:colcon.colcon_core.verb:set package 'tm_msgs' build argument 'cmake_target' from command line to 'None'
+[3.025s] Level 5:colcon.colcon_core.verb:set package 'tm_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.025s] Level 5:colcon.colcon_core.verb:set package 'tm_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[3.025s] Level 5:colcon.colcon_core.verb:set package 'tm_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[3.025s] Level 5:colcon.colcon_core.verb:set package 'tm_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[3.025s] Level 5:colcon.colcon_core.verb:set package 'tm_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[3.025s] Level 5:colcon.colcon_core.verb:set package 'tm_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[3.025s] Level 5:colcon.colcon_core.verb:set package 'tm_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.026s] DEBUG:colcon.colcon_core.verb:Building package 'tm_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lwenye/tmws/build/tm_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lwenye/tmws/install/tm_msgs', 'merge_install': False, 'path': '/home/lwenye/tmws/src/tmr_ros2-humble/tm_msgs', 'symlink_install': False, 'test_result_base': None}
+[3.063s] Level 5:colcon.colcon_core.verb:set package 'custom_package' build argument 'cmake_args' from command line to 'None'
+[3.063s] Level 5:colcon.colcon_core.verb:set package 'custom_package' build argument 'cmake_target' from command line to 'None'
+[3.063s] Level 5:colcon.colcon_core.verb:set package 'custom_package' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.063s] Level 5:colcon.colcon_core.verb:set package 'custom_package' build argument 'cmake_clean_cache' from command line to 'False'
+[3.063s] Level 5:colcon.colcon_core.verb:set package 'custom_package' build argument 'cmake_clean_first' from command line to 'False'
+[3.063s] Level 5:colcon.colcon_core.verb:set package 'custom_package' build argument 'cmake_force_configure' from command line to 'False'
+[3.063s] Level 5:colcon.colcon_core.verb:set package 'custom_package' build argument 'ament_cmake_args' from command line to 'None'
+[3.063s] Level 5:colcon.colcon_core.verb:set package 'custom_package' build argument 'catkin_cmake_args' from command line to 'None'
+[3.063s] Level 5:colcon.colcon_core.verb:set package 'custom_package' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.063s] DEBUG:colcon.colcon_core.verb:Building package 'custom_package' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lwenye/tmws/build/custom_package', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lwenye/tmws/install/custom_package', 'merge_install': False, 'path': '/home/lwenye/tmws/src/tmr_ros2-humble/custom_package', 'symlink_install': False, 'test_result_base': None}
+[3.103s] Level 5:colcon.colcon_core.verb:set package 'demo' build argument 'cmake_args' from command line to 'None'
+[3.103s] Level 5:colcon.colcon_core.verb:set package 'demo' build argument 'cmake_target' from command line to 'None'
+[3.103s] Level 5:colcon.colcon_core.verb:set package 'demo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.103s] Level 5:colcon.colcon_core.verb:set package 'demo' build argument 'cmake_clean_cache' from command line to 'False'
+[3.103s] Level 5:colcon.colcon_core.verb:set package 'demo' build argument 'cmake_clean_first' from command line to 'False'
+[3.103s] Level 5:colcon.colcon_core.verb:set package 'demo' build argument 'cmake_force_configure' from command line to 'False'
+[3.103s] Level 5:colcon.colcon_core.verb:set package 'demo' build argument 'ament_cmake_args' from command line to 'None'
+[3.103s] Level 5:colcon.colcon_core.verb:set package 'demo' build argument 'catkin_cmake_args' from command line to 'None'
+[3.103s] Level 5:colcon.colcon_core.verb:set package 'demo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.103s] DEBUG:colcon.colcon_core.verb:Building package 'demo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lwenye/tmws/build/demo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lwenye/tmws/install/demo', 'merge_install': False, 'path': '/home/lwenye/tmws/src/tmr_ros2-humble/demo', 'symlink_install': False, 'test_result_base': None}
+[3.141s] Level 5:colcon.colcon_core.verb:set package 'pick' build argument 'cmake_args' from command line to 'None'
+[3.141s] Level 5:colcon.colcon_core.verb:set package 'pick' build argument 'cmake_target' from command line to 'None'
+[3.141s] Level 5:colcon.colcon_core.verb:set package 'pick' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.141s] Level 5:colcon.colcon_core.verb:set package 'pick' build argument 'cmake_clean_cache' from command line to 'False'
+[3.141s] Level 5:colcon.colcon_core.verb:set package 'pick' build argument 'cmake_clean_first' from command line to 'False'
+[3.141s] Level 5:colcon.colcon_core.verb:set package 'pick' build argument 'cmake_force_configure' from command line to 'False'
+[3.141s] Level 5:colcon.colcon_core.verb:set package 'pick' build argument 'ament_cmake_args' from command line to 'None'
+[3.141s] Level 5:colcon.colcon_core.verb:set package 'pick' build argument 'catkin_cmake_args' from command line to 'None'
+[3.141s] Level 5:colcon.colcon_core.verb:set package 'pick' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.142s] DEBUG:colcon.colcon_core.verb:Building package 'pick' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lwenye/tmws/build/pick', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lwenye/tmws/install/pick', 'merge_install': False, 'path': '/home/lwenye/tmws/src/tmr_ros2-humble/pick', 'symlink_install': False, 'test_result_base': None}
+[3.170s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_args' from command line to 'None'
+[3.170s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_target' from command line to 'None'
+[3.170s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.170s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_clean_cache' from command line to 'False'
+[3.170s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_clean_first' from command line to 'False'
+[3.170s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_force_configure' from command line to 'False'
+[3.170s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'ament_cmake_args' from command line to 'None'
+[3.170s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'catkin_cmake_args' from command line to 'None'
+[3.170s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.170s] DEBUG:colcon.colcon_core.verb:Building package 'realsense2_camera' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lwenye/tmws/build/realsense2_camera', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lwenye/tmws/install/realsense2_camera', 'merge_install': False, 'path': '/home/lwenye/tmws/src/realsense-ros/realsense2_camera', 'symlink_install': False, 'test_result_base': None}
+[3.208s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_args' from command line to 'None'
+[3.208s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_target' from command line to 'None'
+[3.208s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.208s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_clean_cache' from command line to 'False'
+[3.208s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_clean_first' from command line to 'False'
+[3.208s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_force_configure' from command line to 'False'
+[3.208s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'ament_cmake_args' from command line to 'None'
+[3.209s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'catkin_cmake_args' from command line to 'None'
+[3.209s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.209s] DEBUG:colcon.colcon_core.verb:Building package 'realsense2_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lwenye/tmws/build/realsense2_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lwenye/tmws/install/realsense2_description', 'merge_install': False, 'path': '/home/lwenye/tmws/src/realsense-ros/realsense2_description', 'symlink_install': False, 'test_result_base': None}
+[3.246s] Level 5:colcon.colcon_core.verb:set package 'tm_driver' build argument 'cmake_args' from command line to 'None'
+[3.246s] Level 5:colcon.colcon_core.verb:set package 'tm_driver' build argument 'cmake_target' from command line to 'None'
+[3.246s] Level 5:colcon.colcon_core.verb:set package 'tm_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.246s] Level 5:colcon.colcon_core.verb:set package 'tm_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[3.246s] Level 5:colcon.colcon_core.verb:set package 'tm_driver' build argument 'cmake_clean_first' from command line to 'False'
+[3.246s] Level 5:colcon.colcon_core.verb:set package 'tm_driver' build argument 'cmake_force_configure' from command line to 'False'
+[3.247s] Level 5:colcon.colcon_core.verb:set package 'tm_driver' build argument 'ament_cmake_args' from command line to 'None'
+[3.247s] Level 5:colcon.colcon_core.verb:set package 'tm_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[3.247s] Level 5:colcon.colcon_core.verb:set package 'tm_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.247s] DEBUG:colcon.colcon_core.verb:Building package 'tm_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lwenye/tmws/build/tm_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lwenye/tmws/install/tm_driver', 'merge_install': False, 'path': '/home/lwenye/tmws/src/tmr_ros2-humble/tm_driver', 'symlink_install': False, 'test_result_base': None}
+[3.277s] Level 5:colcon.colcon_core.verb:set package 'ui_for_debug_and_demo' build argument 'cmake_args' from command line to 'None'
+[3.277s] Level 5:colcon.colcon_core.verb:set package 'ui_for_debug_and_demo' build argument 'cmake_target' from command line to 'None'
+[3.277s] Level 5:colcon.colcon_core.verb:set package 'ui_for_debug_and_demo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.277s] Level 5:colcon.colcon_core.verb:set package 'ui_for_debug_and_demo' build argument 'cmake_clean_cache' from command line to 'False'
+[3.277s] Level 5:colcon.colcon_core.verb:set package 'ui_for_debug_and_demo' build argument 'cmake_clean_first' from command line to 'False'
+[3.277s] Level 5:colcon.colcon_core.verb:set package 'ui_for_debug_and_demo' build argument 'cmake_force_configure' from command line to 'False'
+[3.277s] Level 5:colcon.colcon_core.verb:set package 'ui_for_debug_and_demo' build argument 'ament_cmake_args' from command line to 'None'
+[3.277s] Level 5:colcon.colcon_core.verb:set package 'ui_for_debug_and_demo' build argument 'catkin_cmake_args' from command line to 'None'
+[3.277s] Level 5:colcon.colcon_core.verb:set package 'ui_for_debug_and_demo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.278s] DEBUG:colcon.colcon_core.verb:Building package 'ui_for_debug_and_demo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lwenye/tmws/build/ui_for_debug_and_demo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lwenye/tmws/install/ui_for_debug_and_demo', 'merge_install': False, 'path': '/home/lwenye/tmws/src/tmr_ros2-humble/ui_for_debug_and_demo', 'symlink_install': False, 'test_result_base': None}
+[3.307s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[3.342s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[3.342s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lwenye/tmws/src/tmr_ros2-humble/tm_msgs' with build type 'ament_cmake'
+[3.342s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lwenye/tmws/src/tmr_ros2-humble/tm_msgs'
+[3.374s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[3.375s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.375s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.463s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lwenye/tmws/src/realsense-ros/realsense2_camera_msgs' with build type 'ament_cmake'
+[3.463s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lwenye/tmws/src/realsense-ros/realsense2_camera_msgs'
+[3.487s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.488s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.572s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lwenye/tmws/src/tmr_ros2-humble/techman_robot_msgs' with build type 'ament_cmake'
+[3.572s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lwenye/tmws/src/tmr_ros2-humble/techman_robot_msgs'
+[3.599s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.599s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.691s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lwenye/tmws/src/custom' with build type 'ament_python'
+[3.691s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom', 'ament_prefix_path')
+[3.728s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/custom/share/custom/hook/ament_prefix_path.ps1'
+[3.729s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/custom/share/custom/hook/ament_prefix_path.dsv'
+[3.729s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/custom/share/custom/hook/ament_prefix_path.sh'
+[3.764s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.764s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.862s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lwenye/tmws/src/tmr_ros2-humble/tm_description' with build type 'ament_cmake'
+[3.862s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lwenye/tmws/src/tmr_ros2-humble/tm_description'
+[3.891s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.892s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.990s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lwenye/tmws/src/tmr_ros2-humble/techman_robot_get_status' with build type 'ament_python'
+[3.991s] Level 1:colcon.colcon_core.shell:create_environment_hook('tm_get_status', 'ament_prefix_path')
+[4.021s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_get_status/share/tm_get_status/hook/ament_prefix_path.ps1'
+[4.022s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/tm_get_status/share/tm_get_status/hook/ament_prefix_path.dsv'
+[4.022s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_get_status/share/tm_get_status/hook/ament_prefix_path.sh'
+[4.053s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.053s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.150s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lwenye/tmws/src/tmr_ros2-humble/tm_mod_urdf' with build type 'ament_python'
+[4.151s] Level 1:colcon.colcon_core.shell:create_environment_hook('tm_mod_urdf', 'ament_prefix_path')
+[4.180s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_mod_urdf/share/tm_mod_urdf/hook/ament_prefix_path.ps1'
+[4.181s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/tm_mod_urdf/share/tm_mod_urdf/hook/ament_prefix_path.dsv'
+[4.181s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_mod_urdf/share/tm_mod_urdf/hook/ament_prefix_path.sh'
+[4.210s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.210s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.312s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/tm_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/tm_msgs -- -j8 -l8
+[4.323s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/realsense2_camera_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/realsense2_camera_msgs -- -j8 -l8
+[4.330s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/techman_robot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/techman_robot_msgs -- -j8 -l8
+[5.705s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lwenye/tmws/src/custom'
+[5.762s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.762s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.977s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/tm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/tm_description -- -j8 -l8
+[6.545s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lwenye/tmws/src/tmr_ros2-humble/techman_robot_get_status'
+[6.575s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.575s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.703s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/tm_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/tm_msgs -- -j8 -l8
+[6.704s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/techman_robot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/techman_robot_msgs -- -j8 -l8
+[6.705s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/realsense2_camera_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/realsense2_camera_msgs -- -j8 -l8
+[6.707s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/tm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/tm_description -- -j8 -l8
+[7.492s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lwenye/tmws/src/tmr_ros2-humble/tm_mod_urdf'
+[7.527s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.527s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.659s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/tm_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/tm_msgs
+[7.662s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/techman_robot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/techman_robot_msgs
+[7.668s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/realsense2_camera_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/realsense2_camera_msgs
+[7.676s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/tm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/tm_description
+[7.747s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tm_description)
+[7.877s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_description' for CMake module files
+[7.882s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_description' for CMake config files
+[7.884s] Level 1:colcon.colcon_core.shell:create_environment_hook('tm_description', 'cmake_prefix_path')
+[8.011s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/tm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/tm_description
+[8.020s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_description/share/tm_description/hook/cmake_prefix_path.ps1'
+[8.021s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/tm_description/share/tm_description/hook/cmake_prefix_path.dsv'
+[8.022s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_description/share/tm_description/hook/cmake_prefix_path.sh'
+[8.024s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_description/bin'
+[8.024s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_description/lib/pkgconfig/tm_description.pc'
+[8.024s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_description/lib/python3.10/site-packages'
+[8.025s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_description/bin'
+[8.130s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_description/share/tm_description/package.ps1'
+[8.132s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/tm_description/share/tm_description/package.dsv'
+[8.134s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_description/share/tm_description/package.sh'
+[8.136s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_description/share/tm_description/package.bash'
+[8.138s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_description/share/tm_description/package.zsh'
+[8.140s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/tm_description/share/colcon-core/packages/tm_description)
+[8.146s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(techman_robot_msgs)
+[8.147s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/techman_robot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/techman_robot_msgs
+[8.222s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/techman_robot_msgs' for CMake module files
+[8.224s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/techman_robot_msgs' for CMake config files
+[8.224s] Level 1:colcon.colcon_core.shell:create_environment_hook('techman_robot_msgs', 'cmake_prefix_path')
+[8.300s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/hook/cmake_prefix_path.ps1'
+[8.301s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/hook/cmake_prefix_path.dsv'
+[8.302s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/hook/cmake_prefix_path.sh'
+[8.303s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/techman_robot_msgs/lib'
+[8.303s] Level 1:colcon.colcon_core.shell:create_environment_hook('techman_robot_msgs', 'ld_library_path_lib')
+[8.369s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/hook/ld_library_path_lib.ps1'
+[8.371s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/hook/ld_library_path_lib.dsv'
+[8.372s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/hook/ld_library_path_lib.sh'
+[8.373s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/techman_robot_msgs/bin'
+[8.373s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/techman_robot_msgs/lib/pkgconfig/techman_robot_msgs.pc'
+[8.374s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/techman_robot_msgs/lib/python3.10/site-packages'
+[8.375s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/techman_robot_msgs/bin'
+[8.431s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/package.ps1'
+[8.432s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/package.dsv'
+[8.434s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/package.sh'
+[8.435s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/package.bash'
+[8.436s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/package.zsh'
+[8.437s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/techman_robot_msgs/share/colcon-core/packages/techman_robot_msgs)
+[8.439s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_camera_msgs)
+[8.442s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/realsense2_camera_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/realsense2_camera_msgs
+[8.496s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera_msgs' for CMake module files
+[8.498s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera_msgs' for CMake config files
+[8.499s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera_msgs', 'cmake_prefix_path')
+[8.552s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.ps1'
+[8.554s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.dsv'
+[8.555s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.sh'
+[8.556s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera_msgs/lib'
+[8.557s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera_msgs', 'ld_library_path_lib')
+[8.611s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.ps1'
+[8.612s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.dsv'
+[8.613s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.sh'
+[8.615s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera_msgs/bin'
+[8.615s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera_msgs/lib/pkgconfig/realsense2_camera_msgs.pc'
+[8.616s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera_msgs/lib/python3.10/site-packages'
+[8.616s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera_msgs/bin'
+[8.678s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.ps1'
+[8.681s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.dsv'
+[8.682s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.sh'
+[8.684s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.bash'
+[8.685s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.zsh'
+[8.686s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/realsense2_camera_msgs/share/colcon-core/packages/realsense2_camera_msgs)
+[8.691s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tm_msgs)
+[8.698s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/tm_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/tm_msgs
+[8.764s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_msgs' for CMake module files
+[8.766s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_msgs' for CMake config files
+[8.766s] Level 1:colcon.colcon_core.shell:create_environment_hook('tm_msgs', 'cmake_prefix_path')
+[8.830s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/hook/cmake_prefix_path.ps1'
+[8.831s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/hook/cmake_prefix_path.dsv'
+[8.832s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/hook/cmake_prefix_path.sh'
+[8.834s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_msgs/lib'
+[8.834s] Level 1:colcon.colcon_core.shell:create_environment_hook('tm_msgs', 'ld_library_path_lib')
+[8.888s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/hook/ld_library_path_lib.ps1'
+[8.890s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/hook/ld_library_path_lib.dsv'
+[8.890s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/hook/ld_library_path_lib.sh'
+[8.891s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_msgs/bin'
+[8.891s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_msgs/lib/pkgconfig/tm_msgs.pc'
+[8.892s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_msgs/lib/python3.10/site-packages'
+[8.893s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_msgs/bin'
+[8.938s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/package.ps1'
+[8.941s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/package.dsv'
+[8.943s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/package.sh'
+[8.944s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/package.bash'
+[8.944s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/package.zsh'
+[8.945s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/tm_msgs/share/colcon-core/packages/tm_msgs)
+[9.012s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tm_description)
+[9.058s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_description' for CMake module files
+[9.060s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_description' for CMake config files
+[9.061s] Level 1:colcon.colcon_core.shell:create_environment_hook('tm_description', 'cmake_prefix_path')
+[9.110s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_description/share/tm_description/hook/cmake_prefix_path.ps1'
+[9.111s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/tm_description/share/tm_description/hook/cmake_prefix_path.dsv'
+[9.112s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_description/share/tm_description/hook/cmake_prefix_path.sh'
+[9.113s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_description/bin'
+[9.113s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_description/lib/pkgconfig/tm_description.pc'
+[9.114s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_description/lib/python3.10/site-packages'
+[9.114s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_description/bin'
+[9.164s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_description/share/tm_description/package.ps1'
+[9.165s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/tm_description/share/tm_description/package.dsv'
+[9.167s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_description/share/tm_description/package.sh'
+[9.168s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_description/share/tm_description/package.bash'
+[9.170s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_description/share/tm_description/package.zsh'
+[9.171s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/tm_description/share/colcon-core/packages/tm_description)
+[9.192s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/src/custom': PYTHONPATH=/home/lwenye/tmws/build/custom/prefix_override:/home/lwenye/tmws/install/custom/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/custom build --build-base /home/lwenye/tmws/build/custom/build install --record /home/lwenye/tmws/build/custom/install.log --single-version-externally-managed
+[9.194s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/src/tmr_ros2-humble/techman_robot_get_status': PYTHONPATH=/home/lwenye/tmws/build/tm_get_status/prefix_override:/home/lwenye/tmws/install/tm_get_status/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../build/tm_get_status build --build-base /home/lwenye/tmws/build/tm_get_status/build install --record /home/lwenye/tmws/build/tm_get_status/install.log --single-version-externally-managed
+[9.238s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(techman_robot_msgs)
+[9.288s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/techman_robot_msgs' for CMake module files
+[9.289s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/techman_robot_msgs' for CMake config files
+[9.290s] Level 1:colcon.colcon_core.shell:create_environment_hook('techman_robot_msgs', 'cmake_prefix_path')
+[9.339s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/hook/cmake_prefix_path.ps1'
+[9.341s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/hook/cmake_prefix_path.dsv'
+[9.342s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/hook/cmake_prefix_path.sh'
+[9.343s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/techman_robot_msgs/lib'
+[9.343s] Level 1:colcon.colcon_core.shell:create_environment_hook('techman_robot_msgs', 'ld_library_path_lib')
+[9.392s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/hook/ld_library_path_lib.ps1'
+[9.394s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/hook/ld_library_path_lib.dsv'
+[9.395s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/hook/ld_library_path_lib.sh'
+[9.396s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/techman_robot_msgs/bin'
+[9.396s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/techman_robot_msgs/lib/pkgconfig/techman_robot_msgs.pc'
+[9.397s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/techman_robot_msgs/lib/python3.10/site-packages'
+[9.398s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/techman_robot_msgs/bin'
+[9.449s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/package.ps1'
+[9.451s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/package.dsv'
+[9.452s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/package.sh'
+[9.453s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/package.bash'
+[9.454s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/techman_robot_msgs/share/techman_robot_msgs/package.zsh'
+[9.455s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/techman_robot_msgs/share/colcon-core/packages/techman_robot_msgs)
+[9.459s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lwenye/tmws/src/tmr_ros2-humble/custom_package' with build type 'ament_cmake'
+[9.459s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lwenye/tmws/src/tmr_ros2-humble/custom_package'
+[9.520s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[9.520s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[9.691s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/src/tmr_ros2-humble/tm_mod_urdf': PYTHONPATH=/home/lwenye/tmws/build/tm_mod_urdf/prefix_override:/home/lwenye/tmws/install/tm_mod_urdf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../build/tm_mod_urdf build --build-base /home/lwenye/tmws/build/tm_mod_urdf/build install --record /home/lwenye/tmws/build/tm_mod_urdf/install.log --single-version-externally-managed
+[9.755s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_camera_msgs)
+[9.816s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera_msgs' for CMake module files
+[9.818s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera_msgs' for CMake config files
+[9.818s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera_msgs', 'cmake_prefix_path')
+[9.886s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.ps1'
+[9.887s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.dsv'
+[9.888s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.sh'
+[9.889s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera_msgs/lib'
+[9.890s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera_msgs', 'ld_library_path_lib')
+[9.955s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.ps1'
+[9.956s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.dsv'
+[9.957s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.sh'
+[9.957s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera_msgs/bin'
+[9.958s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera_msgs/lib/pkgconfig/realsense2_camera_msgs.pc'
+[9.958s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera_msgs/lib/python3.10/site-packages'
+[9.958s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera_msgs/bin'
+[10.056s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.ps1'
+[10.057s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.dsv'
+[10.058s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.sh'
+[10.060s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.bash'
+[10.062s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.zsh'
+[10.063s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/realsense2_camera_msgs/share/colcon-core/packages/realsense2_camera_msgs)
+[10.066s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lwenye/tmws/src/realsense-ros/realsense2_camera' with build type 'ament_cmake'
+[10.067s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lwenye/tmws/src/realsense-ros/realsense2_camera'
+[10.125s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.126s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.261s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lwenye/tmws/src/realsense-ros/realsense2_description' with build type 'ament_cmake'
+[10.262s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lwenye/tmws/src/realsense-ros/realsense2_description'
+[10.303s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.303s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.451s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tm_msgs)
+[10.490s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_msgs' for CMake module files
+[10.493s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_msgs' for CMake config files
+[10.493s] Level 1:colcon.colcon_core.shell:create_environment_hook('tm_msgs', 'cmake_prefix_path')
+[10.533s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/hook/cmake_prefix_path.ps1'
+[10.534s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/hook/cmake_prefix_path.dsv'
+[10.535s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/hook/cmake_prefix_path.sh'
+[10.536s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_msgs/lib'
+[10.537s] Level 1:colcon.colcon_core.shell:create_environment_hook('tm_msgs', 'ld_library_path_lib')
+[10.577s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/hook/ld_library_path_lib.ps1'
+[10.578s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/hook/ld_library_path_lib.dsv'
+[10.578s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/hook/ld_library_path_lib.sh'
+[10.579s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_msgs/bin'
+[10.579s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_msgs/lib/pkgconfig/tm_msgs.pc'
+[10.580s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_msgs/lib/python3.10/site-packages'
+[10.580s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_msgs/bin'
+[10.624s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/package.ps1'
+[10.627s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/package.dsv'
+[10.629s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/package.sh'
+[10.631s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/package.bash'
+[10.632s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_msgs/share/tm_msgs/package.zsh'
+[10.633s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/tm_msgs/share/colcon-core/packages/tm_msgs)
+[10.644s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lwenye/tmws/src/tmr_ros2-humble/demo' with build type 'ament_cmake'
+[10.645s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lwenye/tmws/src/tmr_ros2-humble/demo'
+[10.645s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/custom_package': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/custom_package -- -j8 -l8
+[10.684s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.685s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.802s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lwenye/tmws/src/tmr_ros2-humble/pick' with build type 'ament_cmake'
+[10.803s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lwenye/tmws/src/tmr_ros2-humble/pick'
+[10.836s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.836s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.963s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/src/custom' returned '0': PYTHONPATH=/home/lwenye/tmws/build/custom/prefix_override:/home/lwenye/tmws/install/custom/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../build/custom build --build-base /home/lwenye/tmws/build/custom/build install --record /home/lwenye/tmws/build/custom/install.log --single-version-externally-managed
+[10.996s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom' for CMake module files
+[10.996s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom' for CMake config files
+[10.997s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom/lib'
+[10.997s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom/bin'
+[10.997s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom/lib/pkgconfig/custom.pc'
+[10.998s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom/lib/python3.10/site-packages'
+[10.998s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom', 'pythonpath')
+[11.028s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/custom/share/custom/hook/pythonpath.ps1'
+[11.029s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/custom/share/custom/hook/pythonpath.dsv'
+[11.029s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/custom/share/custom/hook/pythonpath.sh'
+[11.030s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom/bin'
+[11.030s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(custom)
+[11.088s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/custom/share/custom/package.ps1'
+[11.089s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/custom/share/custom/package.dsv'
+[11.089s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/custom/share/custom/package.sh'
+[11.090s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/custom/share/custom/package.bash'
+[11.090s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/custom/share/custom/package.zsh'
+[11.091s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/custom/share/colcon-core/packages/custom)
+[11.094s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/src/tmr_ros2-humble/techman_robot_get_status' returned '0': PYTHONPATH=/home/lwenye/tmws/build/tm_get_status/prefix_override:/home/lwenye/tmws/install/tm_get_status/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../build/tm_get_status build --build-base /home/lwenye/tmws/build/tm_get_status/build install --record /home/lwenye/tmws/build/tm_get_status/install.log --single-version-externally-managed
+[11.125s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_get_status' for CMake module files
+[11.126s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_get_status' for CMake config files
+[11.127s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_get_status/lib'
+[11.127s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_get_status/bin'
+[11.127s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_get_status/lib/pkgconfig/tm_get_status.pc'
+[11.128s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_get_status/lib/python3.10/site-packages'
+[11.128s] Level 1:colcon.colcon_core.shell:create_environment_hook('tm_get_status', 'pythonpath')
+[11.162s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_get_status/share/tm_get_status/hook/pythonpath.ps1'
+[11.163s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/tm_get_status/share/tm_get_status/hook/pythonpath.dsv'
+[11.164s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_get_status/share/tm_get_status/hook/pythonpath.sh'
+[11.166s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_get_status/bin'
+[11.166s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tm_get_status)
+[11.202s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_get_status/share/tm_get_status/package.ps1'
+[11.203s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/tm_get_status/share/tm_get_status/package.dsv'
+[11.204s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_get_status/share/tm_get_status/package.sh'
+[11.204s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_get_status/share/tm_get_status/package.bash'
+[11.205s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_get_status/share/tm_get_status/package.zsh'
+[11.205s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/tm_get_status/share/colcon-core/packages/tm_get_status)
+[11.212s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lwenye/tmws/src/tmr_ros2-humble/tm_driver' with build type 'ament_cmake'
+[11.212s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lwenye/tmws/src/tmr_ros2-humble/tm_driver'
+[11.214s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/realsense2_camera': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/realsense2_camera -- -j8 -l8
+[11.259s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[11.259s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[11.401s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lwenye/tmws/src/tmr_ros2-humble/ui_for_debug_and_demo' with build type 'ament_cmake'
+[11.401s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lwenye/tmws/src/tmr_ros2-humble/ui_for_debug_and_demo'
+[11.439s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[11.439s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[11.549s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/src/tmr_ros2-humble/tm_mod_urdf' returned '0': PYTHONPATH=/home/lwenye/tmws/build/tm_mod_urdf/prefix_override:/home/lwenye/tmws/install/tm_mod_urdf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base ../../../build/tm_mod_urdf build --build-base /home/lwenye/tmws/build/tm_mod_urdf/build install --record /home/lwenye/tmws/build/tm_mod_urdf/install.log --single-version-externally-managed
+[11.585s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_mod_urdf' for CMake module files
+[11.586s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_mod_urdf' for CMake config files
+[11.587s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_mod_urdf/lib'
+[11.587s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_mod_urdf/bin'
+[11.587s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_mod_urdf/lib/pkgconfig/tm_mod_urdf.pc'
+[11.587s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_mod_urdf/lib/python3.10/site-packages'
+[11.587s] Level 1:colcon.colcon_core.shell:create_environment_hook('tm_mod_urdf', 'pythonpath')
+[11.615s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_mod_urdf/share/tm_mod_urdf/hook/pythonpath.ps1'
+[11.616s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/tm_mod_urdf/share/tm_mod_urdf/hook/pythonpath.dsv'
+[11.617s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_mod_urdf/share/tm_mod_urdf/hook/pythonpath.sh'
+[11.618s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_mod_urdf/bin'
+[11.618s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tm_mod_urdf)
+[11.649s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_mod_urdf/share/tm_mod_urdf/package.ps1'
+[11.650s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/tm_mod_urdf/share/tm_mod_urdf/package.dsv'
+[11.650s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_mod_urdf/share/tm_mod_urdf/package.sh'
+[11.651s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_mod_urdf/share/tm_mod_urdf/package.bash'
+[11.651s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_mod_urdf/share/tm_mod_urdf/package.zsh'
+[11.652s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/tm_mod_urdf/share/colcon-core/packages/tm_mod_urdf)
+[11.666s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/realsense2_description': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/realsense2_description -- -j8 -l8
+[11.667s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/custom_package' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/custom_package -- -j8 -l8
+[11.674s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/demo': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/demo -- -j8 -l8
+[11.687s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[11.688s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/realsense2_camera' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/realsense2_camera -- -j8 -l8
+[11.706s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/tm_driver': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/tm_driver -- -j8 -l8
+[11.718s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/ui_for_debug_and_demo': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/ui_for_debug_and_demo -- -j8 -l8
+[11.772s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/realsense2_description' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/realsense2_description -- -j8 -l8
+[11.851s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/custom_package': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/custom_package
+[11.915s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(custom_package)
+[11.922s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/custom_package' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --install /home/lwenye/tmws/build/custom_package
+[11.998s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom_package' for CMake module files
+[12.000s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom_package' for CMake config files
+[12.003s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_package', 'cmake_prefix_path')
+[12.095s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/custom_package/share/custom_package/hook/cmake_prefix_path.ps1'
+[12.096s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/custom_package/share/custom_package/hook/cmake_prefix_path.dsv'
+[12.102s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/custom_package/share/custom_package/hook/cmake_prefix_path.sh'
+[12.104s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom_package/lib'
+[12.105s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom_package/bin'
+[12.105s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom_package/lib/pkgconfig/custom_package.pc'
+[12.106s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom_package/lib/python3.10/site-packages'
+[12.106s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom_package/bin'
+[12.189s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/custom_package/share/custom_package/package.ps1'
+[12.191s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/custom_package/share/custom_package/package.dsv'
+[12.194s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/custom_package/share/custom_package/package.sh'
+[12.196s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/custom_package/share/custom_package/package.bash'
+[12.197s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/custom_package/share/custom_package/package.zsh'
+[12.198s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/custom_package/share/colcon-core/packages/custom_package)
+[12.209s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/realsense2_description': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/lwenye/tmws/build/realsense2_description
+[12.214s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/tm_driver' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/tm_driver -- -j8 -l8
+[12.275s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_description)
+[12.292s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/realsense2_description' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/lwenye/tmws/build/realsense2_description
+[12.344s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_description' for CMake module files
+[12.345s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_description' for CMake config files
+[12.345s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_description', 'cmake_prefix_path')
+[12.396s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.ps1'
+[12.397s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.dsv'
+[12.397s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.sh'
+[12.398s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_description/bin'
+[12.398s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_description/lib/pkgconfig/realsense2_description.pc'
+[12.399s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_description/lib/python3.10/site-packages'
+[12.399s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_description/bin'
+[12.448s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/package.ps1'
+[12.450s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/package.dsv'
+[12.451s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/package.sh'
+[12.452s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/package.bash'
+[12.454s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/package.zsh'
+[12.454s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/realsense2_description/share/colcon-core/packages/realsense2_description)
+[12.460s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/demo' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/demo -- -j8 -l8
+[12.464s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/ui_for_debug_and_demo' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/ui_for_debug_and_demo -- -j8 -l8
+[12.475s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/realsense2_camera': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/lwenye/tmws/build/realsense2_camera
+[12.548s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(custom_package)
+[12.600s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom_package' for CMake module files
+[12.601s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom_package' for CMake config files
+[12.602s] Level 1:colcon.colcon_core.shell:create_environment_hook('custom_package', 'cmake_prefix_path')
+[12.648s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/custom_package/share/custom_package/hook/cmake_prefix_path.ps1'
+[12.649s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/custom_package/share/custom_package/hook/cmake_prefix_path.dsv'
+[12.650s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/custom_package/share/custom_package/hook/cmake_prefix_path.sh'
+[12.651s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom_package/lib'
+[12.651s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom_package/bin'
+[12.652s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom_package/lib/pkgconfig/custom_package.pc'
+[12.652s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom_package/lib/python3.10/site-packages'
+[12.653s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/custom_package/bin'
+[12.694s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/custom_package/share/custom_package/package.ps1'
+[12.695s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/custom_package/share/custom_package/package.dsv'
+[12.696s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/custom_package/share/custom_package/package.sh'
+[12.697s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/custom_package/share/custom_package/package.bash'
+[12.698s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/custom_package/share/custom_package/package.zsh'
+[12.698s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/custom_package/share/colcon-core/packages/custom_package)
+[12.731s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/tm_driver': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/lwenye/tmws/build/tm_driver
+[12.763s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_description)
+[12.797s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_description' for CMake module files
+[12.798s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_description' for CMake config files
+[12.798s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_description', 'cmake_prefix_path')
+[12.828s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.ps1'
+[12.828s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.dsv'
+[12.829s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.sh'
+[12.830s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_description/bin'
+[12.830s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_description/lib/pkgconfig/realsense2_description.pc'
+[12.830s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_description/lib/python3.10/site-packages'
+[12.831s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_description/bin'
+[12.861s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/package.ps1'
+[12.862s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/package.dsv'
+[12.863s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/package.sh'
+[12.864s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/package.bash'
+[12.865s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_description/share/realsense2_description/package.zsh'
+[12.866s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/realsense2_description/share/colcon-core/packages/realsense2_description)
+[12.866s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_camera)
+[12.869s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/realsense2_camera' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/lwenye/tmws/build/realsense2_camera
+[12.904s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera' for CMake module files
+[12.905s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera' for CMake config files
+[12.905s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera', 'cmake_prefix_path')
+[12.937s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.ps1'
+[12.938s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.dsv'
+[12.939s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.sh'
+[12.940s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera/lib'
+[12.940s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera', 'ld_library_path_lib')
+[12.978s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.ps1'
+[12.978s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.dsv'
+[12.979s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.sh'
+[12.980s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera/bin'
+[12.980s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera/lib/pkgconfig/realsense2_camera.pc'
+[12.980s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera/lib/python3.10/site-packages'
+[12.981s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera/bin'
+[13.012s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/package.ps1'
+[13.014s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/package.dsv'
+[13.015s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/package.sh'
+[13.016s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/package.bash'
+[13.017s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/package.zsh'
+[13.018s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/realsense2_camera/share/colcon-core/packages/realsense2_camera)
+[13.025s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/demo': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/lwenye/tmws/build/demo
+[13.029s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/ui_for_debug_and_demo': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/lwenye/tmws/build/ui_for_debug_and_demo
+[13.033s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tm_driver)
+[13.041s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/tm_driver' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/lwenye/tmws/build/tm_driver
+[13.105s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_driver' for CMake module files
+[13.106s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_driver' for CMake config files
+[13.106s] Level 1:colcon.colcon_core.shell:create_environment_hook('tm_driver', 'cmake_prefix_path')
+[13.147s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_driver/share/tm_driver/hook/cmake_prefix_path.ps1'
+[13.148s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/tm_driver/share/tm_driver/hook/cmake_prefix_path.dsv'
+[13.148s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_driver/share/tm_driver/hook/cmake_prefix_path.sh'
+[13.149s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_driver/lib'
+[13.150s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_driver/bin'
+[13.150s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_driver/lib/pkgconfig/tm_driver.pc'
+[13.150s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_driver/lib/python3.10/site-packages'
+[13.151s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_driver/bin'
+[13.193s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_driver/share/tm_driver/package.ps1'
+[13.194s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/tm_driver/share/tm_driver/package.dsv'
+[13.195s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_driver/share/tm_driver/package.sh'
+[13.196s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_driver/share/tm_driver/package.bash'
+[13.196s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_driver/share/tm_driver/package.zsh'
+[13.197s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/tm_driver/share/colcon-core/packages/tm_driver)
+[13.201s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(demo)
+[13.203s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/demo' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/lwenye/tmws/build/demo
+[13.243s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/demo' for CMake module files
+[13.244s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/demo' for CMake config files
+[13.245s] Level 1:colcon.colcon_core.shell:create_environment_hook('demo', 'cmake_prefix_path')
+[13.287s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/demo/share/demo/hook/cmake_prefix_path.ps1'
+[13.288s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/demo/share/demo/hook/cmake_prefix_path.dsv'
+[13.289s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/demo/share/demo/hook/cmake_prefix_path.sh'
+[13.291s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/demo/lib'
+[13.291s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/demo/bin'
+[13.291s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/demo/lib/pkgconfig/demo.pc'
+[13.292s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/demo/lib/python3.10/site-packages'
+[13.292s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/demo/bin'
+[13.336s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/demo/share/demo/package.ps1'
+[13.338s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/demo/share/demo/package.dsv'
+[13.339s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/demo/share/demo/package.sh'
+[13.340s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/demo/share/demo/package.bash'
+[13.341s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/demo/share/demo/package.zsh'
+[13.342s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/demo/share/colcon-core/packages/demo)
+[13.346s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ui_for_debug_and_demo)
+[13.349s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/ui_for_debug_and_demo' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/lwenye/tmws/build/ui_for_debug_and_demo
+[13.397s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/ui_for_debug_and_demo' for CMake module files
+[13.398s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/ui_for_debug_and_demo' for CMake config files
+[13.399s] Level 1:colcon.colcon_core.shell:create_environment_hook('ui_for_debug_and_demo', 'cmake_prefix_path')
+[13.447s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/hook/cmake_prefix_path.ps1'
+[13.448s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/hook/cmake_prefix_path.dsv'
+[13.449s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/hook/cmake_prefix_path.sh'
+[13.450s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/ui_for_debug_and_demo/lib'
+[13.451s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/ui_for_debug_and_demo/bin'
+[13.451s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/ui_for_debug_and_demo/lib/pkgconfig/ui_for_debug_and_demo.pc'
+[13.451s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/ui_for_debug_and_demo/lib/python3.10/site-packages'
+[13.452s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/ui_for_debug_and_demo/bin'
+[13.498s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/package.ps1'
+[13.499s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/package.dsv'
+[13.500s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/package.sh'
+[13.501s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/package.bash'
+[13.501s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/package.zsh'
+[13.502s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/ui_for_debug_and_demo/share/colcon-core/packages/ui_for_debug_and_demo)
+[13.552s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_camera)
+[13.596s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera' for CMake module files
+[13.597s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera' for CMake config files
+[13.598s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera', 'cmake_prefix_path')
+[13.639s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.ps1'
+[13.641s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.dsv'
+[13.642s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.sh'
+[13.643s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera/lib'
+[13.643s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera', 'ld_library_path_lib')
+[13.684s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.ps1'
+[13.685s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.dsv'
+[13.685s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.sh'
+[13.686s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera/bin'
+[13.686s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera/lib/pkgconfig/realsense2_camera.pc'
+[13.687s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera/lib/python3.10/site-packages'
+[13.687s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/realsense2_camera/bin'
+[13.723s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/package.ps1'
+[13.725s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/package.dsv'
+[13.726s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/package.sh'
+[13.726s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/package.bash'
+[13.727s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/realsense2_camera/share/realsense2_camera/package.zsh'
+[13.728s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/realsense2_camera/share/colcon-core/packages/realsense2_camera)
+[13.767s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tm_driver)
+[13.801s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_driver' for CMake module files
+[13.802s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_driver' for CMake config files
+[13.802s] Level 1:colcon.colcon_core.shell:create_environment_hook('tm_driver', 'cmake_prefix_path')
+[13.835s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_driver/share/tm_driver/hook/cmake_prefix_path.ps1'
+[13.836s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/tm_driver/share/tm_driver/hook/cmake_prefix_path.dsv'
+[13.836s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/tm_driver/share/tm_driver/hook/cmake_prefix_path.sh'
+[13.837s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_driver/lib'
+[13.837s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_driver/bin'
+[13.837s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_driver/lib/pkgconfig/tm_driver.pc'
+[13.838s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_driver/lib/python3.10/site-packages'
+[13.838s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/tm_driver/bin'
+[13.874s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_driver/share/tm_driver/package.ps1'
+[13.876s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/tm_driver/share/tm_driver/package.dsv'
+[13.877s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_driver/share/tm_driver/package.sh'
+[13.877s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_driver/share/tm_driver/package.bash'
+[13.878s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/tm_driver/share/tm_driver/package.zsh'
+[13.879s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/tm_driver/share/colcon-core/packages/tm_driver)
+[13.917s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(demo)
+[13.952s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/demo' for CMake module files
+[13.954s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/demo' for CMake config files
+[13.954s] Level 1:colcon.colcon_core.shell:create_environment_hook('demo', 'cmake_prefix_path')
+[13.988s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/demo/share/demo/hook/cmake_prefix_path.ps1'
+[13.989s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/demo/share/demo/hook/cmake_prefix_path.dsv'
+[13.990s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/demo/share/demo/hook/cmake_prefix_path.sh'
+[13.991s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/demo/lib'
+[13.991s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/demo/bin'
+[13.992s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/demo/lib/pkgconfig/demo.pc'
+[13.992s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/demo/lib/python3.10/site-packages'
+[13.993s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/demo/bin'
+[14.028s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/demo/share/demo/package.ps1'
+[14.029s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/demo/share/demo/package.dsv'
+[14.030s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/demo/share/demo/package.sh'
+[14.031s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/demo/share/demo/package.bash'
+[14.031s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/demo/share/demo/package.zsh'
+[14.032s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/demo/share/colcon-core/packages/demo)
+[14.083s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ui_for_debug_and_demo)
+[14.132s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/ui_for_debug_and_demo' for CMake module files
+[14.133s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/ui_for_debug_and_demo' for CMake config files
+[14.134s] Level 1:colcon.colcon_core.shell:create_environment_hook('ui_for_debug_and_demo', 'cmake_prefix_path')
+[14.173s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/hook/cmake_prefix_path.ps1'
+[14.173s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/hook/cmake_prefix_path.dsv'
+[14.174s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/hook/cmake_prefix_path.sh'
+[14.175s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/ui_for_debug_and_demo/lib'
+[14.176s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/ui_for_debug_and_demo/bin'
+[14.176s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/ui_for_debug_and_demo/lib/pkgconfig/ui_for_debug_and_demo.pc'
+[14.176s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/ui_for_debug_and_demo/lib/python3.10/site-packages'
+[14.177s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/ui_for_debug_and_demo/bin'
+[14.208s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/package.ps1'
+[14.210s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/package.dsv'
+[14.210s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/package.sh'
+[14.211s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/package.bash'
+[14.212s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/ui_for_debug_and_demo/share/ui_for_debug_and_demo/package.zsh'
+[14.212s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/ui_for_debug_and_demo/share/colcon-core/packages/ui_for_debug_and_demo)
+[37.378s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/pick' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[37.442s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/lwenye/tmws/build/pick
+[37.473s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pick)
+[37.474s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lwenye/tmws/build/pick' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/lwenye/tmws/build/pick
+[37.513s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/pick' for CMake module files
+[37.514s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/pick' for CMake config files
+[37.514s] Level 1:colcon.colcon_core.shell:create_environment_hook('pick', 'cmake_prefix_path')
+[37.544s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/pick/share/pick/hook/cmake_prefix_path.ps1'
+[37.545s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/pick/share/pick/hook/cmake_prefix_path.dsv'
+[37.546s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/pick/share/pick/hook/cmake_prefix_path.sh'
+[37.547s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/pick/lib'
+[37.547s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/pick/bin'
+[37.547s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/pick/lib/pkgconfig/pick.pc'
+[37.547s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/pick/lib/python3.10/site-packages'
+[37.548s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/pick/bin'
+[37.578s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/pick/share/pick/package.ps1'
+[37.579s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/pick/share/pick/package.dsv'
+[37.580s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/pick/share/pick/package.sh'
+[37.581s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/pick/share/pick/package.bash'
+[37.581s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/pick/share/pick/package.zsh'
+[37.582s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/pick/share/colcon-core/packages/pick)
+[37.668s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pick)
+[37.697s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/pick' for CMake module files
+[37.698s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/pick' for CMake config files
+[37.698s] Level 1:colcon.colcon_core.shell:create_environment_hook('pick', 'cmake_prefix_path')
+[37.726s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/pick/share/pick/hook/cmake_prefix_path.ps1'
+[37.727s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lwenye/tmws/install/pick/share/pick/hook/cmake_prefix_path.dsv'
+[37.728s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lwenye/tmws/install/pick/share/pick/hook/cmake_prefix_path.sh'
+[37.729s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/pick/lib'
+[37.729s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/pick/bin'
+[37.729s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/pick/lib/pkgconfig/pick.pc'
+[37.729s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/pick/lib/python3.10/site-packages'
+[37.730s] Level 1:colcon.colcon_core.environment:checking '/home/lwenye/tmws/install/pick/bin'
+[37.760s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/pick/share/pick/package.ps1'
+[37.760s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lwenye/tmws/install/pick/share/pick/package.dsv'
+[37.761s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/pick/share/pick/package.sh'
+[37.762s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/pick/share/pick/package.bash'
+[37.762s] INFO:colcon.colcon_core.shell:Creating package script '/home/lwenye/tmws/install/pick/share/pick/package.zsh'
+[37.763s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lwenye/tmws/install/pick/share/colcon-core/packages/pick)
+[37.763s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[37.764s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[37.764s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[37.764s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[37.819s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[37.819s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[37.819s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[37.840s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[37.865s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lwenye/tmws/install/local_setup.ps1'
+[37.866s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lwenye/tmws/install/_local_setup_util_ps1.py'
+[37.869s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lwenye/tmws/install/setup.ps1'
+[37.899s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lwenye/tmws/install/local_setup.sh'
+[37.900s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lwenye/tmws/install/_local_setup_util_sh.py'
+[37.900s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lwenye/tmws/install/setup.sh'
+[37.933s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lwenye/tmws/install/local_setup.bash'
+[37.934s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lwenye/tmws/install/setup.bash'
+[37.966s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lwenye/tmws/install/local_setup.zsh'
+[37.967s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lwenye/tmws/install/setup.zsh'

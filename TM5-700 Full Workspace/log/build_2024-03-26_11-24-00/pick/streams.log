@@ -1,0 +1,63 @@
+[0.589s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.766s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.861s] [ 25%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[0.896s] [ 75%] Built target server
+[4.392s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[4.392s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:388:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kdepth_val[m[K’ is not captured
+[4.392s]   388 |                     [01;31m[Kdepth_val[m[K = (*depth / 1000.0);
+[4.392s]       |                     [01;31m[K^~~~~~~~~[m[K
+[4.392s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:380:104:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[4.392s]   380 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth[01;36m[K][m[K {
+[4.392s]       |                                                                                                        [01;36m[K^[m[K
+[4.392s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:369:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat depth_val[m[K’ declared here
+[4.392s]   369 |     float [01;36m[Kdepth_val[m[K = 0;
+[4.392s]       |           [01;36m[K^~~~~~~~~[m[K
+[4.392s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:389:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kdistance_to_ground[m[K’ is not captured
+[4.392s]   389 |                     [01;31m[Kdistance_to_ground[m[K = (depth_val * multiplier) - 0.01;
+[4.393s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[4.393s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:380:104:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[4.393s]   380 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth[01;36m[K][m[K {
+[4.393s]       |                                                                                                        [01;36m[K^[m[K
+[4.393s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:371:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat distance_to_ground[m[K’ declared here
+[4.393s]   371 |     float [01;36m[Kdistance_to_ground[m[K = 0;
+[4.393s]       |           [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[4.393s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:389:43:[m[K [01;31m[Kerror: [m[K‘[01m[Kdepth_val[m[K’ is not captured
+[4.393s]   389 |                     distance_to_ground = ([01;31m[Kdepth_val[m[K * multiplier) - 0.01;
+[4.393s]       |                                           [01;31m[K^~~~~~~~~[m[K
+[4.394s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:380:104:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[4.394s]   380 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth[01;36m[K][m[K {
+[4.394s]       |                                                                                                        [01;36m[K^[m[K
+[4.394s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:369:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat depth_val[m[K’ declared here
+[4.394s]   369 |     float [01;36m[Kdepth_val[m[K = 0;
+[4.394s]       |           [01;36m[K^~~~~~~~~[m[K
+[4.394s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:389:55:[m[K [01;31m[Kerror: [m[K‘[01m[Kmultiplier[m[K’ is not captured
+[4.394s]   389 |                     distance_to_ground = (depth_val * [01;31m[Kmultiplier[m[K) - 0.01;
+[4.394s]       |                                                       [01;31m[K^~~~~~~~~~[m[K
+[4.394s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:380:104:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[4.395s]   380 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth[01;36m[K][m[K {
+[4.395s]       |                                                                                                        [01;36m[K^[m[K
+[4.395s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:370:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat multiplier[m[K’ declared here
+[4.395s]   370 |     float [01;36m[Kmultiplier[m[K = 0.7305;
+[4.395s]       |           [01;36m[K^~~~~~~~~~[m[K
+[4.395s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:390:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kdistance_to_ground[m[K’ is not captured
+[4.395s]   390 |                     *z = *z - [01;31m[Kdistance_to_ground[m[K;
+[4.395s]       |                               [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[4.395s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:380:104:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[4.395s]   380 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth[01;36m[K][m[K {
+[4.395s]       |                                                                                                        [01;36m[K^[m[K
+[4.396s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:371:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat distance_to_ground[m[K’ declared here
+[4.396s]   371 |     float [01;36m[Kdistance_to_ground[m[K = 0;
+[4.396s]       |           [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[4.396s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:400:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kdistance_to_ground[m[K’ is not captured
+[4.396s]   400 |                     *z = *z - [01;31m[Kdistance_to_ground[m[K;
+[4.396s]       |                               [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[4.396s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:380:104:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[4.396s]   380 |             add_service_call([msg, node, moveClient, IOClient, listenClient, x, y, z, rx, ry, rz, depth[01;36m[K][m[K {
+[4.396s]       |                                                                                                        [01;36m[K^[m[K
+[4.396s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:371:11:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat distance_to_ground[m[K’ declared here
+[4.396s]   371 |     float [01;36m[Kdistance_to_ground[m[K = 0;
+[4.397s]       |           [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[10.804s] gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+[10.804s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+[10.804s] gmake: *** [Makefile:146: all] Error 2
+[10.807s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/trajectory_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/std_srvs:/home/lwenye/tmws/install/shape_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/sensor_msgs:/home/lwenye/tmws/install/nav_msgs:/home/lwenye/tmws/install/diagnostic_msgs:/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/actionlib_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/trajectory_msgs/lib:/home/lwenye/tmws/install/std_srvs/lib:/home/lwenye/tmws/install/shape_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/sensor_msgs/lib:/home/lwenye/tmws/install/nav_msgs/lib:/home/lwenye/tmws/install/diagnostic_msgs/lib:/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/actionlib_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

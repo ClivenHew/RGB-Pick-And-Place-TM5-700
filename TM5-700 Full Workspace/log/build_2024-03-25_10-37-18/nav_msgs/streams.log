@@ -1,0 +1,480 @@
+[0.385s] Invoking command in '/home/lwenye/tmws/build/nav_msgs': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/lwenye/tmws/install/std_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/lwenye/tmws/src/common_interfaces/nav_msgs -DCMAKE_INSTALL_PREFIX=/home/lwenye/tmws/install/nav_msgs
+[0.544s] -- The C compiler identification is GNU 11.4.0
+[0.722s] -- The CXX compiler identification is GNU 11.4.0
+[0.740s] -- Detecting C compiler ABI info
+[0.928s] -- Detecting C compiler ABI info - done
+[0.951s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.951s] -- Detecting C compile features
+[0.952s] -- Detecting C compile features - done
+[0.959s] -- Detecting CXX compiler ABI info
+[1.186s] -- Detecting CXX compiler ABI info - done
+[1.211s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.211s] -- Detecting CXX compile features
+[1.214s] -- Detecting CXX compile features - done
+[1.223s] -- Found ament_cmake: 1.3.7 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.825s] -- Found Python3: /usr/bin/python3.10 (found version "3.10.12") found components: Interpreter 
+[2.167s] -- Found builtin_interfaces: 1.2.1 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[2.311s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.337s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.372s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.430s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.514s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.582s] -- Found geometry_msgs: 5.3.0 (/home/lwenye/tmws/install/geometry_msgs/share/geometry_msgs/cmake)
+[2.952s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[4.252s] -- Found ament_cmake_cppcheck: 0.12.10 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)
+[4.260s] -- Found ament_cmake_cpplint: 0.12.10 (/opt/ros/humble/share/ament_cmake_cpplint/cmake)
+[4.274s] -- Found ament_cmake_uncrustify: 0.12.10 (/opt/ros/humble/share/ament_cmake_uncrustify/cmake)
+[4.291s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[5.708s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.321s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.415s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[6.425s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[6.535s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[6.535s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[6.535s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[6.536s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[6.692s] -- Found PythonExtra: .so  
+[6.960s] -- Found ament_cmake_flake8: 0.12.10 (/opt/ros/humble/share/ament_cmake_flake8/cmake)
+[6.972s] -- Found ament_cmake_pep257: 0.12.10 (/opt/ros/humble/share/ament_cmake_pep257/cmake)
+[7.008s] -- Configuring done
+[7.226s] -- Generating done
+[7.237s] -- Build files have been written to: /home/lwenye/tmws/build/nav_msgs
+[7.326s] Invoked command in '/home/lwenye/tmws/build/nav_msgs' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/lwenye/tmws/install/std_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/lwenye/tmws/src/common_interfaces/nav_msgs -DCMAKE_INSTALL_PREFIX=/home/lwenye/tmws/install/nav_msgs
+[7.330s] Invoking command in '/home/lwenye/tmws/build/nav_msgs': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/lwenye/tmws/install/std_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/nav_msgs -- -j8 -l8
+[7.559s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[7.603s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[7.680s] [  2%] Built target ament_cmake_python_copy_nav_msgs
+[11.540s] running egg_info
+[11.552s] creating nav_msgs.egg-info
+[11.557s] writing nav_msgs.egg-info/PKG-INFO
+[11.558s] writing dependency_links to nav_msgs.egg-info/dependency_links.txt
+[11.558s] writing top-level names to nav_msgs.egg-info/top_level.txt
+[11.559s] writing manifest file 'nav_msgs.egg-info/SOURCES.txt'
+[11.584s] reading manifest file 'nav_msgs.egg-info/SOURCES.txt'
+[11.598s] writing manifest file 'nav_msgs.egg-info/SOURCES.txt'
+[11.913s] [  2%] Built target ament_cmake_python_build_nav_msgs_egg
+[22.650s] [  3%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav_msgs/msg/detail/grid_cells__functions.c.o[0m
+[22.983s] [  4%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav_msgs/msg/detail/path__functions.c.o[0m
+[23.274s] [  5%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav_msgs/srv/detail/load_map__functions.c.o[0m
+[23.617s] [  6%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav_msgs/srv/detail/set_map__functions.c.o[0m
+[24.083s] [  7%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav_msgs/srv/detail/get_plan__functions.c.o[0m
+[24.508s] [  7%] Built target nav_msgs__cpp
+[24.690s] [  8%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav_msgs/srv/detail/get_map__functions.c.o[0m
+[25.240s] [  9%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav_msgs/msg/detail/odometry__functions.c.o[0m
+[25.488s] [ 10%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav_msgs/msg/detail/occupancy_grid__functions.c.o[0m
+[25.777s] [ 11%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_c.dir/rosidl_generator_c/nav_msgs/msg/detail/map_meta_data__functions.c.o[0m
+[26.023s] [ 12%] [32m[1mLinking C shared library libnav_msgs__rosidl_generator_c.so[0m
+[26.300s] [ 12%] Built target nav_msgs__rosidl_generator_c
+[26.364s] [ 13%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[30.931s] [ 14%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav_msgs/msg/detail/grid_cells__type_support.cpp.o[0m
+[32.275s] [ 15%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav_msgs/msg/detail/occupancy_grid__type_support.cpp.o[0m
+[33.545s] [ 16%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav_msgs/msg/detail/odometry__type_support.cpp.o[0m
+[34.739s] [ 17%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav_msgs/msg/detail/path__type_support.cpp.o[0m
+[36.221s] [ 18%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav_msgs/srv/detail/get_map__type_support.cpp.o[0m
+[37.550s] [ 20%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav_msgs/srv/detail/get_plan__type_support.cpp.o[0m
+[38.590s] [ 21%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav_msgs/srv/detail/load_map__type_support.cpp.o[0m
+[39.721s] [ 22%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav_msgs/srv/detail/set_map__type_support.cpp.o[0m
+[40.998s] [ 23%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/nav_msgs/msg/detail/map_meta_data__type_support.cpp.o[0m
+[42.088s] [ 24%] [32m[1mLinking CXX shared library libnav_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[42.388s] [ 24%] Built target nav_msgs__rosidl_typesupport_introspection_cpp
+[42.418s] [ 25%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[45.286s] [ 26%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav_msgs/msg/grid_cells__type_support.cpp.o[0m
+[45.371s] [ 27%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav_msgs/msg/odometry__type_support.cpp.o[0m
+[45.480s] [ 28%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav_msgs/msg/path__type_support.cpp.o[0m
+[45.553s] [ 29%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav_msgs/srv/get_map__type_support.cpp.o[0m
+[45.659s] [ 30%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav_msgs/srv/get_plan__type_support.cpp.o[0m
+[45.764s] [ 31%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav_msgs/srv/load_map__type_support.cpp.o[0m
+[45.881s] [ 32%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav_msgs/srv/set_map__type_support.cpp.o[0m
+[45.978s] [ 33%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav_msgs/msg/occupancy_grid__type_support.cpp.o[0m
+[46.077s] [ 34%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/nav_msgs/msg/map_meta_data__type_support.cpp.o[0m
+[46.160s] [ 35%] [32m[1mLinking CXX shared library libnav_msgs__rosidl_typesupport_c.so[0m
+[46.284s] [ 35%] Built target nav_msgs__rosidl_typesupport_c
+[46.313s] [ 36%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[48.952s] [ 37%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav_msgs/msg/detail/grid_cells__type_support.c.o[0m
+[49.028s] [ 38%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav_msgs/msg/detail/path__type_support.c.o[0m
+[49.107s] [ 40%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav_msgs/srv/detail/get_map__type_support.c.o[0m
+[49.182s] [ 41%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav_msgs/srv/detail/get_plan__type_support.c.o[0m
+[49.260s] [ 42%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav_msgs/srv/detail/load_map__type_support.c.o[0m
+[49.345s] [ 43%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav_msgs/srv/detail/set_map__type_support.c.o[0m
+[49.425s] [ 44%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav_msgs/msg/detail/odometry__type_support.c.o[0m
+[49.505s] [ 45%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav_msgs/msg/detail/occupancy_grid__type_support.c.o[0m
+[49.583s] [ 46%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/nav_msgs/msg/detail/map_meta_data__type_support.c.o[0m
+[49.660s] [ 47%] [32m[1mLinking C shared library libnav_msgs__rosidl_typesupport_introspection_c.so[0m
+[49.731s] [ 47%] Built target nav_msgs__rosidl_typesupport_introspection_c
+[49.752s] [ 48%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[52.353s] [ 49%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav_msgs/msg/detail/grid_cells__type_support_c.cpp.o[0m
+[53.059s] [ 50%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav_msgs/srv/detail/get_map__type_support_c.cpp.o[0m
+[53.817s] [ 51%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav_msgs/srv/detail/get_plan__type_support_c.cpp.o[0m
+[54.500s] [ 52%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav_msgs/srv/detail/load_map__type_support_c.cpp.o[0m
+[55.297s] [ 53%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav_msgs/srv/detail/set_map__type_support_c.cpp.o[0m
+[56.065s] [ 54%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav_msgs/msg/detail/path__type_support_c.cpp.o[0m
+[56.856s] [ 55%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav_msgs/msg/detail/odometry__type_support_c.cpp.o[0m
+[57.763s] [ 56%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav_msgs/msg/detail/occupancy_grid__type_support_c.cpp.o[0m
+[58.499s] [ 57%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/nav_msgs/msg/detail/map_meta_data__type_support_c.cpp.o[0m
+[59.282s] [ 58%] [32m[1mLinking CXX shared library libnav_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[59.476s] [ 58%] Built target nav_msgs__rosidl_typesupport_fastrtps_c
+[59.506s] [ 60%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[62.106s] [ 61%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav_msgs/msg/detail/dds_fastrtps/grid_cells__type_support.cpp.o[0m
+[62.881s] [ 62%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav_msgs/srv/detail/dds_fastrtps/get_plan__type_support.cpp.o[0m
+[63.747s] [ 63%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav_msgs/srv/detail/dds_fastrtps/load_map__type_support.cpp.o[0m
+[64.520s] [ 64%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav_msgs/srv/detail/dds_fastrtps/set_map__type_support.cpp.o[0m
+[65.322s] [ 65%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav_msgs/srv/detail/dds_fastrtps/get_map__type_support.cpp.o[0m
+[66.039s] [ 66%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav_msgs/msg/detail/dds_fastrtps/path__type_support.cpp.o[0m
+[66.872s] [ 67%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav_msgs/msg/detail/dds_fastrtps/odometry__type_support.cpp.o[0m
+[67.646s] [ 68%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav_msgs/msg/detail/dds_fastrtps/occupancy_grid__type_support.cpp.o[0m
+[68.528s] [ 69%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/nav_msgs/msg/detail/dds_fastrtps/map_meta_data__type_support.cpp.o[0m
+[69.236s] [ 70%] [32m[1mLinking CXX shared library libnav_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[69.413s] [ 70%] Built target nav_msgs__rosidl_typesupport_fastrtps_cpp
+[69.431s] [ 71%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[71.115s] [ 72%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav_msgs/msg/grid_cells__type_support.cpp.o[0m
+[71.624s] [ 73%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav_msgs/srv/load_map__type_support.cpp.o[0m
+[72.105s] [ 74%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav_msgs/srv/set_map__type_support.cpp.o[0m
+[72.619s] [ 75%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav_msgs/srv/get_plan__type_support.cpp.o[0m
+[73.104s] [ 76%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav_msgs/srv/get_map__type_support.cpp.o[0m
+[73.621s] [ 77%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav_msgs/msg/path__type_support.cpp.o[0m
+[74.114s] [ 78%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav_msgs/msg/odometry__type_support.cpp.o[0m
+[74.586s] [ 80%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav_msgs/msg/occupancy_grid__type_support.cpp.o[0m
+[75.072s] [ 81%] [32mBuilding CXX object CMakeFiles/nav_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/nav_msgs/msg/map_meta_data__type_support.cpp.o[0m
+[75.540s] [ 82%] [32m[1mLinking CXX shared library libnav_msgs__rosidl_typesupport_cpp.so[0m
+[75.631s] [ 82%] Built target nav_msgs__rosidl_typesupport_cpp
+[75.669s] [ 82%] Built target nav_msgs
+[75.710s] [ 83%] [34m[1mGenerating Python code for ROS interfaces[0m
+[80.419s] [ 83%] Built target nav_msgs__py
+[80.479s] [ 84%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav_msgs/msg/_grid_cells_s.c.o[0m
+[80.483s] [ 85%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav_msgs/msg/_occupancy_grid_s.c.o[0m
+[80.506s] [ 86%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav_msgs/msg/_map_meta_data_s.c.o[0m
+[80.851s] [ 87%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav_msgs/srv/_load_map_s.c.o[0m
+[80.851s] [ 88%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav_msgs/srv/_set_map_s.c.o[0m
+[80.929s] [ 89%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav_msgs/srv/_get_plan_s.c.o[0m
+[81.213s] [ 90%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav_msgs/srv/_get_map_s.c.o[0m
+[81.231s] [ 91%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav_msgs/msg/_path_s.c.o[0m
+[81.308s] [ 92%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_generator_py.dir/rosidl_generator_py/nav_msgs/msg/_odometry_s.c.o[0m
+[81.651s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/nav_msgs/libnav_msgs__rosidl_generator_py.so[0m
+[81.788s] [ 93%] Built target nav_msgs__rosidl_generator_py
+[81.838s] [ 94%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/nav_msgs/_nav_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[82.265s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/nav_msgs/nav_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[82.360s] [ 95%] Built target nav_msgs__rosidl_typesupport_fastrtps_c__pyext
+[82.412s] [ 96%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/nav_msgs/_nav_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[82.736s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/nav_msgs/nav_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[82.838s] [ 97%] Built target nav_msgs__rosidl_typesupport_c__pyext
+[82.883s] [ 98%] [32mBuilding C object CMakeFiles/nav_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/nav_msgs/_nav_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[83.203s] [100%] [32m[1mLinking C shared library rosidl_generator_py/nav_msgs/nav_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[83.297s] [100%] Built target nav_msgs__rosidl_typesupport_introspection_c__pyext
+[83.326s] Invoked command in '/home/lwenye/tmws/build/nav_msgs' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/lwenye/tmws/install/std_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/nav_msgs -- -j8 -l8
+[83.846s] Invoking command in '/home/lwenye/tmws/build/nav_msgs': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/lwenye/tmws/install/std_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/nav_msgs
+[83.862s] -- Install configuration: ""
+[83.862s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/ament_index/resource_index/rosidl_interfaces/nav_msgs
+[83.863s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs
+[83.863s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv
+[83.863s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/get_map.h
+[83.864s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/load_map.h
+[83.864s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/get_plan.h
+[83.864s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/set_map.h
+[83.864s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail
+[83.865s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_plan__struct.h
+[83.865s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/load_map__struct.h
+[83.865s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_map__functions.h
+[83.866s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_plan__functions.h
+[83.866s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/set_map__struct.h
+[83.866s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/load_map__functions.c
+[83.866s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/load_map__functions.h
+[83.867s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_plan__type_support.h
+[83.867s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_plan__functions.c
+[83.867s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/set_map__functions.h
+[83.868s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/set_map__functions.c
+[83.868s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_map__struct.h
+[83.868s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/set_map__type_support.h
+[83.868s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/load_map__type_support.h
+[83.869s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_map__type_support.h
+[83.869s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_map__functions.c
+[83.869s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg
+[83.870s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/path.h
+[83.870s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/grid_cells.h
+[83.870s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/rosidl_generator_c__visibility_control.h
+[83.871s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/occupancy_grid.h
+[83.871s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/map_meta_data.h
+[83.872s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/odometry.h
+[83.872s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail
+[83.872s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/grid_cells__functions.h
+[83.872s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/path__functions.h
+[83.873s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/map_meta_data__type_support.h
+[83.873s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/occupancy_grid__functions.h
+[83.873s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/grid_cells__struct.h
+[83.873s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/map_meta_data__functions.c
+[83.874s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/map_meta_data__struct.h
+[83.874s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/occupancy_grid__functions.c
+[83.874s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/map_meta_data__functions.h
+[83.875s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/odometry__type_support.h
+[83.876s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/occupancy_grid__struct.h
+[83.877s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/odometry__functions.h
+[83.877s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/path__functions.c
+[83.877s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/path__type_support.h
+[83.877s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/grid_cells__type_support.h
+[83.877s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/odometry__struct.h
+[83.878s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/grid_cells__functions.c
+[83.878s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/occupancy_grid__type_support.h
+[83.878s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/path__struct.h
+[83.878s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/odometry__functions.c
+[83.879s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/environment/library_path.sh
+[83.879s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/environment/library_path.dsv
+[83.879s] -- Installing: /home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_generator_c.so
+[83.880s] -- Set runtime path of "/home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_generator_c.so" to ""
+[83.880s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs
+[83.881s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv
+[83.881s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail
+[83.881s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_plan__rosidl_typesupport_fastrtps_c.h
+[83.882s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/load_map__rosidl_typesupport_fastrtps_c.h
+[83.882s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_map__rosidl_typesupport_fastrtps_c.h
+[83.882s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/set_map__rosidl_typesupport_fastrtps_c.h
+[83.883s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg
+[83.883s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[83.883s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail
+[83.883s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/path__rosidl_typesupport_fastrtps_c.h
+[83.884s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/occupancy_grid__rosidl_typesupport_fastrtps_c.h
+[83.884s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/map_meta_data__rosidl_typesupport_fastrtps_c.h
+[83.884s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/grid_cells__rosidl_typesupport_fastrtps_c.h
+[83.885s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/odometry__rosidl_typesupport_fastrtps_c.h
+[83.885s] -- Installing: /home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_typesupport_fastrtps_c.so
+[83.885s] -- Set runtime path of "/home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[83.886s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs
+[83.886s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv
+[83.886s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/load_map.hpp
+[83.886s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/get_map.hpp
+[83.886s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/get_plan.hpp
+[83.887s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/set_map.hpp
+[83.887s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail
+[83.887s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/set_map__traits.hpp
+[83.888s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_map__struct.hpp
+[83.888s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/load_map__struct.hpp
+[83.888s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_map__traits.hpp
+[83.889s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_map__builder.hpp
+[83.889s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_plan__builder.hpp
+[83.889s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_plan__struct.hpp
+[83.890s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/load_map__builder.hpp
+[83.890s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/set_map__builder.hpp
+[83.890s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/set_map__struct.hpp
+[83.891s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/load_map__traits.hpp
+[83.891s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_plan__traits.hpp
+[83.891s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg
+[83.891s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/grid_cells.hpp
+[83.892s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/path.hpp
+[83.892s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/map_meta_data.hpp
+[83.892s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/odometry.hpp
+[83.893s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/occupancy_grid.hpp
+[83.893s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail
+[83.893s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/path__builder.hpp
+[83.894s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/odometry__builder.hpp
+[83.895s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/grid_cells__traits.hpp
+[83.895s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/odometry__struct.hpp
+[83.895s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/occupancy_grid__struct.hpp
+[83.896s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/path__traits.hpp
+[83.896s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/grid_cells__builder.hpp
+[83.896s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/odometry__traits.hpp
+[83.897s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/occupancy_grid__traits.hpp
+[83.897s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/occupancy_grid__builder.hpp
+[83.897s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/map_meta_data__struct.hpp
+[83.898s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/map_meta_data__builder.hpp
+[83.898s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/map_meta_data__traits.hpp
+[83.898s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/grid_cells__struct.hpp
+[83.898s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/path__struct.hpp
+[83.899s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs
+[83.899s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv
+[83.899s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail
+[83.900s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/load_map__rosidl_typesupport_fastrtps_cpp.hpp
+[83.900s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/dds_fastrtps
+[83.900s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_map__rosidl_typesupport_fastrtps_cpp.hpp
+[83.901s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/set_map__rosidl_typesupport_fastrtps_cpp.hpp
+[83.901s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_plan__rosidl_typesupport_fastrtps_cpp.hpp
+[83.901s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg
+[83.901s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[83.901s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail
+[83.901s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/odometry__rosidl_typesupport_fastrtps_cpp.hpp
+[83.902s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/dds_fastrtps
+[83.902s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/grid_cells__rosidl_typesupport_fastrtps_cpp.hpp
+[83.902s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/occupancy_grid__rosidl_typesupport_fastrtps_cpp.hpp
+[83.902s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/map_meta_data__rosidl_typesupport_fastrtps_cpp.hpp
+[83.902s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/path__rosidl_typesupport_fastrtps_cpp.hpp
+[83.905s] -- Installing: /home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_typesupport_fastrtps_cpp.so
+[83.905s] -- Set runtime path of "/home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[83.906s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs
+[83.906s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv
+[83.906s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail
+[83.907s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_map__type_support.c
+[83.907s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/load_map__type_support.c
+[83.908s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/load_map__rosidl_typesupport_introspection_c.h
+[83.908s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_map__rosidl_typesupport_introspection_c.h
+[83.909s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_plan__type_support.c
+[83.909s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/set_map__rosidl_typesupport_introspection_c.h
+[83.910s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/set_map__type_support.c
+[83.911s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_plan__rosidl_typesupport_introspection_c.h
+[83.911s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg
+[83.911s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[83.912s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail
+[83.912s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/odometry__rosidl_typesupport_introspection_c.h
+[83.912s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/path__rosidl_typesupport_introspection_c.h
+[83.912s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/path__type_support.c
+[83.913s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/occupancy_grid__rosidl_typesupport_introspection_c.h
+[83.913s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/map_meta_data__type_support.c
+[83.913s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/occupancy_grid__type_support.c
+[83.913s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/map_meta_data__rosidl_typesupport_introspection_c.h
+[83.913s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/odometry__type_support.c
+[83.914s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/grid_cells__rosidl_typesupport_introspection_c.h
+[83.914s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/grid_cells__type_support.c
+[83.914s] -- Installing: /home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_typesupport_introspection_c.so
+[83.914s] -- Set runtime path of "/home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_typesupport_introspection_c.so" to ""
+[83.915s] -- Installing: /home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_typesupport_c.so
+[83.915s] -- Set runtime path of "/home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_typesupport_c.so" to ""
+[83.915s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs
+[83.915s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv
+[83.916s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail
+[83.916s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/load_map__type_support.cpp
+[83.916s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_plan__rosidl_typesupport_introspection_cpp.hpp
+[83.916s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/load_map__rosidl_typesupport_introspection_cpp.hpp
+[83.917s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_plan__type_support.cpp
+[83.917s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_map__type_support.cpp
+[83.917s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/set_map__rosidl_typesupport_introspection_cpp.hpp
+[83.917s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/get_map__rosidl_typesupport_introspection_cpp.hpp
+[83.918s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/srv/detail/set_map__type_support.cpp
+[83.918s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg
+[83.918s] -- Up-to-date: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail
+[83.918s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/grid_cells__type_support.cpp
+[83.919s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/path__rosidl_typesupport_introspection_cpp.hpp
+[83.919s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/path__type_support.cpp
+[83.919s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/odometry__type_support.cpp
+[83.919s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/map_meta_data__type_support.cpp
+[83.926s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/occupancy_grid__rosidl_typesupport_introspection_cpp.hpp
+[83.927s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/occupancy_grid__type_support.cpp
+[83.928s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/grid_cells__rosidl_typesupport_introspection_cpp.hpp
+[83.928s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/odometry__rosidl_typesupport_introspection_cpp.hpp
+[83.928s] -- Installing: /home/lwenye/tmws/install/nav_msgs/include/nav_msgs/nav_msgs/msg/detail/map_meta_data__rosidl_typesupport_introspection_cpp.hpp
+[83.928s] -- Installing: /home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_typesupport_introspection_cpp.so
+[83.928s] -- Set runtime path of "/home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[83.929s] -- Installing: /home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_typesupport_cpp.so
+[83.929s] -- Set runtime path of "/home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_typesupport_cpp.so" to ""
+[83.929s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/environment/pythonpath.sh
+[83.929s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/environment/pythonpath.dsv
+[83.929s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs-5.3.0-py3.10.egg-info
+[83.930s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs-5.3.0-py3.10.egg-info/PKG-INFO
+[83.930s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs-5.3.0-py3.10.egg-info/SOURCES.txt
+[83.930s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs-5.3.0-py3.10.egg-info/top_level.txt
+[83.930s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs-5.3.0-py3.10.egg-info/dependency_links.txt
+[83.931s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs
+[83.931s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/nav_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[83.931s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/_nav_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[83.931s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/__init__.py
+[83.932s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/_nav_msgs_s.ep.rosidl_typesupport_c.c
+[83.932s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/_nav_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[83.932s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/libnav_msgs__rosidl_generator_py.so
+[83.932s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv
+[83.932s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv/_load_map_s.c
+[83.933s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv/__init__.py
+[83.933s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv/_get_plan.py
+[83.933s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv/_get_map_s.c
+[83.933s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv/_get_map.py
+[83.933s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv/_load_map.py
+[83.933s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv/_set_map_s.c
+[83.934s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv/_get_plan_s.c
+[83.934s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv/_set_map.py
+[83.934s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg
+[83.934s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/_path.py
+[83.934s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/_map_meta_data_s.c
+[83.934s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/__init__.py
+[83.935s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/_odometry_s.c
+[83.935s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/_grid_cells.py
+[83.935s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/_occupancy_grid.py
+[83.935s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/_grid_cells_s.c
+[83.935s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/_path_s.c
+[83.935s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/_odometry.py
+[83.936s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/_map_meta_data.py
+[83.936s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/_occupancy_grid_s.c
+[83.936s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/nav_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[83.938s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/nav_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[84.054s] Listing '/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs'...
+[84.054s] Compiling '/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/__init__.py'...
+[84.055s] Listing '/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg'...
+[84.055s] Compiling '/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/__init__.py'...
+[84.055s] Compiling '/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/_grid_cells.py'...
+[84.055s] Compiling '/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/_map_meta_data.py'...
+[84.056s] Compiling '/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/_occupancy_grid.py'...
+[84.056s] Compiling '/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/_odometry.py'...
+[84.056s] Compiling '/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/msg/_path.py'...
+[84.062s] Listing '/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv'...
+[84.063s] Compiling '/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv/__init__.py'...
+[84.063s] Compiling '/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv/_get_map.py'...
+[84.063s] Compiling '/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv/_get_plan.py'...
+[84.063s] Compiling '/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv/_load_map.py'...
+[84.063s] Compiling '/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/srv/_set_map.py'...
+[84.065s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/nav_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[84.066s] -- Set runtime path of "/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/nav_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[84.066s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/nav_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[84.067s] -- Set runtime path of "/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/nav_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[84.067s] -- Installing: /home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/nav_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[84.068s] -- Set runtime path of "/home/lwenye/tmws/install/nav_msgs/local/lib/python3.10/dist-packages/nav_msgs/nav_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[84.068s] -- Installing: /home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_generator_py.so
+[84.069s] -- Set runtime path of "/home/lwenye/tmws/install/nav_msgs/lib/libnav_msgs__rosidl_generator_py.so" to ""
+[84.070s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/msg/GridCells.idl
+[84.070s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/msg/MapMetaData.idl
+[84.071s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/msg/OccupancyGrid.idl
+[84.071s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/msg/Odometry.idl
+[84.071s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/msg/Path.idl
+[84.071s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/GetMap.idl
+[84.073s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/GetPlan.idl
+[84.073s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/LoadMap.idl
+[84.073s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/SetMap.idl
+[84.074s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/msg/GridCells.msg
+[84.074s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/msg/MapMetaData.msg
+[84.075s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/msg/OccupancyGrid.msg
+[84.075s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/msg/Odometry.msg
+[84.075s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/msg/Path.msg
+[84.076s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/GetMap.srv
+[84.076s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/GetMap_Request.msg
+[84.076s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/GetMap_Response.msg
+[84.077s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/GetPlan.srv
+[84.078s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/GetPlan_Request.msg
+[84.079s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/GetPlan_Response.msg
+[84.079s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/LoadMap.srv
+[84.080s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/LoadMap_Request.msg
+[84.080s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/LoadMap_Response.msg
+[84.080s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/SetMap.srv
+[84.080s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/SetMap_Request.msg
+[84.081s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/srv/SetMap_Response.msg
+[84.082s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/ament_index/resource_index/package_run_dependencies/nav_msgs
+[84.082s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/ament_index/resource_index/parent_prefix_path/nav_msgs
+[84.082s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/environment/ament_prefix_path.sh
+[84.082s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/environment/ament_prefix_path.dsv
+[84.083s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/environment/path.sh
+[84.083s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/environment/path.dsv
+[84.083s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/local_setup.bash
+[84.084s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/local_setup.sh
+[84.084s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/local_setup.zsh
+[84.084s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/local_setup.dsv
+[84.089s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/package.dsv
+[84.089s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/ament_index/resource_index/packages/nav_msgs
+[84.090s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/export_nav_msgs__rosidl_generator_cExport.cmake
+[84.090s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/export_nav_msgs__rosidl_generator_cExport-noconfig.cmake
+[84.090s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/export_nav_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[84.091s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/export_nav_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[84.091s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/export_nav_msgs__rosidl_generator_cppExport.cmake
+[84.091s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/export_nav_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[84.091s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/export_nav_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[84.091s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/nav_msgs__rosidl_typesupport_introspection_cExport.cmake
+[84.092s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/nav_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[84.092s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/nav_msgs__rosidl_typesupport_cExport.cmake
+[84.092s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/nav_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[84.092s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/nav_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[84.092s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/nav_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[84.093s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/nav_msgs__rosidl_typesupport_cppExport.cmake
+[84.093s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/nav_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[84.093s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/export_nav_msgs__rosidl_generator_pyExport.cmake
+[84.093s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/export_nav_msgs__rosidl_generator_pyExport-noconfig.cmake
+[84.093s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/rosidl_cmake-extras.cmake
+[84.094s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[84.094s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[84.095s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[84.095s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[84.095s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[84.095s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[84.095s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/nav_msgsConfig.cmake
+[84.096s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/cmake/nav_msgsConfig-version.cmake
+[84.096s] -- Installing: /home/lwenye/tmws/install/nav_msgs/share/nav_msgs/package.xml
+[84.099s] Invoked command in '/home/lwenye/tmws/build/nav_msgs' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/geometry_msgs:/home/lwenye/tmws/install/std_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/geometry_msgs/lib:/home/lwenye/tmws/install/std_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/geometry_msgs/local/lib/python3.10/dist-packages:/home/lwenye/tmws/install/std_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/nav_msgs

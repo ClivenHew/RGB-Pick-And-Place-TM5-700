@@ -1,0 +1,35 @@
+[0.345s] Invoking command in '/home/lwenye/tmws/build/demo': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/demo -- -j8 -l8
+[0.484s] [  3%] [32mBuilding CXX object CMakeFiles/demo_ask_sta.dir/src/demo_ask_sta.cpp.o[0m
+[0.492s] [  7%] [32mBuilding CXX object CMakeFiles/demo_connect_tm.dir/src/demo_connect_tm.cpp.o[0m
+[0.493s] [ 10%] [32mBuilding CXX object CMakeFiles/demo_set_positions.dir/src/demo_set_positions.cpp.o[0m
+[0.507s] [ 14%] [32mBuilding CXX object CMakeFiles/demo_send_script.dir/src/demo_send_script.cpp.o[0m
+[0.526s] [ 17%] [32mBuilding CXX object CMakeFiles/demo_set_event.dir/src/demo_set_event.cpp.o[0m
+[0.526s] [ 21%] [32mBuilding CXX object CMakeFiles/demo_write_item.dir/src/demo_write_item.cpp.o[0m
+[0.532s] [ 25%] [32mBuilding CXX object CMakeFiles/demo_set_io.dir/src/demo_set_io.cpp.o[0m
+[0.543s] [ 28%] [32mBuilding CXX object CMakeFiles/demo_ask_item.dir/src/demo_ask_item.cpp.o[0m
+[18.710s] [ 32%] [32m[1mLinking CXX executable demo_connect_tm[0m
+[19.925s] [ 32%] Built target demo_connect_tm
+[20.573s] [ 35%] [32m[1mLinking CXX executable demo_ask_sta[0m
+[21.276s] [ 35%] Built target demo_ask_sta
+[21.457s] [ 39%] [32m[1mLinking CXX executable demo_send_script[0m
+[22.307s] [ 39%] Built target demo_send_script
+[22.740s] [ 42%] [32m[1mLinking CXX executable demo_ask_item[0m
+[23.178s] [ 42%] Built target demo_ask_item
+[23.733s] [ 46%] [32m[1mLinking CXX executable demo_set_event[0m
+[24.027s] [ 50%] [32m[1mLinking CXX executable demo_set_positions[0m
+[24.273s] [ 53%] [32m[1mLinking CXX executable demo_write_item[0m
+[24.505s] [ 53%] Built target demo_set_event
+[24.558s] [ 53%] Built target demo_set_positions
+[24.865s] [ 53%] Built target demo_write_item
+[25.053s] [ 57%] [32m[1mLinking CXX executable demo_set_io[0m
+[25.542s] [ 57%] Built target demo_set_io
+[25.599s] [ 60%] [32mBuilding CXX object CMakeFiles/demo_leave_listen_node.dir/src/demo_leave_listen_node.cpp.o[0m
+[33.155s] [ 64%] [32m[1mLinking CXX executable demo_leave_listen_node[0m
+[33.365s] [ 64%] Built target demo_leave_listen_node
+[33.400s] [ 67%] [32mBuilding CXX object CMakeFiles/demo_get_svr_response.dir/get_status_demo_src/demo_get_svr_response.cpp.o[0m
+[45.051s] [ 71%] [32m[1mLinking CXX executable demo_get_svr_response[0m
+[45.575s] [ 71%] Built target demo_get_svr_response
+[45.617s] [ 75%] [32mBuilding CXX object CMakeFiles/demo_get_sta_response.dir/get_status_demo_src/demo_get_sta_response.cpp.o[0m
+[45.724s] gmake[2]: *** [CMakeFiles/demo_get_sta_response.dir/build.make:76: CMakeFiles/demo_get_sta_response.dir/get_status_demo_src/demo_get_sta_response.cpp.o] Interrupt
+[45.725s] gmake[1]: *** [CMakeFiles/Makefile2:449: CMakeFiles/demo_get_sta_response.dir/all] Interrupt
+[45.725s] gmake: *** [Makefile:146: all] Interrupt

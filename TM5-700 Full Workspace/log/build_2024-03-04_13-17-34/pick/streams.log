@@ -1,0 +1,62 @@
+[0.290s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.356s] [35m[1mConsolidate compiler generated dependencies of target suction[0m
+[0.408s] [ 25%] Built target server
+[0.413s] [ 50%] Built target pick_place
+[0.413s] [ 62%] [32mBuilding CXX object CMakeFiles/suction.dir/src/suction.cpp.o[0m
+[0.419s] [ 87%] Built target logCheck
+[2.915s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[2.915s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:87:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kclient[m[K’ was not declared in this scope; did you mean ‘[01m[KIOclient[m[K’?
+[2.915s]    87 |     auto command_callback = [node, [01;31m[Kclient[m[K, &last_command](const std_msgs::msg::String::SharedPtr msg) {
+[2.915s]       |                                    [01;31m[K^~~~~~[m[K
+[2.915s]       |                                    [32m[KIOclient[m[K
+[2.917s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:[m[K In lambda function:
+[2.917s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:90:57:[m[K [01;31m[Kerror: [m[K‘[01m[Kclient[m[K’ is not captured
+[2.917s]    90 |             std::thread service_call_thread([msg, node, [01;31m[Kclient[m[K]() {
+[2.917s]       |                                                         [01;31m[K^~~~~~[m[K
+[2.918s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:87:57:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[2.918s]    87 |     auto command_callback = [node, client, &last_command[01;36m[K][m[K(const std_msgs::msg::String::SharedPtr msg) {
+[2.918s]       |                                                         [01;36m[K^[m[K
+[2.918s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:87:36:[m[K [01;36m[Knote: [m[K‘[01m[K<typeprefixerror>client[m[K’ declared here
+[2.918s]    87 |     auto command_callback = [node, [01;36m[Kclient[m[K, &last_command](const std_msgs::msg::String::SharedPtr msg) {
+[2.918s]       |                                    [01;36m[K^~~~~~[m[K
+[2.918s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:[m[K In lambda function:
+[2.918s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:92:29:[m[K [01;31m[Kerror: [m[K‘[01m[KIOclient[m[K’ is not captured
+[2.918s]    92 |                     Suction([01;31m[KIOclient[m[K, true);
+[2.918s]       |                             [01;31m[K^~~~~~~~[m[K
+[2.918s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:90:63:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[2.918s]    90 |             std::thread service_call_thread([msg, node, client[01;36m[K][m[K() {
+[2.919s]       |                                                               [01;36m[K^[m[K
+[2.919s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:82:52:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr IOclient[m[K’ declared here
+[2.919s]    82 |     rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr [01;36m[KIOclient[m[K = node->create_client<tm_msgs::srv::SetIO>("set_io");
+[2.919s]       |                                                    [01;36m[K^~~~~~~~[m[K
+[2.919s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:93:30:[m[K [01;31m[Kerror: [m[K‘[01m[KListenclient[m[K’ is not captured
+[2.919s]    93 |                     send_cmd([01;31m[KListenclient[m[K);
+[2.919s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[2.919s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:90:63:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[2.919s]    90 |             std::thread service_call_thread([msg, node, client[01;36m[K][m[K() {
+[2.919s]       |                                                               [01;36m[K^[m[K
+[2.919s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:83:57:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr Listenclient[m[K’ declared here
+[2.919s]    83 |     rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr [01;36m[KListenclient[m[K = node->create_client<tm_msgs::srv::SendScript>("send_script");
+[2.919s]       |                                                         [01;36m[K^~~~~~~~~~~~[m[K
+[2.919s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:95:29:[m[K [01;31m[Kerror: [m[K‘[01m[KIOclient[m[K’ is not captured
+[2.919s]    95 |                     Suction([01;31m[KIOclient[m[K, false);
+[2.919s]       |                             [01;31m[K^~~~~~~~[m[K
+[2.919s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:90:63:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[2.920s]    90 |             std::thread service_call_thread([msg, node, client[01;36m[K][m[K() {
+[2.920s]       |                                                               [01;36m[K^[m[K
+[2.920s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:82:52:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr IOclient[m[K’ declared here
+[2.920s]    82 |     rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr [01;36m[KIOclient[m[K = node->create_client<tm_msgs::srv::SetIO>("set_io");
+[2.920s]       |                                                    [01;36m[K^~~~~~~~[m[K
+[2.920s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:96:30:[m[K [01;31m[Kerror: [m[K‘[01m[KListenclient[m[K’ is not captured
+[2.920s]    96 |                     send_cmd([01;31m[KListenclient[m[K);
+[2.920s]       |                              [01;31m[K^~~~~~~~~~~~[m[K
+[2.920s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:90:63:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[2.920s]    90 |             std::thread service_call_thread([msg, node, client[01;36m[K][m[K() {
+[2.920s]       |                                                               [01;36m[K^[m[K
+[2.920s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:83:57:[m[K [01;36m[Knote: [m[K‘[01m[Krclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr Listenclient[m[K’ declared here
+[2.920s]    83 |     rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr [01;36m[KListenclient[m[K = node->create_client<tm_msgs::srv::SendScript>("send_script");
+[2.920s]       |                                                         [01;36m[K^~~~~~~~~~~~[m[K
+[5.707s] gmake[2]: *** [CMakeFiles/suction.dir/build.make:76: CMakeFiles/suction.dir/src/suction.cpp.o] Error 1
+[5.707s] gmake[1]: *** [CMakeFiles/Makefile2:195: CMakeFiles/suction.dir/all] Error 2
+[5.708s] gmake: *** [Makefile:146: all] Error 2
+[5.710s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

@@ -1,0 +1,52 @@
+[1.006s] Invoking command in '/home/lwenye/tmws/build/realsense2_description': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/realsense2_description -- -j8 -l8
+[1.110s] Invoked command in '/home/lwenye/tmws/build/realsense2_description' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/lwenye/tmws/build/realsense2_description -- -j8 -l8
+[1.393s] Invoking command in '/home/lwenye/tmws/build/realsense2_description': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/lwenye/tmws/build/realsense2_description
+[1.418s] -- Install configuration: ""
+[1.419s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/launch
+[1.419s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/launch/view_model.launch.py
+[1.419s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/launch/launch_utils.py
+[1.419s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/meshes
+[1.420s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/meshes/d455.stl
+[1.420s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/meshes/d405.stl
+[1.421s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/meshes/plug_collision.stl
+[1.421s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/meshes/plug.stl
+[1.421s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/meshes/d435.dae
+[1.421s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/meshes/d415.stl
+[1.422s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/meshes/l515.dae
+[1.422s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/rviz
+[1.422s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/rviz/urdf.rviz
+[1.422s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf
+[1.422s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/_d405.urdf.xacro
+[1.423s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/_usb_plug.urdf.xacro
+[1.423s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/_materials.urdf.xacro
+[1.423s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/test_d435_multiple_cameras.urdf.xacro
+[1.423s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/test_r410_camera.urdf.xacro
+[1.433s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/test_d455_camera.urdf.xacro
+[1.433s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/test_d435i_camera.urdf.xacro
+[1.434s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/test_r430_camera.urdf.xacro
+[1.434s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/test_d415_camera.urdf.xacro
+[1.434s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/_r430.urdf.xacro
+[1.434s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/test_d405_camera.urdf.xacro
+[1.434s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/_d455.urdf.xacro
+[1.435s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/test_d435_camera.urdf.xacro
+[1.435s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/_d435i_imu_modules.urdf.xacro
+[1.435s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/_d435.urdf.xacro
+[1.435s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/_d435i.urdf.xacro
+[1.436s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/_r410.urdf.xacro
+[1.436s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/urdf/_d415.urdf.xacro
+[1.436s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/ament_index/resource_index/package_run_dependencies/realsense2_description
+[1.436s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/ament_index/resource_index/parent_prefix_path/realsense2_description
+[1.437s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/environment/ament_prefix_path.sh
+[1.437s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/environment/ament_prefix_path.dsv
+[1.437s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/environment/path.sh
+[1.437s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/environment/path.dsv
+[1.438s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/local_setup.bash
+[1.438s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/local_setup.sh
+[1.438s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/local_setup.zsh
+[1.438s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/local_setup.dsv
+[1.438s] -- Installing: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/package.dsv
+[1.438s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/ament_index/resource_index/packages/realsense2_description
+[1.438s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/cmake/realsense2_descriptionConfig.cmake
+[1.439s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/cmake/realsense2_descriptionConfig-version.cmake
+[1.439s] -- Up-to-date: /home/lwenye/tmws/install/realsense2_description/share/realsense2_description/package.xml
+[1.439s] Invoked command in '/home/lwenye/tmws/build/realsense2_description' returned '0': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/realsense2_camera_msgs/lib:/home/lwenye/tmws/install/tm_msgs/lib:/home/lwenye/tmws/install/techman_robot_msgs/lib:/home/lwenye/tmws/install/realsense2_camera/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/lwenye/tmws/build/realsense2_description

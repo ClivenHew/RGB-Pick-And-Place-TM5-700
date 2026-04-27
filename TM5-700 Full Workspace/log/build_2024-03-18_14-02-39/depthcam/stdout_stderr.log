@@ -1,0 +1,40 @@
+running egg_info
+creating ../../build/depthcam/depthcam.egg-info
+writing ../../build/depthcam/depthcam.egg-info/PKG-INFO
+writing dependency_links to ../../build/depthcam/depthcam.egg-info/dependency_links.txt
+writing entry points to ../../build/depthcam/depthcam.egg-info/entry_points.txt
+writing requirements to ../../build/depthcam/depthcam.egg-info/requires.txt
+writing top-level names to ../../build/depthcam/depthcam.egg-info/top_level.txt
+writing manifest file '../../build/depthcam/depthcam.egg-info/SOURCES.txt'
+reading manifest file '../../build/depthcam/depthcam.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/depthcam/depthcam.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/lwenye/tmws/build/depthcam/build
+creating /home/lwenye/tmws/build/depthcam/build/lib
+creating /home/lwenye/tmws/build/depthcam/build/lib/depthcam
+copying depthcam/depth.py -> /home/lwenye/tmws/build/depthcam/build/lib/depthcam
+copying depthcam/__init__.py -> /home/lwenye/tmws/build/depthcam/build/lib/depthcam
+running install
+/usr/lib/python3/dist-packages/setuptools/command/install.py:34: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.
+  warnings.warn(
+running install_lib
+creating /home/lwenye/tmws/install/depthcam/lib/python3.10/site-packages/depthcam
+copying /home/lwenye/tmws/build/depthcam/build/lib/depthcam/depth.py -> /home/lwenye/tmws/install/depthcam/lib/python3.10/site-packages/depthcam
+copying /home/lwenye/tmws/build/depthcam/build/lib/depthcam/__init__.py -> /home/lwenye/tmws/install/depthcam/lib/python3.10/site-packages/depthcam
+byte-compiling /home/lwenye/tmws/install/depthcam/lib/python3.10/site-packages/depthcam/depth.py to depth.cpython-310.pyc
+byte-compiling /home/lwenye/tmws/install/depthcam/lib/python3.10/site-packages/depthcam/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/lwenye/tmws/install/depthcam/share
+creating /home/lwenye/tmws/install/depthcam/share/ament_index
+creating /home/lwenye/tmws/install/depthcam/share/ament_index/resource_index
+creating /home/lwenye/tmws/install/depthcam/share/ament_index/resource_index/packages
+copying resource/depthcam -> /home/lwenye/tmws/install/depthcam/share/ament_index/resource_index/packages
+creating /home/lwenye/tmws/install/depthcam/share/depthcam
+copying package.xml -> /home/lwenye/tmws/install/depthcam/share/depthcam
+running install_egg_info
+Copying ../../build/depthcam/depthcam.egg-info to /home/lwenye/tmws/install/depthcam/lib/python3.10/site-packages/depthcam-0.0.0-py3.10.egg-info
+running install_scripts
+Installing depth script to /home/lwenye/tmws/install/depthcam/lib/depthcam
+writing list of installed files to '/home/lwenye/tmws/build/depthcam/install.log'

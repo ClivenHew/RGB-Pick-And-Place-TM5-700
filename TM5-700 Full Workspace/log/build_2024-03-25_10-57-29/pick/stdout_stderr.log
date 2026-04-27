@@ -1,0 +1,61 @@
+[35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:11:11:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   11 |     float [01;31m[Kz[m[K-axis;
+      |           [01;31m[K^[m[K
+      |            [32m[K;[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:11:12:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K-[m[K’ token
+   11 |     float z[01;31m[K-[m[Kaxis;
+      |            [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:51:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs[m[K’ does not name a type
+   51 |     auto tool_pose_callback = [](const [01;31m[Kgeometry_msgs[m[K::msg::PoseStamped::SharedPtr msg) {
+      |                                        [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:54:6:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+   54 |     }[01;31m[K;[m[K
+      |      [01;31m[K^[m[K
+      |      [32m[K)[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:51:33:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   51 |     auto tool_pose_callback = [][01;36m[K([m[Kconst geometry_msgs::msg::PoseStamped::SharedPtr msg) {
+      |                                 [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:54:6:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K;[m[K’ token
+   54 |     }[01;31m[K;[m[K
+      |      [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:55:52:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs[m[K’ was not declared in this scope
+   55 |     auto tool_callback = node->create_subscription<[01;31m[Kgeometry_msgs[m[K::msg::PoseStamped>("tool_pose", tool_pose_callback);
+      |                                                    [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:55:32:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   55 |     auto tool_callback = node->[01;31m[Kcreate_subscription<geometry_msgs::msg::PoseStamped>[m[K("tool_pose", tool_pose_callback);
+      |                                [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:55:84:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::create_subscription<<expression error> >(const char [10], main(int, char**)::<lambda(int)>&)[m[K’
+   55 | = [01;31m[Knode->create_subscription<geometry_msgs::msg::PoseStamped>("tool_pose", tool_pose_callback)[m[K;
+      |   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1321[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:92:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+   92 | [01;36m[KNode[m[K::create_subscription(
+      | [01;36m[K^~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:92:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:55:84:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   55 | = [01;31m[Knode->create_subscription<geometry_msgs::msg::PoseStamped>("tool_pose", tool_pose_callback)[m[K;
+      |   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:113:59:[m[K [01;31m[Kerror: [m[K‘[01m[Kaxis[m[K’ was not declared in this scope
+  113 |                         std::cout << "Z-Axis: " << flag.z-[01;31m[Kaxis[m[K << std::endl;
+      |                                                           [01;31m[K^~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:134:59:[m[K [01;31m[Kerror: [m[K‘[01m[Kaxis[m[K’ was not declared in this scope
+  134 |                         std::cout << "Z-Axis: " << flag.z-[01;31m[Kaxis[m[K << std::endl;
+      |                                                           [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/server.dir/build.make:76: CMakeFiles/server.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/server.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+[ 75%] [32m[1mLinking CXX executable pick_place[0m
+[ 75%] Built target pick_place
+gmake: *** [Makefile:146: all] Error 2

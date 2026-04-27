@@ -1,0 +1,13 @@
+[35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[ 50%] Built target server
+[ 75%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:400:32:[m[K [01;31m[Kerror: [m[Ktoo few arguments to function ‘[01m[Kbool DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, float*, float*, float*)[m[K’
+  400 |                     [01;31m[KDepthPoint1(moveClient)[m[K;
+      |                     [01;31m[K~~~~~~~~~~~^~~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:6:[m[K [01;36m[Knote: [m[Kdeclared here
+  152 | bool [01;36m[KDepthPoint1[m[K(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, float *x, float *y, float *z) {
+      |      [01;36m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

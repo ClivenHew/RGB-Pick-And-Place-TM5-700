@@ -1,0 +1,3 @@
+gmake[2]: *** [CMakeFiles/robot_ui.dir/build.make:108: CMakeFiles/robot_ui.dir/src/ros_page.cpp.o] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:138: CMakeFiles/robot_ui.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

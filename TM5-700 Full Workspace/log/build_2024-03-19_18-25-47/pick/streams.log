@@ -1,0 +1,14 @@
+[0.263s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.400s] [35m[1mConsolidate compiler generated dependencies of target server[0m
+[0.450s] [ 33%] Built target logCheck
+[0.456s] [ 66%] Built target pick_place
+[0.525s] [ 83%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[4.618s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:[m[K In lambda function:
+[4.618s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/server.cpp:47:66:[m[K [01;31m[Kerror: [m[Kuse of ‘[01m[Khandle_input[m[K’ before deduction of ‘[01m[Kauto[m[K’
+[4.618s]    47 |    input.async_read_some(boost::asio::buffer(input_buffer), [01;31m[Khandle_input[m[K);
+[4.618s]       |                                                             [01;31m[K^~~~~~~~~~~~[m[K
+[4.618s] 
+[7.738s] gmake[2]: *** [CMakeFiles/server.dir/build.make:76: CMakeFiles/server.dir/src/server.cpp.o] Error 1
+[7.738s] gmake[1]: *** [CMakeFiles/Makefile2:141: CMakeFiles/server.dir/all] Error 2
+[7.739s] gmake: *** [Makefile:146: all] Error 2
+[7.741s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

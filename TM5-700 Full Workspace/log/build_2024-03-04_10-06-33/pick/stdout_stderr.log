@@ -1,0 +1,33 @@
+[ 33%] Built target pick_place
+[ 66%] [32mBuilding CXX object CMakeFiles/suction.dir/src/suction.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:88:31:[m[K [01;31m[Kerror: [m[Kinvalid initialization of reference of type ‘[01m[Krclcpp::executors::SingleThreadedExecutor&[m[K’ from expression of type ‘[01m[Krclcpp::executors::MultiThreadedExecutor[m[K’
+   88 |             Suction(IOclient, [01;31m[Kexecutor[m[K, true);
+      |                               [01;31m[K^~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:12:112:[m[K [01;36m[Knote: [m[Kin passing argument 2 of ‘[01m[Kvoid Suction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr, rclcpp::executors::SingleThreadedExecutor&, bool)[m[K’
+   12 | void Suction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr client, [01;36m[Krclcpp::executors::SingleThreadedExecutor& executor[m[K, bool state) {
+      |                                                                     [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:89:22:[m[K [01;31m[Kerror: [m[Kinvalid initialization of reference of type ‘[01m[Krclcpp::executors::SingleThreadedExecutor&[m[K’ from expression of type ‘[01m[Krclcpp::executors::MultiThreadedExecutor[m[K’
+   89 |             send_cmd([01;31m[Kexecutor[m[K, Listenclient);
+      |                      [01;31m[K^~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:48:58:[m[K [01;36m[Knote: [m[Kin passing argument 1 of ‘[01m[Kbool send_cmd(rclcpp::executors::SingleThreadedExecutor&, rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr)[m[K’
+   48 | bool send_cmd([01;36m[Krclcpp::executors::SingleThreadedExecutor& executor[m[K, rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr client){
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:92:31:[m[K [01;31m[Kerror: [m[Kinvalid initialization of reference of type ‘[01m[Krclcpp::executors::SingleThreadedExecutor&[m[K’ from expression of type ‘[01m[Krclcpp::executors::MultiThreadedExecutor[m[K’
+   92 |             Suction(IOclient, [01;31m[Kexecutor[m[K, false);
+      |                               [01;31m[K^~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:12:112:[m[K [01;36m[Knote: [m[Kin passing argument 2 of ‘[01m[Kvoid Suction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr, rclcpp::executors::SingleThreadedExecutor&, bool)[m[K’
+   12 | void Suction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr client, [01;36m[Krclcpp::executors::SingleThreadedExecutor& executor[m[K, bool state) {
+      |                                                                     [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:93:22:[m[K [01;31m[Kerror: [m[Kinvalid initialization of reference of type ‘[01m[Krclcpp::executors::SingleThreadedExecutor&[m[K’ from expression of type ‘[01m[Krclcpp::executors::MultiThreadedExecutor[m[K’
+   93 |             send_cmd([01;31m[Kexecutor[m[K, Listenclient);
+      |                      [01;31m[K^~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:48:58:[m[K [01;36m[Knote: [m[Kin passing argument 1 of ‘[01m[Kbool send_cmd(rclcpp::executors::SingleThreadedExecutor&, rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr)[m[K’
+   48 | bool send_cmd([01;36m[Krclcpp::executors::SingleThreadedExecutor& executor[m[K, rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr client){
+      |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[ 83%] [32m[1mLinking CXX executable server[0m
+[ 83%] Built target server
+gmake[2]: *** [CMakeFiles/suction.dir/build.make:76: CMakeFiles/suction.dir/src/suction.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/suction.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

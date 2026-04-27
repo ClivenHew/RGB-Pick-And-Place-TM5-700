@@ -1,0 +1,20 @@
+[0.339s] Invoking command in '/home/lwenye/tmws/build/pick': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.502s] [35m[1mConsolidate compiler generated dependencies of target server[0m
+[0.513s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.610s] [ 16%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[0.615s] [ 50%] Built target server
+[0.638s] [ 83%] Built target logCheck
+[6.131s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[6.131s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:358:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdepth[m[K’ is not captured
+[6.131s]   358 |         [01;31m[Kdepth[m[K = msg->data;
+[6.131s]       |         [01;31m[K^~~~~[m[K
+[6.131s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:357:28:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.131s]   357 |     auto depth_callback = [[01;36m[K][m[K(const std_msgs::msg::String::SharedPtr msg) -> void {
+[6.131s]       |                            [01;36m[K^[m[K
+[6.132s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:275:17:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::string depth[m[K’ declared here
+[6.132s]   275 |     std::string [01;36m[Kdepth[m[K = "";
+[6.132s]       |                 [01;36m[K^~~~~[m[K
+[12.634s] gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+[12.634s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/pick_place.dir/all] Error 2
+[12.634s] gmake: *** [Makefile:146: all] Error 2
+[12.638s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

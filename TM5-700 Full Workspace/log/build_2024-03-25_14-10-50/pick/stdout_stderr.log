@@ -1,0 +1,49 @@
+[35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[ 75%] Built target server
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:33:[m[K [01;31m[Kerror: [m[K‘[01m[Ktm_driver[m[K’ was not declared in this scope
+  152 | bool DepthPoint1(rclcpp::Client<[01;31m[Ktm_driver[m[K::srv::setPositions>::SharedPtr client, float* x, float* y, float* z) {
+      |                                 [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:61:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  152 | bool DepthPoint1(rclcpp::Client<tm_driver::srv::setPositions[01;31m[K>[m[K::SharedPtr client, float* x, float* y, float* z) {
+      |                                                             [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:33:[m[K [01;31m[Kerror: [m[K‘[01m[Ktm_driver[m[K’ was not declared in this scope
+  152 | bool DepthPoint1(rclcpp::Client<[01;31m[Ktm_driver[m[K::srv::setPositions>::SharedPtr client, float* x, float* y, float* z) {
+      |                                 [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:61:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  152 | bool DepthPoint1(rclcpp::Client<tm_driver::srv::setPositions[01;31m[K>[m[K::SharedPtr client, float* x, float* y, float* z) {
+      |                                                             [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:33:[m[K [01;31m[Kerror: [m[K‘[01m[Ktm_driver[m[K’ was not declared in this scope
+  152 | bool DepthPoint1(rclcpp::Client<[01;31m[Ktm_driver[m[K::srv::setPositions>::SharedPtr client, float* x, float* y, float* z) {
+      |                                 [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:61:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  152 | bool DepthPoint1(rclcpp::Client<tm_driver::srv::setPositions[01;31m[K>[m[K::SharedPtr client, float* x, float* y, float* z) {
+      |                                                             [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:18:[m[K [01;31m[Kerror: [m[Kinvalid template-id
+  152 | bool DepthPoint1([01;31m[Krclcpp[m[K::Client<tm_driver::srv::setPositions>::SharedPtr client, float* x, float* y, float* z) {
+      |                  [01;31m[K^~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:33:[m[K [01;31m[Kerror: [m[K‘[01m[Ktm_driver[m[K’ was not declared in this scope
+  152 | bool DepthPoint1(rclcpp::Client<[01;31m[Ktm_driver[m[K::srv::setPositions>::SharedPtr client, float* x, float* y, float* z) {
+      |                                 [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:26:[m[K [01;31m[Kerror: [m[K‘[01m[Ktemplate<class ServiceT> class rclcpp::Client[m[K’ used without template arguments
+  152 | bool DepthPoint1(rclcpp::[01;31m[KClient[m[K<tm_driver::srv::setPositions>::SharedPtr client, float* x, float* y, float* z) {
+      |                          [01;31m[K^~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:82:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kfloat[m[K’
+  152 | bool DepthPoint1(rclcpp::Client<tm_driver::srv::setPositions>::SharedPtr client, [01;31m[Kfloat[m[K* x, float* y, float* z) {
+      |                                                                                  [01;31m[K^~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:92:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kfloat[m[K’
+  152 | bool DepthPoint1(rclcpp::Client<tm_driver::srv::setPositions>::SharedPtr client, float* x, [01;31m[Kfloat[m[K* y, float* z) {
+      |                                                                                            [01;31m[K^~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:102:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kfloat[m[K’
+  152 | bool DepthPoint1(rclcpp::Client<tm_driver::srv::setPositions>::SharedPtr client, float* x, float* y, [01;31m[Kfloat[m[K* z) {
+      |                                                                                                      [01;31m[K^~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:152:110:[m[K [01;31m[Kerror: [m[Kexpression list treated as compound expression in initializer [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+  152 | bool DepthPoint1(rclcpp::Client<tm_driver::srv::setPositions>::SharedPtr client, float* x, float* y, float* z[01;31m[K)[m[K {
+      |                                                                                                              [01;31m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:398:32:[m[K [01;31m[Kerror: [m[K‘[01m[KDepthPoint1[m[K’ cannot be used as a function
+  398 |                     [01;31m[KDepthPoint1(moveClient, x, y, z)[m[K;
+      |                     [01;31m[K~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

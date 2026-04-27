@@ -1,0 +1,104 @@
+[0.653s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.788s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.846s] [35m[1mConsolidate compiler generated dependencies of target server[0m
+[0.882s] [ 16%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[0.893s] [ 50%] Built target logCheck
+[0.928s] [ 83%] Built target server
+[6.732s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[6.732s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:377:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint1[m[K’ is not captured
+[6.732s]   377 |                     *[01;31m[Kjoint1[m[K = 1.4945;
+[6.732s]       |                      [01;31m[K^~~~~~[m[K
+[6.732s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:369:100:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.733s]   369 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint2, joint3, joint4[01;36m[K][m[K {
+[6.733s]       |                                                                                                    [01;36m[K^[m[K
+[6.733s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:356:13:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble* joint1[m[K’ declared here
+[6.733s]   356 |     double *[01;36m[Kjoint1[m[K = &joint1_val;
+[6.733s]       |             [01;36m[K^~~~~~[m[K
+[6.733s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint5[m[K’ is not captured
+[6.733s]   381 |                     *[01;31m[Kjoint5[m[K = -1.5483;
+[6.733s]       |                      [01;31m[K^~~~~~[m[K
+[6.733s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:369:100:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.733s]   369 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint2, joint3, joint4[01;36m[K][m[K {
+[6.733s]       |                                                                                                    [01;36m[K^[m[K
+[6.734s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:360:13:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble* joint5[m[K’ declared here
+[6.734s]   360 |     double *[01;36m[Kjoint5[m[K = &joint5_val;
+[6.734s]       |             [01;36m[K^~~~~~[m[K
+[6.734s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:382:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint6[m[K’ is not captured
+[6.734s]   382 |                     *[01;31m[Kjoint6[m[K = -0.1449;
+[6.734s]       |                      [01;31m[K^~~~~~[m[K
+[6.734s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:369:100:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.734s]   369 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint2, joint3, joint4[01;36m[K][m[K {
+[6.734s]       |                                                                                                    [01;36m[K^[m[K
+[6.735s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:13:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble* joint6[m[K’ declared here
+[6.735s]   361 |     double *[01;36m[Kjoint6[m[K = &joint6_val;
+[6.735s]       |             [01;36m[K^~~~~~[m[K
+[6.735s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:384:45:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint1[m[K’ is not captured
+[6.735s]   384 |                     DepthPoint1(moveClient, [01;31m[Kjoint1[m[K, joint2, joint3, joint4, joint5, joint6);
+[6.735s]       |                                             [01;31m[K^~~~~~[m[K
+[6.736s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:369:100:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.736s]   369 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint2, joint3, joint4[01;36m[K][m[K {
+[6.736s]       |                                                                                                    [01;36m[K^[m[K
+[6.736s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:356:13:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble* joint1[m[K’ declared here
+[6.736s]   356 |     double *[01;36m[Kjoint1[m[K = &joint1_val;
+[6.736s]       |             [01;36m[K^~~~~~[m[K
+[6.737s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:384:77:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint5[m[K’ is not captured
+[6.737s]   384 |                     DepthPoint1(moveClient, joint1, joint2, joint3, joint4, [01;31m[Kjoint5[m[K, joint6);
+[6.737s]       |                                                                             [01;31m[K^~~~~~[m[K
+[6.737s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:369:100:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.737s]   369 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint2, joint3, joint4[01;36m[K][m[K {
+[6.737s]       |                                                                                                    [01;36m[K^[m[K
+[6.737s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:360:13:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble* joint5[m[K’ declared here
+[6.737s]   360 |     double *[01;36m[Kjoint5[m[K = &joint5_val;
+[6.738s]       |             [01;36m[K^~~~~~[m[K
+[6.738s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:384:85:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint6[m[K’ is not captured
+[6.738s]   384 |                     DepthPoint1(moveClient, joint1, joint2, joint3, joint4, joint5, [01;31m[Kjoint6[m[K);
+[6.738s]       |                                                                                     [01;31m[K^~~~~~[m[K
+[6.738s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:369:100:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.738s]   369 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint2, joint3, joint4[01;36m[K][m[K {
+[6.738s]       |                                                                                                    [01;36m[K^[m[K
+[6.738s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:13:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble* joint6[m[K’ declared here
+[6.738s]   361 |     double *[01;36m[Kjoint6[m[K = &joint6_val;
+[6.738s]       |             [01;36m[K^~~~~~[m[K
+[6.739s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:405:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint1[m[K’ is not captured
+[6.739s]   405 |                     *[01;31m[Kjoint1[m[K -= 0.0004;
+[6.739s]       |                      [01;31m[K^~~~~~[m[K
+[6.739s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:369:100:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.739s]   369 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint2, joint3, joint4[01;36m[K][m[K {
+[6.739s]       |                                                                                                    [01;36m[K^[m[K
+[6.739s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:356:13:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble* joint1[m[K’ declared here
+[6.739s]   356 |     double *[01;36m[Kjoint1[m[K = &joint1_val;
+[6.739s]       |             [01;36m[K^~~~~~[m[K
+[6.739s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:409:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint5[m[K’ is not captured
+[6.739s]   409 |                     *[01;31m[Kjoint5[m[K -= 0.0002;
+[6.740s]       |                      [01;31m[K^~~~~~[m[K
+[6.740s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:369:100:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.740s]   369 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint2, joint3, joint4[01;36m[K][m[K {
+[6.740s]       |                                                                                                    [01;36m[K^[m[K
+[6.740s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:360:13:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble* joint5[m[K’ declared here
+[6.740s]   360 |     double *[01;36m[Kjoint5[m[K = &joint5_val;
+[6.740s]       |             [01;36m[K^~~~~~[m[K
+[6.740s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:410:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint6[m[K’ is not captured
+[6.740s]   410 |                     *[01;31m[Kjoint6[m[K -= 0.0008;
+[6.740s]       |                      [01;31m[K^~~~~~[m[K
+[6.740s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:369:100:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[6.741s]   369 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint2, joint3, joint4[01;36m[K][m[K {
+[6.741s]       |                                                                                                    [01;36m[K^[m[K
+[6.741s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:13:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble* joint6[m[K’ declared here
+[6.741s]   361 |     double *[01;36m[Kjoint6[m[K = &joint6_val;
+[6.741s]       |             [01;36m[K^~~~~~[m[K
+[6.741s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:412:32:[m[K [01;31m[Kerror: [m[Ktoo few arguments to function ‘[01m[Kbool DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, double*, double*, double*, double*, double*, double*)[m[K’
+[6.741s]   412 |                     [01;31m[KDepthPoint1(moveClient, joint2, joint3, joint4)[m[K;
+[6.741s]       |                     [01;31m[K~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.742s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:150:6:[m[K [01;36m[Knote: [m[Kdeclared here
+[6.742s]   150 | bool [01;36m[KDepthPoint1[m[K(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, double* joint1, double* joint2, double* joint3, double* joint4, double* joint5, double* joint6) {
+[6.742s]       |      [01;36m[K^~~~~~~~~~~[m[K
+[6.742s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:424:32:[m[K [01;31m[Kerror: [m[Ktoo few arguments to function ‘[01m[Kbool DepthPoint1(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr, double*, double*, double*, double*, double*, double*)[m[K’
+[6.742s]   424 |                     [01;31m[KDepthPoint1(moveClient, joint2, joint3, joint4)[m[K;
+[6.743s]       |                     [01;31m[K~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.743s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:150:6:[m[K [01;36m[Knote: [m[Kdeclared here
+[6.743s]   150 | bool [01;36m[KDepthPoint1[m[K(rclcpp::Client<tm_msgs::srv::SetPositions>::SharedPtr client, double* joint1, double* joint2, double* joint3, double* joint4, double* joint5, double* joint6) {
+[6.743s]       |      [01;36m[K^~~~~~~~~~~[m[K
+[12.450s] gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+[12.451s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/pick_place.dir/all] Error 2
+[12.451s] gmake: *** [Makefile:146: all] Error 2
+[12.455s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

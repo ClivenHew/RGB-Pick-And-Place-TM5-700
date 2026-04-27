@@ -1,0 +1,4 @@
+source;share/pick/local_setup.bash
+source;share/pick/local_setup.dsv
+source;share/pick/local_setup.sh
+source;share/pick/local_setup.zsh

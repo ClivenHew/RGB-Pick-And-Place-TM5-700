@@ -1,0 +1,3 @@
+[ 16%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[ 50%] Built target logCheck
+[ 83%] Built target pick_place

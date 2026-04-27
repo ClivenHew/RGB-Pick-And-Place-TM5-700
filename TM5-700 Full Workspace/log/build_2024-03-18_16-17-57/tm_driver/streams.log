@@ -1,0 +1,24 @@
+[0.878s] Invoking command in '/home/lwenye/tmws/build/tm_driver': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/tm_driver -- -j8 -l8
+[1.251s] [100%] Built target tm_driver
+[1.328s] Invoked command in '/home/lwenye/tmws/build/tm_driver' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/lwenye/tmws/build/tm_driver -- -j8 -l8
+[1.648s] Invoking command in '/home/lwenye/tmws/build/tm_driver': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/tm_driver
+[1.863s] -- Install configuration: ""
+[1.864s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/lib/tm_driver/tm_driver
+[1.865s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/tm_driver/launch
+[1.865s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/tm_driver/launch/tm_bringup.launch.py
+[1.866s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/ament_index/resource_index/package_run_dependencies/tm_driver
+[1.866s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/ament_index/resource_index/parent_prefix_path/tm_driver
+[1.867s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/tm_driver/environment/ament_prefix_path.sh
+[1.867s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/tm_driver/environment/ament_prefix_path.dsv
+[1.867s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/tm_driver/environment/path.sh
+[1.867s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/tm_driver/environment/path.dsv
+[1.868s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/tm_driver/local_setup.bash
+[1.869s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/tm_driver/local_setup.sh
+[1.869s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/tm_driver/local_setup.zsh
+[1.870s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/tm_driver/local_setup.dsv
+[1.870s] -- Installing: /home/lwenye/tmws/install/tm_driver/share/tm_driver/package.dsv
+[1.871s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/ament_index/resource_index/packages/tm_driver
+[1.871s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/tm_driver/cmake/tm_driverConfig.cmake
+[1.872s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/tm_driver/cmake/tm_driverConfig-version.cmake
+[1.872s] -- Up-to-date: /home/lwenye/tmws/install/tm_driver/share/tm_driver/package.xml
+[2.055s] Invoked command in '/home/lwenye/tmws/build/tm_driver' returned '0': AMENT_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/lwenye/tmws/install/tm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lwenye/tmws/install/tm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/lwenye/tmws/build/tm_driver

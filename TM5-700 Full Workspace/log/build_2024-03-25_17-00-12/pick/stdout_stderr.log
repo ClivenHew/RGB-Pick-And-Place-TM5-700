@@ -1,0 +1,16 @@
+[35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[ 50%] Built target server
+[ 75%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:401:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kdepth[m[K’ is not captured
+  401 |                     float distance = [01;31m[Kdepth[m[K / 1000;
+      |                                      [01;31m[K^~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:391:145:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  391 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, x, y, z, rx, ry, rz[01;36m[K][m[K {
+      |                                                                                                                                                 [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:383:12:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat* depth[m[K’ declared here
+  383 |     float *[01;36m[Kdepth[m[K = &depth_val;
+      |            [01;36m[K^~~~~[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

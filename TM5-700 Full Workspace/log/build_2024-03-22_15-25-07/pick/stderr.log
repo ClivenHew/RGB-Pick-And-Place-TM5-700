@@ -1,0 +1,193 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:389:22:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  389 |                     *[01;31m[Karraycycler[m[K = 0;
+      |                      [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:390:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  390 |                     *joint1 = joint_values[*[01;31m[Karraycycler[m[K][0];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:391:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  391 |                     *joint2 = joint_values[*[01;31m[Karraycycler[m[K][1];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:392:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  392 |                     *joint3 = joint_values[*[01;31m[Karraycycler[m[K][2];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:393:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  393 |                     *joint4 = joint_values[*[01;31m[Karraycycler[m[K][3];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:394:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  394 |                     *joint5 = joint_values[*[01;31m[Karraycycler[m[K][4];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:395:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  395 |                     *joint6 = joint_values[*[01;31m[Karraycycler[m[K][5];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:418:22:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  418 |                     *[01;31m[Karraycycler[m[K++;
+      |                      [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:419:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  419 |                     *joint1 = joint_values[*[01;31m[Karraycycler[m[K][0];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:420:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  420 |                     *joint2 = joint_values[*[01;31m[Karraycycler[m[K][1];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:421:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  421 |                     *joint3 = joint_values[*[01;31m[Karraycycler[m[K][2];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:422:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  422 |                     *joint4 = joint_values[*[01;31m[Karraycycler[m[K][3];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:423:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  423 |                     *joint5 = joint_values[*[01;31m[Karraycycler[m[K][4];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:424:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  424 |                     *joint6 = joint_values[*[01;31m[Karraycycler[m[K][5];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:431:22:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  431 |                     *[01;31m[Karraycycler[m[K++;
+      |                      [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:432:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  432 |                     *joint1 = joint_values[*[01;31m[Karraycycler[m[K][0];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:433:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  433 |                     *joint2 = joint_values[*[01;31m[Karraycycler[m[K][1];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:434:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  434 |                     *joint3 = joint_values[*[01;31m[Karraycycler[m[K][2];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:435:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  435 |                     *joint4 = joint_values[*[01;31m[Karraycycler[m[K][3];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:436:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  436 |                     *joint5 = joint_values[*[01;31m[Karraycycler[m[K][4];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:437:45:[m[K [01;31m[Kerror: [m[K‘[01m[Karraycycler[m[K’ is not captured
+  437 |                     *joint6 = joint_values[*[01;31m[Karraycycler[m[K][5];
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:139:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+  381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6, &joint_values[01;36m[K][m[K {
+      |                                                                                                                                           [01;36m[K^[m[K
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:361:10:[m[K [01;36m[Knote: [m[K‘[01m[Kint* arraycycler[m[K’ declared here
+  361 |     int *[01;36m[Karraycycler[m[K = 0;
+      |          [01;36m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

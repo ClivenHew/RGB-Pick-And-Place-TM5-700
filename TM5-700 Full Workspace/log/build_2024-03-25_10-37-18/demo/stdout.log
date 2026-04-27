@@ -1,0 +1,14 @@
+[  7%] Built target demo_send_script
+[ 14%] Built target demo_ask_sta
+[ 21%] Built target demo_set_event
+[ 28%] Built target demo_set_positions
+[ 35%] Built target demo_connect_tm
+[ 42%] Built target demo_set_io
+[ 50%] Built target demo_ask_item
+[ 57%] Built target demo_get_feedback
+[ 64%] Built target demo_write_item
+[ 71%] Built target demo_get_torque_feedback
+[ 78%] Built target demo_get_sct_response
+[ 85%] Built target demo_get_svr_response
+[ 92%] Built target demo_get_sta_response
+[100%] Built target demo_leave_listen_node

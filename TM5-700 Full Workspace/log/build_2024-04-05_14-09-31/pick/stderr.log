@@ -1,0 +1,7 @@
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:297:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst class std::shared_ptr<rclcpp::Node>[m[K’ has no member named ‘[01m[Kspin_until_future_complete[m[K’
+  297 |                     while (node.[01;31m[Kspin_until_future_complete[m[K(result) != rclcpp::FutureReturnCode::SUCCESS) {
+      |                                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/pick_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

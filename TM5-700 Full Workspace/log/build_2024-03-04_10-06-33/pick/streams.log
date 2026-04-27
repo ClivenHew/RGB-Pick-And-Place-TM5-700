@@ -1,0 +1,35 @@
+[0.188s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.293s] [ 33%] Built target pick_place
+[0.309s] [ 66%] [32mBuilding CXX object CMakeFiles/suction.dir/src/suction.cpp.o[0m
+[0.310s] [ 66%] [32mBuilding CXX object CMakeFiles/server.dir/src/server.cpp.o[0m
+[3.126s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:[m[K In lambda function:
+[3.126s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:88:31:[m[K [01;31m[Kerror: [m[Kinvalid initialization of reference of type ‘[01m[Krclcpp::executors::SingleThreadedExecutor&[m[K’ from expression of type ‘[01m[Krclcpp::executors::MultiThreadedExecutor[m[K’
+[3.126s]    88 |             Suction(IOclient, [01;31m[Kexecutor[m[K, true);
+[3.126s]       |                               [01;31m[K^~~~~~~~[m[K
+[3.126s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:12:112:[m[K [01;36m[Knote: [m[Kin passing argument 2 of ‘[01m[Kvoid Suction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr, rclcpp::executors::SingleThreadedExecutor&, bool)[m[K’
+[3.126s]    12 | void Suction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr client, [01;36m[Krclcpp::executors::SingleThreadedExecutor& executor[m[K, bool state) {
+[3.126s]       |                                                                     [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[3.126s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:89:22:[m[K [01;31m[Kerror: [m[Kinvalid initialization of reference of type ‘[01m[Krclcpp::executors::SingleThreadedExecutor&[m[K’ from expression of type ‘[01m[Krclcpp::executors::MultiThreadedExecutor[m[K’
+[3.127s]    89 |             send_cmd([01;31m[Kexecutor[m[K, Listenclient);
+[3.127s]       |                      [01;31m[K^~~~~~~~[m[K
+[3.127s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:48:58:[m[K [01;36m[Knote: [m[Kin passing argument 1 of ‘[01m[Kbool send_cmd(rclcpp::executors::SingleThreadedExecutor&, rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr)[m[K’
+[3.127s]    48 | bool send_cmd([01;36m[Krclcpp::executors::SingleThreadedExecutor& executor[m[K, rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr client){
+[3.127s]       |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[3.127s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:92:31:[m[K [01;31m[Kerror: [m[Kinvalid initialization of reference of type ‘[01m[Krclcpp::executors::SingleThreadedExecutor&[m[K’ from expression of type ‘[01m[Krclcpp::executors::MultiThreadedExecutor[m[K’
+[3.127s]    92 |             Suction(IOclient, [01;31m[Kexecutor[m[K, false);
+[3.127s]       |                               [01;31m[K^~~~~~~~[m[K
+[3.127s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:12:112:[m[K [01;36m[Knote: [m[Kin passing argument 2 of ‘[01m[Kvoid Suction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr, rclcpp::executors::SingleThreadedExecutor&, bool)[m[K’
+[3.127s]    12 | void Suction(rclcpp::Client<tm_msgs::srv::SetIO>::SharedPtr client, [01;36m[Krclcpp::executors::SingleThreadedExecutor& executor[m[K, bool state) {
+[3.127s]       |                                                                     [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[3.127s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:93:22:[m[K [01;31m[Kerror: [m[Kinvalid initialization of reference of type ‘[01m[Krclcpp::executors::SingleThreadedExecutor&[m[K’ from expression of type ‘[01m[Krclcpp::executors::MultiThreadedExecutor[m[K’
+[3.127s]    93 |             send_cmd([01;31m[Kexecutor[m[K, Listenclient);
+[3.127s]       |                      [01;31m[K^~~~~~~~[m[K
+[3.127s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/suction.cpp:48:58:[m[K [01;36m[Knote: [m[Kin passing argument 1 of ‘[01m[Kbool send_cmd(rclcpp::executors::SingleThreadedExecutor&, rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr)[m[K’
+[3.127s]    48 | bool send_cmd([01;36m[Krclcpp::executors::SingleThreadedExecutor& executor[m[K, rclcpp::Client<tm_msgs::srv::SendScript>::SharedPtr client){
+[3.128s]       |               [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[4.985s] [ 83%] [32m[1mLinking CXX executable server[0m
+[5.208s] [ 83%] Built target server
+[5.921s] gmake[2]: *** [CMakeFiles/suction.dir/build.make:76: CMakeFiles/suction.dir/src/suction.cpp.o] Error 1
+[5.922s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/suction.dir/all] Error 2
+[5.922s] gmake: *** [Makefile:146: all] Error 2
+[5.924s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8

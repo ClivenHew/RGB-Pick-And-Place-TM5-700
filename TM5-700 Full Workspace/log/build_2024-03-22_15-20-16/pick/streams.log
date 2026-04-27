@@ -1,0 +1,64 @@
+[0.368s] Invoking command in '/home/lwenye/tmws/build/pick': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
+[0.521s] [35m[1mConsolidate compiler generated dependencies of target pick_place[0m
+[0.651s] [ 33%] Built target server
+[0.654s] [ 50%] [32mBuilding CXX object CMakeFiles/pick_place.dir/src/pick_place.cpp.o[0m
+[0.706s] [ 83%] Built target logCheck
+[5.586s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:[m[K In lambda function:
+[5.586s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:389:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_values[m[K’ is not captured
+[5.586s]   389 |                     *joint1 = [01;31m[Kjoint_values[m[K[0][0];
+[5.586s]       |                               [01;31m[K^~~~~~~~~~~~[m[K
+[5.587s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:124:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[5.587s]   381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6[01;36m[K][m[K {
+[5.587s]       |                                                                                                                            [01;36m[K^[m[K
+[5.587s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:363:12:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble joint_values [9][6][m[K’ declared here
+[5.587s]   363 |     double [01;36m[Kjoint_values[m[K[9][6] = {
+[5.587s]       |            [01;36m[K^~~~~~~~~~~~[m[K
+[5.587s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:390:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_values[m[K’ is not captured
+[5.587s]   390 |                     *joint2 = [01;31m[Kjoint_values[m[K[0][1];
+[5.587s]       |                               [01;31m[K^~~~~~~~~~~~[m[K
+[5.587s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:124:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[5.587s]   381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6[01;36m[K][m[K {
+[5.587s]       |                                                                                                                            [01;36m[K^[m[K
+[5.588s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:363:12:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble joint_values [9][6][m[K’ declared here
+[5.588s]   363 |     double [01;36m[Kjoint_values[m[K[9][6] = {
+[5.588s]       |            [01;36m[K^~~~~~~~~~~~[m[K
+[5.588s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:391:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_values[m[K’ is not captured
+[5.588s]   391 |                     *joint3 = [01;31m[Kjoint_values[m[K[0][2];
+[5.588s]       |                               [01;31m[K^~~~~~~~~~~~[m[K
+[5.588s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:124:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[5.588s]   381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6[01;36m[K][m[K {
+[5.588s]       |                                                                                                                            [01;36m[K^[m[K
+[5.588s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:363:12:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble joint_values [9][6][m[K’ declared here
+[5.588s]   363 |     double [01;36m[Kjoint_values[m[K[9][6] = {
+[5.588s]       |            [01;36m[K^~~~~~~~~~~~[m[K
+[5.589s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:392:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_values[m[K’ is not captured
+[5.589s]   392 |                     *joint4 = [01;31m[Kjoint_values[m[K[0][3];
+[5.589s]       |                               [01;31m[K^~~~~~~~~~~~[m[K
+[5.589s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:124:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[5.589s]   381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6[01;36m[K][m[K {
+[5.589s]       |                                                                                                                            [01;36m[K^[m[K
+[5.589s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:363:12:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble joint_values [9][6][m[K’ declared here
+[5.589s]   363 |     double [01;36m[Kjoint_values[m[K[9][6] = {
+[5.589s]       |            [01;36m[K^~~~~~~~~~~~[m[K
+[5.590s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:393:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_values[m[K’ is not captured
+[5.590s]   393 |                     *joint5 = [01;31m[Kjoint_values[m[K[0][4];
+[5.590s]       |                               [01;31m[K^~~~~~~~~~~~[m[K
+[5.590s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:124:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[5.590s]   381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6[01;36m[K][m[K {
+[5.590s]       |                                                                                                                            [01;36m[K^[m[K
+[5.590s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:363:12:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble joint_values [9][6][m[K’ declared here
+[5.590s]   363 |     double [01;36m[Kjoint_values[m[K[9][6] = {
+[5.591s]       |            [01;36m[K^~~~~~~~~~~~[m[K
+[5.591s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:394:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_values[m[K’ is not captured
+[5.591s]   394 |                     *joint6 = [01;31m[Kjoint_values[m[K[0][5];
+[5.591s]       |                               [01;31m[K^~~~~~~~~~~~[m[K
+[5.591s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:381:124:[m[K [01;36m[Knote: [m[Kthe lambda has no capture-default
+[5.591s]   381 |             add_service_call([msg, node, moveClient, IOClient, listenClient, joint1, joint2, joint3, joint4, joint5, joint6[01;36m[K][m[K {
+[5.591s]       |                                                                                                                            [01;36m[K^[m[K
+[5.592s] [01m[K/home/lwenye/tmws/src/tmr_ros2-humble/pick/src/pick_place.cpp:363:12:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble joint_values [9][6][m[K’ declared here
+[5.592s]   363 |     double [01;36m[Kjoint_values[m[K[9][6] = {
+[5.592s]       |            [01;36m[K^~~~~~~~~~~~[m[K
+[10.062s] gmake[2]: *** [CMakeFiles/pick_place.dir/build.make:76: CMakeFiles/pick_place.dir/src/pick_place.cpp.o] Error 1
+[10.063s] gmake[1]: *** [CMakeFiles/Makefile2:167: CMakeFiles/pick_place.dir/all] Error 2
+[10.063s] gmake: *** [Makefile:146: all] Error 2
+[10.067s] Invoked command in '/home/lwenye/tmws/build/pick' returned '2': CMAKE_PREFIX_PATH=/home/lwenye/tmws/install/tm_msgs:/home/lwenye/tmws/install/ui_for_debug_and_demo:/home/lwenye/tmws/install/tm_driver:/home/lwenye/tmws/install/pick:/home/lwenye/tmws/install/demo:/home/lwenye/tmws/install/tm_description:/home/lwenye/tmws/install/custom_package:/home/lwenye/tmws/install/techman_robot_msgs:/home/lwenye/tmws/install/realsense2_description:/home/lwenye/tmws/install/realsense2_camera:/home/lwenye/tmws/install/realsense2_camera_msgs:/home/lwenye/tmws/install/tm_mod_urdf:/home/lwenye/tmws/install/tm_get_status:/home/lwenye/tmws/install/custom:/opt/ros/humble /usr/bin/cmake --build /home/lwenye/tmws/build/pick -- -j8 -l8
